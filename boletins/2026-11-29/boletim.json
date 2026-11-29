@@ -1,0 +1,193 @@
+{
+ "data_extenso": "Domingo, 29 de novembro de 2026",
+ "saudacao": "Bom dia e bom domingo! ☀️ O que vem na semana: 13º na segunda, PIB na quarta e Copom no dia 9. Mercado: fechamento de sexta.",
+ "resumo": [
+  "Segunda (<b>30/11</b>) vence a <b>1ª parcela do 13º</b>; a 2ª vence em <b>18/12</b>.",
+  "Correção: o prazo para cancelar a opção de IBS/CBS no Simples vai até <b>20/12</b>, e não 30/11.",
+  "Dólar fechou a sexta a <b>R$ 5,52</b> (<b>-7%</b> na semana); Selic em <b>13,75%</b> até o Copom de <b>9/12</b>.",
+  "Campo: Imea vê custo da soja 2027/28 <b>2,24% menor</b>; soja a <b>R$ 139</b> em Sorriso."
+ ],
+ "secoes": [
+  {
+   "tag": "ECONOMIA",
+   "titulo": "Semana de PIB e véspera de Copom",
+   "cards": [
+    {
+     "rotulo": "Juros básicos (Selic)",
+     "valor": "13,75%",
+     "sub": "ao ano · Copom 8 e 9/12",
+     "cor": "escuro"
+    },
+    {
+     "rotulo": "Dólar (fechamento 27/11)",
+     "valor": "R$ 5,52",
+     "sub": "-7% na semana",
+     "cor": "verde"
+    },
+    {
+     "rotulo": "Ibovespa (27/11)",
+     "valor": "176.573",
+     "sub": "+5,15% em novembro",
+     "cor": "azul"
+    },
+    {
+     "rotulo": "Indicador da semana",
+     "valor": "PIB 3º tri",
+     "sub": "quarta, 2/12, às 9h (IBGE)",
+     "cor": "vermelho"
+    }
+   ],
+   "texto": "Agenda: <b>Focus</b> e <b>Caged</b> na segunda, <b>PIB</b> na quarta e balança comercial na sexta (4/12). O Focus de 23/11 esperava a Selic parada em <b>13,75%</b> em dezembro.",
+   "pratica": "evite crédito caro até o Copom e, se compra em dólar, aproveite a cotação perto de R$ 5,50."
+  },
+  {
+   "tag": "IMPOSTOS",
+   "titulo": "Simples: o prazo é 20/12",
+   "blocos": [
+    {
+     "titulo": "Correção do prazo",
+     "texto": "Pelo calendário do Comitê Gestor, dá para cancelar até <b>20/12</b> a opção de IBS/CBS fora do Simples e o pedido de entrada para <b>2027</b>."
+    },
+    {
+     "titulo": "Novas regras",
+     "texto": "A <b>Resolução CGSN 196</b> ajusta as tabelas do Simples para a CBS e o IBS a partir de <b>1º/1/2027</b>."
+    }
+   ],
+   "pratica": "simule as duas opções com o contador e decida antes de 20/12."
+  },
+  {
+   "tag": "EMPRESÁRIO",
+   "titulo": "13º na segunda e caixa de dezembro",
+   "blocos": [
+    {
+     "titulo": "Prazos do 13º",
+     "texto": "A <b>1ª parcela</b> (metade do salário, sem descontos) vence segunda, <b>30/11</b>. A <b>2ª</b>, com INSS e IR, até <b>18/12</b>."
+    },
+    {
+     "titulo": "Depois da Black Friday",
+     "texto": "A CNC projetou <b>R$ 11,52 bilhões</b> em vendas (<b>+1,8%</b>), freadas pelo juro do crédito livre a <b>61,7%</b> ao ano."
+    }
+   ],
+   "pratica": "confirme hoje o saldo do 13º e acompanhe os recebíveis parcelados da Black Friday."
+  },
+  {
+   "tag": "CAMPO",
+   "titulo": "Custo da soja deve cair na 2027/28",
+   "texto": "O Imea estimou o custo da soja 2027/28 em <b>R$ 8.026,68/ha</b>, <b>2,24%</b> abaixo da safra atual. MT plantou <b>99,86%</b> da 2026/27, prevê <b>48,88 milhões de t</b> e já vendeu <b>48,29%</b>.",
+   "tabela": {
+    "colunas": [
+     "Região · praça",
+     "",
+     "Preço (R$)",
+     "Data"
+    ],
+    "linhas": [
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Sorriso · soja",
+      "valores": [
+       "139,00 /sc",
+       "26/11"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Média MT (Imea) · soja",
+      "valores": [
+       "137,22 /sc",
+       "sem. 23/11"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Média MT (Imea) · milho",
+      "valores": [
+       "45,06 /sc",
+       "sem. 23/11"
+      ]
+     },
+     {
+      "regiao": "REFERÊNCIA",
+      "praca": "Boi gordo · SP",
+      "valores": [
+       "395,00 /@",
+       "26/11"
+      ]
+     }
+    ],
+    "nota": "Saca de 60 kg. CMA/Canal Rural via PN7 (Sorriso, boi SP); Imea via Portal Mato Grosso. Vale do Araguaia: sem cotação nova nesta semana."
+   },
+   "pratica_rotulo": "Para o produtor do Araguaia:",
+   "pratica": "comece o orçamento da safra 2027/28. No milho, a média de R$ 45,06 está abaixo dos R$ 46,09 que cobrem o custo: venda com cautela."
+  }
+ ],
+ "prazos": [
+  {
+   "data": "30/11",
+   "texto": "13º (1ª parc.)"
+  },
+  {
+   "data": "2/12",
+   "texto": "PIB 3º tri"
+  },
+  {
+   "data": "9/12",
+   "texto": "Copom"
+  },
+  {
+   "data": "18/12",
+   "texto": "13º (2ª parc.)"
+  },
+  {
+   "data": "20/12",
+   "texto": "Opção Simples"
+  }
+ ],
+ "dica": "folha de <b>R$ 40.000</b> exige <b>R$ 20.000</b> segunda e mais <b>R$ 20.000</b> com encargos em 18/12: guarde cerca de <b>R$ 7.000</b> por semana até lá.",
+ "promo": {
+  "titulo": "Dezembro com caixa planejado",
+  "texto": "A 42 ADM organiza o fluxo de caixa do 13º, das férias e dos impostos de fim de ano da sua empresa."
+ },
+ "chamada": "Empresário, semana de 13º pede caixa conferido antes de segunda.",
+ "rodape": "Conteúdo informativo, não é recomendação de investimento nem parecer jurídico. Mercado: fechamento de sexta, 27/11/2026. Agro: 23 a 26/11.",
+ "fontes": [
+  {
+   "titulo": "InfoMoney: fechamento 27/11",
+   "url": "https://infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-27112026"
+  },
+  {
+   "titulo": "Valor Final: calendário do Copom",
+   "url": "https://valorfinal.com.br/copom"
+  },
+  {
+   "titulo": "Safras: agenda de 30/11 a 4/12",
+   "url": "https://safras.com.br/de-30-de-novembro-e-4-de-dezembro-mercado-acompanha-indicadores-do-agro"
+  },
+  {
+   "titulo": "Jornal Contábil: Simples até 20/12",
+   "url": "https://jornalcontabil.com.br/noticia/simples-nacional-prazo-para-cancelar-opcao-termina-em-20-de-dezembro"
+  },
+  {
+   "titulo": "Receita Federal: Resolução CGSN 196",
+   "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/novembro/comite-gestor-do-simples-nacional-publica-novas-regras-para-o-simples-nacional-e-para-a-transicao-da-reforma-tributaria"
+  },
+  {
+   "titulo": "Folha PE: prazos do 13º",
+   "url": "https://www.folhape.com.br/economia/decimo-terceiro-primeira-parcela-cai-em-novembro-e-sera/521817/"
+  },
+  {
+   "titulo": "brapi: CNC projeta Black Friday",
+   "url": "https://brapi.dev/news/cnc-projeta-black-friday-de-2026-em-r-11-52-bi-com-ce33cecf"
+  },
+  {
+   "titulo": "Portal Mato Grosso: custos do Imea",
+   "url": "https://portalmatogrosso.com.br/mato-grosso-projeta-reducao-nos-custos-da-soja-e-abre-perspectiva-de-maior-rentabilidade/"
+  },
+  {
+   "titulo": "PN7: cotações do agro 26/11",
+   "url": "https://pn7.com.br/cotacao-do-agro-boi-gordo-chega-a-r-395-e-soja-cai-142-no-mercado-brasileiro/"
+  }
+ ]
+}

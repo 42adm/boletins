@@ -1,0 +1,122 @@
+{
+ "date": "29 · 11 · 2026",
+ "data_curta": "29/11",
+ "noticias": [
+  {
+   "id": "01-decimo-terceiro",
+   "tag": "ALERTA",
+   "kicker": "Prazo legal · segunda, 30/11",
+   "headline": "1ª parcela do <em>13º</em> vence segunda",
+   "stats": [
+    {
+     "text": "30/11",
+     "label": "1ª parcela (metade)"
+    },
+    {
+     "text": "18/12",
+     "label": "2ª parcela, com INSS e IR"
+    }
+   ],
+   "note": "Dia 20/12 cai num domingo",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Confira hoje o saldo e agende o pagamento para não pagar multa.",
+   "whatsapp": "*1ª parcela do 13º vence nesta segunda* ⏰\n\nA *1ª parcela* do 13º, metade do salário e sem descontos, precisa ser paga até *segunda, 30/11*. A *2ª parcela*, com INSS e IR, vence em *18/12*, porque o dia 20 cai num domingo.\n\n👉 *Na prática:* confira hoje o saldo e deixe o pagamento agendado para não pagar multa.\n\n_Boletim Matinal 42 ADM · 29/11_"
+  },
+  {
+   "id": "02-simples-correcao",
+   "tag": "IMPOSTOS",
+   "kicker": "Correção · calendário do CGSN",
+   "headline": "Simples: prazo vai até <em>20 de dezembro</em>",
+   "stats": [
+    {
+     "text": "20/12",
+     "label": "último dia para cancelar"
+    },
+    {
+     "text": "2027",
+     "label": "ano em que a escolha vale"
+    }
+   ],
+   "note": "Ontem informamos 30/11: o certo é 20/12",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Simule as duas opções com o contador e decida com calma até 20/12.",
+   "whatsapp": "*Correção: prazo do Simples vai até 20/12* 📌\n\nOntem informamos 30/11, mas pelo calendário atualizado do Comitê Gestor dá para cancelar até *20/12* a opção de recolher IBS/CBS fora do Simples e o pedido de entrada no Simples para *2027*. As novas tabelas da *Resolução CGSN 196* valem a partir de *1º/1/2027*.\n\n👉 *Na prática:* simule as duas opções com o contador e decida antes de 20/12.\n\n_Boletim Matinal 42 ADM · 29/11_"
+  },
+  {
+   "id": "03-agenda-semana",
+   "tag": "ECONOMIA",
+   "kicker": "Agenda · 30/11 a 4/12",
+   "headline": "Semana tem <em>PIB</em> e prepara o Copom",
+   "stats": [
+    {
+     "text": "2/12",
+     "label": "PIB do 3º trimestre"
+    },
+    {
+     "text": "13,75%",
+     "label": "Selic até o Copom de 9/12"
+    }
+   ],
+   "note": "Dólar fechou a sexta a R$ 5,52",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Evite crédito caro até o Copom; compra em dólar? Aproveite perto de R$ 5,50.",
+   "whatsapp": "*Semana tem PIB e prepara o Copom* 📊\n\nNa segunda saem o *Focus* e o *Caged*; na quarta (*2/12*), o *PIB* do 3º trimestre. A Selic está em *13,75%* e o Focus de 23/11 espera que fique assim no Copom de *9/12*. O dólar fechou a sexta a *R$ 5,52*, com queda de *7%* na semana.\n\n👉 *Na prática:* evite crédito caro até o Copom e, se compra em dólar, aproveite a cotação perto de R$ 5,50.\n\n_Boletim Matinal 42 ADM · 29/11_"
+  },
+  {
+   "id": "04-custo-soja",
+   "tag": "CAMPO",
+   "kicker": "Imea · safra 2027/28",
+   "headline": "Custo da soja deve <em>cair 2,24%</em> em MT",
+   "stats": [
+    {
+     "text": "8.027",
+     "label": "R$ por hectare (2027/28)"
+    },
+    {
+     "text": "139",
+     "label": "R$/saca em Sorriso (26/11)"
+    }
+   ],
+   "note": "Defensivos devem ficar 18% mais baratos",
+   "takeLabel": "PARA O PRODUTOR",
+   "take": "Comece já o orçamento da safra 2027/28 com o custo menor previsto.",
+   "whatsapp": "*Custo da soja deve cair 2,24% em MT* 🌱\n\nO Imea estimou o custo total da soja 2027/28 em *R$ 8.026,68 por hectare*, *2,24%* abaixo da safra atual, com defensivos *18%* mais baratos. MT já plantou *99,86%* da safra 2026/27 e vendeu *48,29%*. A soja fechou a *R$ 139* em Sorriso (26/11).\n\n👉 *Na prática:* comece o orçamento da safra 2027/28 e trave insumos com preço em mãos.\n\n_Boletim Matinal 42 ADM · 29/11_"
+  },
+  {
+   "id": "05-milho-custo",
+   "tag": "ALERTA",
+   "kicker": "Imea · média de MT",
+   "headline": "Milho em MT abaixo do <em>custo de produção</em>",
+   "stats": [
+    {
+     "text": "45,06",
+     "label": "R$/saca, média MT"
+    },
+    {
+     "text": "46,09",
+     "label": "R$/saca para cobrir o custo"
+    }
+   ],
+   "note": "Custeio do milho subiu 13,86%",
+   "takeLabel": "PARA O PRODUTOR",
+   "take": "Venda o milho aos poucos e só feche negócio que cubra o custo.",
+   "whatsapp": "*Milho em MT abaixo do custo de produção* 🌽\n\nO preço médio do milho em MT ficou em *R$ 45,06 por saca*, segundo o Imea, abaixo dos *R$ 46,09* necessários para cobrir o custo operacional da safra 2026/27. O custeio do milho subiu *13,86%*.\n\n👉 *Na prática:* venda o milho aos poucos e só feche negócio que cubra o custo.\n\n_Boletim Matinal 42 ADM · 29/11_"
+  },
+  {
+   "id": "06-dica",
+   "tag": "DICA DO DIA",
+   "kicker": "Caixa de dezembro",
+   "headline": "Faça a <em>conta do 13º</em> hoje",
+   "stats": [
+    {
+     "text": "R$ 20 mil",
+     "label": "1ª parcela (folha de R$ 40 mil)"
+    }
+   ],
+   "note": "2ª parcela em 18/12, com encargos",
+   "takeLabel": "COMO FAZER",
+   "take": "Guarde cerca de R$ 7.000 por semana até 18/12 para a 2ª parcela.",
+   "whatsapp": "*Faça hoje a conta do 13º* 💡\n\nUma folha de *R$ 40.000* exige *R$ 20.000* nesta segunda e mais *R$ 20.000*, com encargos, até *18/12*. Guardando cerca de *R$ 7.000 por semana*, a 2ª parcela fica garantida sem aperto.\n\n👉 *Na prática:* separe o dinheiro do 13º numa conta à parte e não use para outras despesas.\n\n_Boletim Matinal 42 ADM · 29/11_"
+  }
+ ]
+}
