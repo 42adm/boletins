@@ -1,0 +1,61 @@
+{
+ "date": "30 · 11 · 2026",
+ "data_curta": "30/11",
+ "noticias": [
+  {
+   "id": "01-decimo-terceiro",
+   "tag": "ALERTA",
+   "kicker": "Prazo legal · hoje, 30/11",
+   "headline": "1ª parcela do <em>13º</em> vence hoje",
+   "stats": [{"text": "30/11", "label": "1ª parcela, sem descontos"}, {"text": "18/12", "label": "2ª parcela, com INSS e IR"}],
+   "note": "Sobre o 13º ainda incide FGTS de 8%",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Confirme o pagamento hoje e reserve a 2ª parcela e os encargos.",
+   "whatsapp": "*1ª parcela do 13º vence hoje* ⏰\n\nHoje, *30/11*, é o último dia para pagar a *1ª parcela* do 13º: metade do salário, sem descontos. A *2ª parcela*, com INSS e IR, vence em *18/12*. Sobre o 13º ainda incide *FGTS de 8%*.\n\n👉 *Na prática:* confirme o pagamento hoje e já reserve o valor da 2ª parcela e dos encargos.\n\n_Boletim Matinal 42 ADM · 30/11_"
+  },
+  {
+   "id": "02-trabuco-dolar",
+   "tag": "DÓLAR",
+   "kicker": "Fechamento de sexta · 27/11",
+   "headline": "Trabuco na Fazenda e <em>dólar em queda</em>",
+   "stats": [{"text": "5,52", "label": "R$ por dólar (27/11)"}, {"text": "-7%", "label": "queda na semana"}],
+   "note": "Ibovespa subiu 6,13% na semana",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Compra em dólar? A cotação perto de R$ 5,50 é boa para travar pedidos.",
+   "whatsapp": "*Trabuco na Fazenda e dólar em queda* 💵\n\nO Planalto confirmou *Luiz Carlos Trabuco*, do conselho do Bradesco, como ministro da Fazenda a partir de 2027. O mercado gostou: o dólar caiu *4%* na sexta e fechou a *R$ 5,52*, com queda de *7%* na semana. O Ibovespa subiu *6,13%* na semana.\n\n👉 *Na prática:* se compra em dólar, a cotação perto de R$ 5,50 é boa para travar pedidos.\n\n_Boletim Matinal 42 ADM · 30/11_"
+  },
+  {
+   "id": "03-cbs-produtor",
+   "tag": "IMPOSTOS",
+   "kicker": "Reforma tributária · 2027",
+   "headline": "<em>CBS</em> chega ao produtor rural em 2027",
+   "stats": [{"text": "3,6 mi", "label": "R$ de receita por ano"}, {"text": "0,1%", "label": "IBS em 2027 e 2028"}],
+   "note": "Vale o faturamento, não o lucro",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Some a receita de 2026 e decida a opção com o contador ainda em dezembro.",
+   "whatsapp": "*CBS chega ao produtor rural em 2027* 🌾\n\nA *CBS*, que substitui PIS e Cofins, começa em *1º/1/2027* para o produtor com receita bruta a partir de *R$ 3,6 milhões* por ano. Conta o faturamento, não o lucro. Abaixo disso, dá para seguir não contribuinte; quem quiser entrar no regime regular decide em *dezembro*.\n\n👉 *Na prática:* some a receita de 2026 e faça a conta com o contador ainda este mês.\n\n_Boletim Matinal 42 ADM · 30/11_"
+  },
+  {
+   "id": "04-plantio-soja",
+   "tag": "CAMPO",
+   "kicker": "Imea · safra 2026/27",
+   "headline": "MT conclui o <em>plantio da soja</em>",
+   "stats": [{"text": "100%", "label": "área plantada (27/11)"}, {"text": "140,77", "label": "R$/saca em Sorriso"}],
+   "note": "Previsão de 48,88 milhões de toneladas",
+   "takeLabel": "PARA O PRODUTOR",
+   "take": "Plantio fechado: hora de planejar a venda e o caixa da colheita.",
+   "whatsapp": "*MT conclui o plantio da soja* 🌱\n\nO Imea confirmou *100%* da área plantada em 27/11, ritmo acima da média de 5 anos. São *13,05 milhões de hectares* e previsão de *48,88 milhões de toneladas*. A saca fechou a sexta a *R$ 140,77* em Sorriso.\n\n👉 *Na prática:* com o plantio fechado, planeje a venda e o caixa da colheita.\n\n_Boletim Matinal 42 ADM · 30/11_"
+  },
+  {
+   "id": "05-dica-fgts",
+   "tag": "DICA DO DIA",
+   "kicker": "Conta rápida · 13º",
+   "headline": "13º também tem <em>FGTS de 8%</em>",
+   "stats": [{"text": "30 mil", "label": "R$ de folha"}, {"text": "2.400", "label": "R$ de FGTS do 13º"}],
+   "note": "Custo que muita empresa esquece",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Separe o FGTS junto com o valor da 2ª parcela do 13º.",
+   "whatsapp": "*13º também tem FGTS de 8%* 💡\n\nSobre o 13º incide *FGTS de 8%*. Uma folha de *R$ 30.000* gera *R$ 2.400* de FGTS só do 13º, um custo que muita empresa esquece no planejamento.\n\n👉 *Na prática:* separe esse valor junto com a 2ª parcela do 13º.\n\n_Boletim Matinal 42 ADM · 30/11_"
+  }
+ ]
+}

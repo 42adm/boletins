@@ -1,0 +1,80 @@
+{
+ "data_extenso": "Segunda-feira, 30 de novembro de 2026",
+ "saudacao": "Bom dia e boa semana! ☀️ Hoje vence a 1ª parcela do 13º, o mercado reage à escolha de Trabuco para a Fazenda e Mato Grosso fecha o plantio da soja.",
+ "resumo": [
+  "Hoje (<b>30/11</b>) é o último dia para pagar a <b>1ª parcela do 13º</b>; a 2ª vence em <b>18/12</b>.",
+  "Com <b>Trabuco</b> confirmado na Fazenda em 2027, o dólar caiu <b>4%</b> na sexta e fechou a <b>R$ 5,52</b>.",
+  "Produtor com receita a partir de <b>R$ 3,6 milhões</b> paga <b>CBS</b> em 2027; quem quiser optar precisa decidir em <b>dezembro</b>.",
+  "Campo: MT concluiu <b>100%</b> do plantio da soja; saca a <b>R$ 140,77</b> em Sorriso (27/11)."
+ ],
+ "secoes": [
+  {
+   "tag": "ECONOMIA",
+   "titulo": "Trabuco na Fazenda derruba o dólar",
+   "cards": [
+    {"rotulo": "Juros básicos (Selic)", "valor": "13,75%", "sub": "ao ano · Copom 8 e 9/12", "cor": "escuro"},
+    {"rotulo": "Dólar (fechamento 27/11)", "valor": "R$ 5,52", "sub": "-4% no dia · -7% na semana", "cor": "verde"},
+    {"rotulo": "Ibovespa (27/11)", "valor": "176.573", "sub": "+6,13% na semana", "cor": "azul"},
+    {"rotulo": "Indicador de hoje", "valor": "Focus", "sub": "e Caged · PIB na quarta (2/12)", "cor": "vermelho"}
+   ],
+   "texto": "O Planalto confirmou <b>Luiz Carlos Trabuco</b>, do conselho do Bradesco, como ministro da Fazenda a partir de 2027. O mercado leu como sinal de cuidado com as contas públicas. Desemprego em <b>5,1%</b> no trimestre até outubro.",
+   "pratica": "se compra em dólar, a cotação perto de R$ 5,50 é boa para travar pedidos. Crédito caro, só depois do Copom de 9/12."
+  },
+  {
+   "tag": "IMPOSTOS",
+   "titulo": "CBS chega ao produtor rural em 2027",
+   "blocos": [
+    {"titulo": "Quem paga", "texto": "A <b>CBS</b> (troca PIS/Cofins) começa em <b>1º/1/2027</b> para produtor com receita bruta a partir de <b>R$ 3,6 milhões</b> por ano. Vale o faturamento, não o lucro."},
+    {"titulo": "Quem fica de fora", "texto": "Abaixo do limite, pode seguir não contribuinte. Quem quiser entrar no regime regular em 2027 decide em <b>dezembro</b>, sem volta no ano. IBS de <b>0,1%</b> em 2027 e 2028."}
+   ],
+   "pratica": "some a receita de 2026 e faça a conta com o contador: entrar no regime pode valer a pena para quem vende a empresas que usam crédito."
+  },
+  {
+   "tag": "EMPRESÁRIO",
+   "titulo": "13º vence hoje",
+   "blocos": [
+    {"titulo": "1ª parcela", "texto": "Metade do salário, <b>sem descontos</b>, até hoje, <b>30/11</b>. Atraso gera multa por empregado."},
+    {"titulo": "2ª parcela", "texto": "Com desconto de INSS e IR, até <b>18/12</b>. Sobre o 13º ainda incide <b>FGTS de 8%</b>."}
+   ],
+   "pratica": "confirme o pagamento hoje e já reserve o valor da 2ª parcela e dos encargos."
+  },
+  {
+   "tag": "CAMPO",
+   "titulo": "MT conclui o plantio da soja",
+   "texto": "O Imea confirmou <b>100%</b> da área plantada em 27/11, ritmo acima da média de 5 anos. São <b>13,05 milhões de ha</b> e previsão de <b>48,88 milhões de t</b>. O Nordeste do estado foi uma das últimas regiões a fechar.",
+   "tabela": {
+    "colunas": ["Região · praça", "", "Preço (R$)", "Data"],
+    "linhas": [
+     {"regiao": "MATO GROSSO", "praca": "Sorriso · soja", "valores": ["140,77 /sc", "27/11"], "destaque": true},
+     {"regiao": "MATO GROSSO", "praca": "Sorriso · milho", "valores": ["48,23 /sc", "27/11"], "destaque": true},
+     {"regiao": "MATO GROSSO", "praca": "Primavera do Leste · soja", "valores": ["143,77 /sc", "27/11"]},
+     {"regiao": "MATO GROSSO", "praca": "Nova Mutum · soja", "valores": ["141,77 /sc", "27/11"]}
+    ],
+    "nota": "Saca de 60 kg. Mercado físico via FitoApp (27/11). Vale do Araguaia: sem cotação nova publicada."
+   },
+   "pratica_rotulo": "Para o produtor do Araguaia:",
+   "pratica": "com o plantio fechado, olhe a receita de 2026: passando de R$ 3,6 milhões, a CBS entra no seu custo em 2027."
+  }
+ ],
+ "prazos": [
+  {"data": "30/11", "texto": "13º (1ª parc.)"},
+  {"data": "2/12", "texto": "PIB 3º tri"},
+  {"data": "9/12", "texto": "Copom"},
+  {"data": "18/12", "texto": "13º (2ª parc.)"},
+  {"data": "20/12", "texto": "Opção Simples"}
+ ],
+ "dica": "sobre o 13º incide <b>FGTS de 8%</b>. Uma folha de <b>R$ 30.000</b> gera <b>R$ 2.400</b> de FGTS só do 13º: separe esse valor junto com a 2ª parcela.",
+ "promo": {"titulo": "Reforma tributária sem susto", "texto": "A 42 ADM organiza seu faturamento e simula o impacto da CBS e do IBS na sua empresa ou fazenda."},
+ "chamada": "Empresário, 13º pago hoje é multa a menos amanhã.",
+ "rodape": "Conteúdo informativo, não é recomendação de investimento nem parecer jurídico. Mercado: fechamento de sexta, 27/11/2026. Agro: 27 a 29/11.",
+ "fontes": [
+  {"titulo": "Suno: dólar e Ibovespa em 27/11", "url": "https://www.suno.com.br/noticias/ibovespa-hoje-27-novembro-trabuco-dolar-queda/"},
+  {"titulo": "TVT News: Trabuco na Fazenda", "url": "https://tvtnews.com.br/dolar-hoje-27-novembro-2026-com-trabuco-fazenda/"},
+  {"titulo": "Cotações Hoje: Boletim Focus", "url": "https://cotacoeshoje.com/boletim-focus"},
+  {"titulo": "Canal Rural: produtor e a CBS em 2027", "url": "https://www.canalrural.com.br/agricultura/produtor-rural-tera-novo-imposto-em-2027-veja-qual-e"},
+  {"titulo": "SBT News: prazo do 13º termina hoje", "url": "https://sbtnews.sbt.com.br/noticia/economia/13-salario-prazo-para-pagar-primeira-parcela-termina-hoje"},
+  {"titulo": "Só Notícias: MT conclui plantio (Imea)", "url": "https://www.sonoticias.com.br/agronoticias/mato-grosso-conclui-plantio-de-soja-com-ritmo-acima-da-media-historica/"},
+  {"titulo": "Floresta Notícias: Imea safra 2026/27", "url": "https://www.florestanoticias.com/2026/11/29/imea-confirma-conclusao-do-plantio-da-soja-em-mato-grosso-na-safra-2026-27/"},
+  {"titulo": "FitoApp: soja e milho em Sorriso", "url": "https://fitoapp.com.br/cotacoes/soja-sorriso-mt/"}
+ ]
+}
