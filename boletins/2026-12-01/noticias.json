@@ -1,0 +1,61 @@
+{
+ "date": "01 · 12 · 2026",
+ "data_curta": "01/12",
+ "noticias": [
+  {
+   "id": "01-caged-dolar",
+   "tag": "ALERTA",
+   "kicker": "Caged de outubro · 30/11",
+   "headline": "Emprego trava e <em>dólar sobe</em>",
+   "stats": [{"text": "3.271", "label": "vagas criadas em outubro"}, {"text": "5,57", "label": "R$ por dólar (30/11)"}],
+   "note": "Pior outubro desde 2020",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Segure novas dívidas até o Copom de 9/12 e reforce o caixa.",
+   "whatsapp": "*Emprego trava e dólar sobe* 📉\n\nO Caged mostrou só *3.271* vagas com carteira em outubro, o pior outubro desde 2020. O Centro-Oeste fechou *5.253* vagas e o agro, *10.359*. O dólar subiu *0,97%* e fechou a *R$ 5,57* ontem (30/11).\n\n👉 *Na prática:* com a economia esfriando e juro alto, segure novas dívidas até o Copom de 9/12 e reforce o caixa para janeiro.\n\n_Boletim Matinal 42 ADM · 01/12_"
+  },
+  {
+   "id": "02-focus-inflacao",
+   "tag": "JUROS",
+   "kicker": "Boletim Focus · 30/11",
+   "headline": "Mercado vê <em>inflação maior</em> em 2026",
+   "stats": [{"text": "5,17%", "label": "IPCA esperado em 2026"}, {"text": "13,75%", "label": "Selic até o fim do ano"}],
+   "note": "Copom decide em 9/12",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Revise preços e contratos: inflação acima de 5% corrói a margem.",
+   "whatsapp": "*Mercado vê inflação maior em 2026* 📊\n\nO Boletim Focus subiu a inflação esperada para 2026 de 5,15% para *5,17%*. A Selic deve seguir em *13,75%* até o fim do ano, e o dólar em *R$ 5,60*. O Copom decide em *9/12*.\n\n👉 *Na prática:* revise preços e contratos: inflação acima de 5% corrói a margem se você não reajustar.\n\n_Boletim Matinal 42 ADM · 01/12_"
+  },
+  {
+   "id": "03-cbs-estoque",
+   "tag": "IMPOSTOS",
+   "kicker": "Reforma tributária · 2027",
+   "headline": "Estoque vira <em>crédito de CBS</em>",
+   "stats": [{"text": "9,25%", "label": "crédito sobre o estoque"}, {"text": "31/12", "label": "data do inventário"}],
+   "note": "Uso em 12 parcelas em 2027",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Conte o estoque em 31/12 e guarde as notas de compra.",
+   "whatsapp": "*Estoque vira crédito de CBS* 📦\n\nEmpresa no regime regular da CBS em 2027 pode ter crédito de *9,25%* sobre o estoque elegível, como quem estava no PIS/Cofins cumulativo ou vende produto monofásico. O inventário é de *31/12/2026* e o crédito é usado em *12 parcelas*. Ex.: estoque de *R$ 200 mil* gera *R$ 18,5 mil*.\n\n👉 *Na prática:* combine com o contador a contagem do estoque e guarde as notas: sem documento, não há crédito.\n\n_Boletim Matinal 42 ADM · 01/12_"
+  },
+  {
+   "id": "04-natal-pix",
+   "tag": "VENDAS",
+   "kicker": "CNDL/SPC Brasil · 1º/12",
+   "headline": "Natal deve somar <em>R$ 82,9 bi</em>",
+   "stats": [{"text": "172", "label": "R$ por presente, em média"}, {"text": "51%", "label": "vão pagar com PIX"}],
+   "note": "R$ 2 bi abaixo do ano passado",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Compre estoque com cuidado e facilite o pagamento por PIX.",
+   "whatsapp": "*Natal deve somar R$ 82,9 bilhões* 🎄\n\nA CNDL e o SPC Brasil estimam *R$ 82,9 bilhões* em vendas de Natal, R$ 2 bilhões abaixo da previsão do ano passado. O gasto médio é de *R$ 172* por presente, e *51%* vão pagar com PIX.\n\n👉 *Na prática:* compre estoque com cuidado e facilite o PIX: venda à vista entra no caixa no mesmo dia.\n\n_Boletim Matinal 42 ADM · 01/12_"
+  },
+  {
+   "id": "05-boi-arroba",
+   "tag": "CAMPO",
+   "kicker": "Cepea · 27/11",
+   "headline": "Arroba do boi <em>perto de R$ 400</em>",
+   "stats": [{"text": "398,20", "label": "R$/@ no Cepea (SP)"}, {"text": "2,13%", "label": "de alta em novembro"}],
+   "note": "Em Sorriso, boi perto de R$ 380",
+   "takeLabel": "PARA O PRODUTOR",
+   "take": "Boi pronto? O preço firme ajuda a negociar a venda agora.",
+   "whatsapp": "*Arroba do boi perto de R$ 400* 🐂\n\nO indicador do boi gordo do Cepea fechou novembro com alta de *2,13%*, a *R$ 398,20* por arroba (27/11). Em Sorriso (MT), o boi ficou perto de *R$ 380*.\n\n👉 *Na prática:* com o preço firme, vale negociar o boi pronto agora.\n\n_Boletim Matinal 42 ADM · 01/12_"
+  }
+ ]
+}

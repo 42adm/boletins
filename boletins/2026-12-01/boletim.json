@@ -1,0 +1,198 @@
+{
+ "data_extenso": "Terça-feira, 1º de dezembro de 2026",
+ "saudacao": "Bom dia! ☀️ Dezembro começa com dólar em alta, Caged fraco, inflação esperada maior e uma oportunidade de crédito da CBS para quem tem estoque.",
+ "resumo": [
+  "O dólar subiu <b>0,97%</b> e fechou a <b>R$ 5,57</b> ontem (30/11); o Ibovespa ganhou <b>1,01%</b>, aos <b>178.348</b> pontos.",
+  "Caged de outubro: só <b>3.271</b> vagas, o pior outubro desde 2020; agro fechou <b>10.359</b> postos.",
+  "Focus: inflação de 2026 sobe para <b>5,17%</b> e Selic segue em <b>13,75%</b> até o fim do ano.",
+  "CBS 2027: estoque em <b>31/12</b> gera crédito de <b>9,25%</b>. Campo: boi a <b>R$ 398,20</b> no Cepea (+2,13% em novembro)."
+ ],
+ "secoes": [
+  {
+   "tag": "ECONOMIA",
+   "titulo": "Emprego fraco e dólar de volta para cima",
+   "cards": [
+    {
+     "rotulo": "Juros básicos (Selic)",
+     "valor": "13,75%",
+     "sub": "ao ano · Copom 8 e 9/12",
+     "cor": "escuro"
+    },
+    {
+     "rotulo": "Dólar (fechamento 30/11)",
+     "valor": "R$ 5,57",
+     "sub": "+0,97% no dia · +2,27% no mês",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "Inflação esperada 2026",
+     "valor": "5,17%",
+     "sub": "Focus 30/11 · era 5,15%",
+     "cor": "azul"
+    },
+    {
+     "rotulo": "Empregos em outubro",
+     "valor": "3.271",
+     "sub": "Caged · pior outubro desde 2020",
+     "cor": "verde"
+    }
+   ],
+   "texto": "Serviços (<b>+28.289</b>) e comércio (<b>+12.595</b>) contrataram em outubro; construção, indústria e agro demitiram. O Centro-Oeste fechou <b>5.253</b> vagas. Focus: dólar a <b>R$ 5,60</b> no fim do ano.",
+   "pratica": "economia esfriando e juro alto pedem cautela: segure novas dívidas até o Copom de 9/12 e reforce o caixa para janeiro."
+  },
+  {
+   "tag": "IMPOSTOS",
+   "titulo": "Estoque pode virar crédito de CBS",
+   "blocos": [
+    {
+     "titulo": "Crédito de 9,25%",
+     "texto": "Empresa no regime regular da CBS em 2027 pode ter crédito presumido de <b>9,25%</b> sobre o estoque elegível (ex.: quem estava no cumulativo de PIS/Cofins ou vende produto monofásico). O inventário é feito em <b>31/12/2026</b>."
+    },
+    {
+     "titulo": "Prazos",
+     "texto": "Apuração até <b>30/06/2027</b> e uso em <b>12 parcelas</b> mensais, só para abater a própria CBS. Itens devolvidos a partir de 2027 exigem estorno do crédito."
+    }
+   ],
+   "pratica": "combine com o contador a contagem do estoque em 31/12 e guarde as notas de compra: sem documento, não há crédito."
+  },
+  {
+   "tag": "EMPRESÁRIO",
+   "titulo": "Natal de R$ 82,9 bilhões",
+   "blocos": [
+    {
+     "titulo": "O que esperar",
+     "texto": "CNDL/SPC estimam <b>R$ 82,9 bilhões</b> no Natal, <b>R$ 2 bilhões</b> abaixo da previsão do ano passado. Gasto médio de <b>R$ 172</b> por presente, cerca de <b>4</b> presentes por pessoa."
+    },
+    {
+     "titulo": "Como o cliente paga",
+     "texto": "<b>PIX</b> lidera (<b>51%</b>), seguido do cartão parcelado (<b>36%</b>). <b>74%</b> pretendem pagar à vista."
+    }
+   ],
+   "pratica": "compre estoque com cuidado e facilite o PIX: venda à vista entra no caixa no mesmo dia, sem taxa de antecipação."
+  },
+  {
+   "tag": "CAMPO",
+   "titulo": "Boi firme, soja pressionada pelo dólar",
+   "texto": "A arroba do boi fechou novembro com alta de <b>2,13%</b> no Cepea, a <b>R$ 398,20</b> (27/11). Na soja, a queda do dólar na sexta pesou no preço físico.",
+   "tabela": {
+    "colunas": [
+     "Região · praça",
+     "",
+     "Preço (R$)",
+     "Data"
+    ],
+    "linhas": [
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Sorriso · soja",
+      "valores": [
+       "139,20 /sc",
+       "26/11"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Rondonópolis · soja (Imea)",
+      "valores": [
+       "146,45 /sc",
+       "30/11"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Sorriso · boi (macho)",
+      "valores": [
+       "~380 /@",
+       "30/11"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "PORTO",
+      "praca": "Paranaguá · soja",
+      "valores": [
+       "170,00 /sc",
+       "30/11"
+      ]
+     },
+     {
+      "regiao": "MS",
+      "praca": "Dourados · soja",
+      "valores": [
+       "156,00 /sc",
+       "30/11"
+      ]
+     }
+    ],
+    "nota": "Saca de 60 kg; arroba de 15 kg. Fontes: NX1, Foco MT, Cepea. Vale do Araguaia: sem cotação nova publicada."
+   },
+   "pratica_rotulo": "Para o produtor do Araguaia:",
+   "pratica": "com a arroba perto de R$ 400 em SP, vale negociar o boi pronto agora; na soja, venda aos poucos e acompanhe o dólar."
+  }
+ ],
+ "prazos": [
+  {
+   "data": "9/12",
+   "texto": "Copom"
+  },
+  {
+   "data": "15/12",
+   "texto": "Ata do Copom"
+  },
+  {
+   "data": "18/12",
+   "texto": "13º (2ª parc.)"
+  },
+  {
+   "data": "31/12",
+   "texto": "Inventário (CBS)"
+  }
+ ],
+ "dica": "estoque elegível de <b>R$ 200.000</b> em 31/12 gera <b>R$ 18.500</b> de crédito de CBS (9,25%). Em 12 parcelas, são cerca de <b>R$ 1.540</b> por mês a menos de imposto em 2027.",
+ "promo": {
+  "titulo": "Inventário e caixa em ordem",
+  "texto": "A 42 ADM organiza seu estoque, seu fluxo de caixa e prepara a empresa ou a fazenda para a CBS em 2027."
+ },
+ "chamada": "Empresário, estoque contado em 31/12 é imposto a menos em 2027.",
+ "rodape": "Conteúdo informativo, não é recomendação de investimento nem parecer jurídico. Mercado: fechamento de segunda, 30/11/2026. Agro: 26 a 30/11.",
+ "fontes": [
+  {
+   "titulo": "g1/Dourados News: dólar e Ibovespa em 30/11",
+   "url": "https://www.douradosnews.com.br/noticias/economia/2026/11/30/dolar-sobe-a-r-556-com-dados-fracos-de-emprego-ibovespa-avanca.html"
+  },
+  {
+   "titulo": "InfoMoney: Boletim Focus 30/11",
+   "url": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-30112026/"
+  },
+  {
+   "titulo": "Imirante: Caged de outubro",
+   "url": "https://imirante.com/noticias/brasil/2026/11/30/brasil-cria-32-mil-empregos-carteira-assinada-outubro"
+  },
+  {
+   "titulo": "Valor Final: calendário do Copom",
+   "url": "https://valorfinal.com.br/copom"
+  },
+  {
+   "titulo": "Contábeis: crédito de CBS sobre estoques",
+   "url": "https://www.contabeis.com.br/noticias/81294/cbs-2027-veja-quais-estoques-podem-gerar-credito-presumido/"
+  },
+  {
+   "titulo": "CNDL: Natal de 2026",
+   "url": "https://cndl.org.br/varejosa/natal-de-2026-deve-movimentar-r-829-bilhoes-no-comercio-brasileiro-estimam-cndl-spc-brasil/"
+  },
+  {
+   "titulo": "Canal Rural: boi gordo em novembro",
+   "url": "https://www.canalrural.com.br/pecuaria/boi-gordo-acumula-alta-de-213-em-novembro-aponta-cepea/"
+  },
+  {
+   "titulo": "NX1: soja em 30/11",
+   "url": "https://nx1.com.br/2026/11/30/soja-sobe-em-chicago-mas-dolar-em-queda-leva-saca-a-r-140-no-parana/"
+  },
+  {
+   "titulo": "Foco MT: soja em 26/11",
+   "url": "https://focomt.com.br/soja-sobe-a-r-15138-em-passo-fundo-e-saca-segue-a-r-170-em-paranagua/"
+  }
+ ]
+}
