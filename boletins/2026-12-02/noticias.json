@@ -1,0 +1,126 @@
+{
+ "date": "02 · 12 · 2026",
+ "data_curta": "02/12",
+ "noticias": [
+  {
+   "id": "01-pib-bolsa",
+   "tag": "ECONOMIA",
+   "kicker": "IBGE · hoje às 9h",
+   "headline": "PIB pode ter a <em>1ª queda</em> desde 2021",
+   "stats": [
+    {
+     "text": "-0,3%",
+     "label": "projeção para o 3º tri"
+    },
+    {
+     "text": "2,08%",
+     "label": "queda do Ibovespa (1º/12)"
+    }
+   ],
+   "note": "Dólar subiu a R$ 5,59 ontem",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Adie investimentos financiados até o Copom de 9/12 e reforce o caixa.",
+   "whatsapp": "*PIB pode ter a 1ª queda desde 2021* 📉\n\nO IBGE divulga hoje, às 9h, o PIB do 3º trimestre, e as projeções indicam queda de cerca de *0,3%*. Ontem (1º/12) o Ibovespa caiu *2,08%*, aos *174.631* pontos, e o dólar subiu a *R$ 5,59*.\n\n👉 *Na prática:* com a economia esfriando e a Selic em *13,75%*, adie investimentos financiados até o Copom de 9/12 e reforce o caixa.\n\n_Boletim Matinal 42 ADM · 02/12_"
+  },
+  {
+   "id": "02-inadimplencia",
+   "tag": "COBRANÇA",
+   "kicker": "Serasa Experian · outubro",
+   "headline": "Calote das empresas <em>bate recorde</em>",
+   "stats": [
+    {
+     "text": "9,5 mi",
+     "label": "empresas inadimplentes"
+    },
+    {
+     "text": "95,2%",
+     "label": "são micro e pequenas"
+    }
+   ],
+   "note": "Dívidas somam R$ 254,2 bilhões",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Consulte o CNPJ antes de vender a prazo e cobre no 1º dia de atraso.",
+   "whatsapp": "*Calote das empresas bate recorde* ⚠️\n\nA Serasa contou *9,5 milhões* de empresas inadimplentes em outubro, o maior número da série. As dívidas somam *R$ 254,2 bilhões*, alta de *12%* em um ano. Micro e pequenas são *95,2%* dos negativados.\n\n👉 *Na prática:* consulte o CNPJ antes de vender a prazo para outra empresa, peça entrada e cobre no primeiro dia de atraso.\n\n_Boletim Matinal 42 ADM · 02/12_"
+  },
+  {
+   "id": "03-cbs-prazo",
+   "tag": "IMPOSTOS",
+   "kicker": "Reforma tributária · STF",
+   "headline": "Setores pedem <em>mais prazo</em> para a CBS",
+   "stats": [
+    {
+     "text": "15/12",
+     "label": "prazo do Senado (alíquota)"
+    },
+    {
+     "text": "1º/01",
+     "label": "início da CBS"
+    }
+   ],
+   "note": "CNA, CNC e CNT pedem 90 dias",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Não conte com adiamento: confira com o contador as novas notas de janeiro.",
+   "whatsapp": "*Setores pedem mais prazo para a CBS* 🧾\n\nCNA, CNC e CNT foram ao STF pedindo *90 dias* de prazo depois que a regulamentação da reforma estiver completa. O Senado tem até *15/12* para fixar a alíquota de referência da CBS, que começa em *1º/01/2027*. O 1º envio mensal da DeRE também ficou para *15/12*.\n\n👉 *Na prática:* não conte com adiamento: confirme com o contador se o seu sistema emite as novas notas em janeiro.\n\n_Boletim Matinal 42 ADM · 02/12_"
+  },
+  {
+   "id": "04-soja-plantio",
+   "tag": "CAMPO",
+   "kicker": "Imea · safra 2026/27",
+   "headline": "MT conclui o <em>plantio da soja</em>",
+   "stats": [
+    {
+     "text": "13,05",
+     "label": "milhões de hectares"
+    },
+    {
+     "text": "48,88",
+     "label": "milhões de t previstas"
+    }
+   ],
+   "note": "Média MT: R$ 139,07 a saca (1º/12)",
+   "takeLabel": "PARA O PRODUTOR",
+   "take": "Com Chicago e dólar oscilando, venda a soja aos poucos.",
+   "whatsapp": "*MT conclui o plantio da soja* 🌱\n\nO Imea confirmou o fim do plantio da safra 2026/27 em Mato Grosso: *13,05 milhões de hectares* e produção prevista de *48,88 milhões de toneladas*. A saca ficou em *R$ 139,07* na média do estado e *R$ 143,12* em Sorriso (1º/12).\n\n👉 *Na prática:* com Chicago e o dólar oscilando, venda a soja aos poucos e acompanhe o clima.\n\n_Boletim Matinal 42 ADM · 02/12_"
+  },
+  {
+   "id": "05-boi-araguaia",
+   "tag": "CAMPO",
+   "kicker": "Imea/Scot · 30/11",
+   "headline": "Boi firme no <em>Araguaia</em>",
+   "stats": [
+    {
+     "text": "365,64",
+     "label": "R$/@ em Barra do Garças"
+    },
+    {
+     "text": "398,10",
+     "label": "R$/@ no Cepea (SP)"
+    }
+   ],
+   "note": "Vila Rica: R$ 366,50 a arroba",
+   "takeLabel": "PARA O PRODUTOR",
+   "take": "Frigoríficos compram forte no início de dezembro: negocie o boi pronto.",
+   "whatsapp": "*Boi firme no Araguaia* 🐂\n\nA arroba ficou em *R$ 365,64* em Barra do Garças e *R$ 366,50* em Vila Rica (30/11). O indicador do Cepea fechou novembro a *R$ 398,10*, alta de *2,1%* no mês.\n\n👉 *Na prática:* frigoríficos costumam comprar forte na 1ª quinzena de dezembro: com boi pronto, negocie agora.\n\n_Boletim Matinal 42 ADM · 02/12_"
+  },
+  {
+   "id": "06-dica",
+   "tag": "DICA DO DIA",
+   "kicker": "Conta rápida · vendas a prazo",
+   "headline": "Calote come <em>o lucro</em> de muitas vendas",
+   "stats": [
+    {
+     "text": "2.500",
+     "label": "R$ perdidos em R$ 50 mil"
+    },
+    {
+     "text": "12.500",
+     "label": "R$ a vender para repor"
+    }
+   ],
+   "note": "Com 5% de calote e margem de 20%",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Consultar o cliente antes sai mais barato do que vender para repor.",
+   "whatsapp": "*Calote come o lucro de muitas vendas* 💡\n\nSe *5%* de *R$ 50.000* vendidos a prazo não voltam, são *R$ 2.500* perdidos. Com margem de *20%*, é preciso vender *R$ 12.500* a mais só para repor.\n\n👉 *Na prática:* consultar o cliente e pedir entrada sai mais barato do que vender de novo para cobrir o prejuízo.\n\n_Boletim Matinal 42 ADM · 02/12_"
+  }
+ ]
+}
