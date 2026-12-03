@@ -1,0 +1,90 @@
+{
+ "date": "03 · 12 · 2026",
+ "data_curta": "03/12",
+ "noticias": [
+  {
+   "id": "01-pib-queda",
+   "tag": "ECONOMIA",
+   "kicker": "IBGE · 3º trimestre",
+   "headline": "PIB tem a <em>1ª queda</em> desde 2021",
+   "stats": [
+    {"text": "-0,4%", "label": "PIB no 3º trimestre"},
+    {"text": "-0,1%", "label": "consumo das famílias"}
+   ],
+   "note": "Em 12 meses, a economia ainda cresce 2%",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Segure estoque e revise as metas de venda do 1º trimestre.",
+   "whatsapp": "*PIB tem a 1ª queda desde 2021* 📉\n\nO PIB caiu *0,4%* no 3º trimestre, segundo o IBGE. Serviços recuaram *0,4%*, o consumo das famílias *0,1%* e os investimentos *0,7%*. Em 12 meses, a economia ainda cresce *2%*.\n\n👉 *Na prática:* com família gastando menos e Selic em *13,75%*, segure estoque, revise as metas de venda do 1º trimestre e evite dívida nova antes do Copom de 9/12.\n\n_Boletim Matinal 42 ADM · 03/12_"
+  },
+  {
+   "id": "02-bolsa-dolar",
+   "tag": "MERCADO",
+   "kicker": "Fechamento de quarta · 2/12",
+   "headline": "Bolsa cai de novo, <em>dólar estável</em>",
+   "stats": [
+    {"text": "-1,15%", "label": "Ibovespa no dia"},
+    {"text": "5,59", "label": "dólar (R$)"}
+   ],
+   "note": "Ibovespa fechou aos 172.625 pontos",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Quem importa ou exporta: feche câmbio aos poucos, sem apostar.",
+   "whatsapp": "*Bolsa cai de novo, dólar estável* 📊\n\nO Ibovespa recuou *1,15%* ontem (2/12), aos *172.625* pontos, puxado por bancos depois do PIB fraco. O dólar fechou praticamente estável, a *R$ 5,59* (+0,01%).\n\n👉 *Na prática:* quem compra ou vende em dólar deve fechar câmbio aos poucos, sem apostar na direção da moeda.\n\n_Boletim Matinal 42 ADM · 03/12_"
+  },
+  {
+   "id": "03-simples-caixa",
+   "tag": "IMPOSTOS",
+   "kicker": "Resolução CGSN nº 196",
+   "headline": "Simples: venda a receber <em>paga imposto</em>",
+   "stats": [
+    {"text": "31/12", "label": "data de corte"},
+    {"text": "DEZ", "label": "apuração que inclui"}
+   ],
+   "note": "Vale para quem apura pelo regime de caixa",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Liste o que tem a receber de 2026 e reserve caixa para o DAS.",
+   "whatsapp": "*Simples: venda a receber paga imposto em dezembro* 🧾\n\nQuem apura o Simples Nacional pelo *regime de caixa* deve incluir na apuração de *dezembro* as vendas feitas até *31/12/2026* que ainda não foram recebidas (Resolução CGSN nº 196). Quando o dinheiro entrar, não paga de novo.\n\n👉 *Na prática:* levante tudo o que tem a receber de 2026 e reserve caixa para o DAS de dezembro, que vence em janeiro.\n\n_Boletim Matinal 42 ADM · 03/12_"
+  },
+  {
+   "id": "04-cbs-aliquota",
+   "tag": "IMPOSTOS",
+   "kicker": "Reforma tributária · Senado",
+   "headline": "CBS de 2027 estimada em <em>11,3%</em>",
+   "stats": [
+    {"text": "11,3%", "label": "estimativa do TCU"},
+    {"text": "15/12", "label": "prazo final"}
+   ],
+   "note": "Relator quer aprovar até 9/12",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Peça ao contador uma simulação da CBS nos seus preços de 2027.",
+   "whatsapp": "*CBS de 2027 estimada em 11,3%* 🏛️\n\nO TCU calcula a alíquota de referência da CBS em *11,3%*. O relator no Senado, Eduardo Braga, quer recalcular e aprovar até *9/12*; o prazo final é *15/12*. O imposto começa em *1º/01/2027*.\n\n👉 *Na prática:* peça ao contador uma simulação da CBS nos seus preços e contratos de 2027.\n\n_Boletim Matinal 42 ADM · 03/12_"
+  },
+  {
+   "id": "05-boi-araguaia",
+   "tag": "CAMPO",
+   "kicker": "Imea/Scot · 2/12",
+   "headline": "Boi sobe no <em>Araguaia</em>",
+   "stats": [
+    {"text": "371,80", "label": "R$/@ Barra do Garças"},
+    {"text": "370,00", "label": "R$/@ Vila Rica"}
+   ],
+   "note": "Soja: R$ 147,12 a saca em Barra do Garças",
+   "takeLabel": "PARA O PRODUTOR",
+   "take": "Com boi pronto, negocie na 1ª quinzena de dezembro.",
+   "whatsapp": "*Boi sobe no Araguaia* 🐂\n\nA arroba foi a *R$ 371,80* em Barra do Garças e *R$ 370,00* em Vila Rica (2/12). Na soja, o Imea fechou novembro a *R$ 136,55* a saca em MT (+0,96%), segurada pelo dólar, mesmo com Chicago caindo *3,68%* no mês.\n\n👉 *Na prática:* com boi pronto, negocie na 1ª quinzena, com o 13º aquecendo a carne. Na soja, trave parte antes da colheita.\n\n_Boletim Matinal 42 ADM · 03/12_"
+  },
+  {
+   "id": "06-dica",
+   "tag": "DICA DO DIA",
+   "kicker": "Conta rápida · Simples no caixa",
+   "headline": "Imposto pode chegar <em>antes do dinheiro</em>",
+   "stats": [
+    {"text": "80 mil", "label": "R$ a receber de 2026"},
+    {"text": "4.800", "label": "R$ de imposto (6%)"}
+   ],
+   "note": "DAS de dezembro vence em janeiro",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Cobre antes de 31/12 ou reserve o valor do imposto.",
+   "whatsapp": "*Imposto pode chegar antes do dinheiro* 💡\n\nNo Simples pelo caixa, se você tem *R$ 80.000* a receber de vendas de 2026 e paga alíquota de *6%*, são *R$ 4.800* de imposto em janeiro sobre dinheiro que ainda não entrou.\n\n👉 *Na prática:* cobre o que puder antes de 31/12 ou separe o valor do imposto desde já.\n\n_Boletim Matinal 42 ADM · 03/12_"
+  }
+ ]
+}

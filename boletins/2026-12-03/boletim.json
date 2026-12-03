@@ -1,0 +1,202 @@
+{
+ "data_extenso": "Quinta-feira, 3 de dezembro de 2026",
+ "saudacao": "Bom dia! ☀️ O PIB encolheu no 3º trimestre, a Bolsa caiu de novo e a Receita mudou a conta do Simples para quem usa o regime de caixa. No campo, boi firme no Araguaia.",
+ "resumo": [
+  "PIB caiu <b>0,4%</b> no 3º trimestre, a 1ª queda desde 2021; em 12 meses ainda cresce <b>2%</b> (IBGE).",
+  "Ibovespa recuou <b>1,15%</b>, aos <b>172.625</b> pontos; dólar estável a <b>R$ 5,59</b> ontem (2/12).",
+  "Simples no regime de caixa: vendas feitas até <b>31/12</b> e ainda não recebidas entram na apuração de dezembro.",
+  "Campo: boi a <b>R$ 371,80</b> em Barra do Garças e soja a <b>R$ 147,12</b> na praça."
+ ],
+ "secoes": [
+  {
+   "tag": "ECONOMIA",
+   "titulo": "PIB encolhe e serviços puxam a queda",
+   "cards": [
+    {
+     "rotulo": "Juros básicos (Selic)",
+     "valor": "13,75%",
+     "sub": "ao ano · Copom 8 e 9/12",
+     "cor": "escuro"
+    },
+    {
+     "rotulo": "Dólar (fechamento 2/12)",
+     "valor": "R$ 5,59",
+     "sub": "+0,01% no dia",
+     "cor": "azul"
+    },
+    {
+     "rotulo": "Inflação esperada 2026",
+     "valor": "5,17%",
+     "sub": "Boletim Focus de 30/11",
+     "cor": "azul"
+    },
+    {
+     "rotulo": "PIB 3º tri (IBGE)",
+     "valor": "-0,4%",
+     "sub": "+2% em 12 meses",
+     "cor": "vermelho"
+    }
+   ],
+   "texto": "Serviços caíram <b>0,4%</b>, consumo das famílias <b>0,1%</b> e investimentos <b>0,7%</b>; indústria (<b>+1%</b>) e agro (<b>+0,6%</b>) subiram. Bancos puxaram a queda da Bolsa.",
+   "pratica": "família gastando menos e juro alto: segure estoque, revise metas de venda para o 1º trimestre e evite dívida nova antes do Copom de 9/12."
+  },
+  {
+   "tag": "IMPOSTOS",
+   "titulo": "Simples: vendas a receber pagam imposto em dezembro",
+   "blocos": [
+    {
+     "titulo": "Fim do regime de caixa",
+     "texto": "Pela Resolução CGSN nº <b>196</b>, quem apura o Simples pelo caixa deve incluir em <b>dezembro</b> as vendas feitas até <b>31/12/2026</b> e ainda não recebidas. O valor não é tributado de novo quando entrar."
+    },
+    {
+     "titulo": "Alíquota da CBS",
+     "texto": "O TCU estima a CBS de 2027 em <b>11,3%</b>. O relator no Senado quer recalcular e aprovar até <b>9/12</b>; o prazo final é <b>15/12</b>."
+    }
+   ],
+   "pratica": "levante agora tudo o que você tem a receber de vendas de 2026 e reserve caixa para o DAS de dezembro, que vence em janeiro."
+  },
+  {
+   "tag": "EMPRESÁRIO",
+   "titulo": "13º chega, mas o consumidor está endividado",
+   "blocos": [
+    {
+     "titulo": "Dinheiro na praça",
+     "texto": "O Dieese estima que o 13º injete <b>R$ 399,1 bilhões</b> na economia, média de <b>R$ 3.720</b> para <b>99,7 milhões</b> de pessoas. A 2ª parcela vence em <b>18/12</b>."
+    },
+    {
+     "titulo": "Freio no consumo",
+     "texto": "Pela CNC, <b>81,7%</b> das famílias tinham dívidas em setembro e <b>29,6%</b> estavam com contas em atraso. Parte do 13º vai para quitar débitos."
+    }
+   ],
+   "pratica": "aposte em ofertas à vista e parcelamento curto; venda a prazo só com consulta do CPF."
+  },
+  {
+   "tag": "CAMPO",
+   "titulo": "Boi firme no Araguaia, soja recua no porto",
+   "texto": "Boi firme no Araguaia: <b>R$ 371,80</b> em Barra do Garças (2/12). O Imea fechou novembro com a soja a <b>R$ 136,55</b> em MT (+0,96%), segurada pelo dólar; Chicago caiu <b>3,68%</b> no mês.",
+   "tabela": {
+    "colunas": [
+     "Região · praça",
+     "",
+     "Preço (R$)",
+     "Data"
+    ],
+    "linhas": [
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Barra do Garças · boi",
+      "valores": [
+       "371,80 /@",
+       "2/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Vila Rica · boi",
+      "valores": [
+       "370,00 /@",
+       "2/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Barra do Garças · soja",
+      "valores": [
+       "147,12 /sc",
+       "1º/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Sorriso · soja",
+      "valores": [
+       "143,12 /sc",
+       "1º/12"
+      ]
+     },
+     {
+      "regiao": "PORTO",
+      "praca": "Paranaguá · soja (Cepea)",
+      "valores": [
+       "164,02 /sc",
+       "1º/12"
+      ]
+     }
+    ],
+    "nota": "Saca de 60 kg; arroba de 15 kg. Fontes: Imea/Scot, FitoApp, Cepea. Canarana: sem cotação publicada."
+   },
+   "pratica_rotulo": "Para o produtor do Araguaia:",
+   "pratica": "com boi pronto, negocie na 1ª quinzena, com o 13º aquecendo a carne. Na soja, o Imea vê preço firme em dezembro: trave parte antes da colheita."
+  }
+ ],
+ "prazos": [
+  {
+   "data": "9/12",
+   "texto": "Copom"
+  },
+  {
+   "data": "15/12",
+   "texto": "Alíquota CBS e DeRE"
+  },
+  {
+   "data": "18/12",
+   "texto": "13º (2ª parc.)"
+  },
+  {
+   "data": "31/12",
+   "texto": "Corte do Simples caixa"
+  }
+ ],
+ "dica": "no Simples pelo caixa, <b>R$ 80.000</b> a receber de 2026 com alíquota de <b>6%</b> viram <b>R$ 4.800</b> de imposto em janeiro, antes de o dinheiro entrar. Cobre antes de 31/12 ou reserve o valor.",
+ "promo": {
+  "titulo": "Fechamento do ano sem susto",
+  "texto": "A 42 ADM organiza suas contas a receber, projeta o imposto de dezembro e monta o fluxo de caixa de 2027 junto com o seu contador."
+ },
+ "chamada": "Empresário, imposto que chega antes do dinheiro pede planejamento.",
+ "rodape": "Conteúdo informativo, não é recomendação de investimento nem parecer contábil. Mercado: 2/12/2026. Agro: 1º e 2/12.",
+ "fontes": [
+  {
+   "titulo": "Portal Alerta: PIB recua 0,4% no 3º tri",
+   "url": "https://www.portalalerta.com.br/index.php/2026/12/02/pib-recua-04-no-terceiro-trimestre-e-registra-primeira-queda-desde-2021/"
+  },
+  {
+   "titulo": "DGABC: fechamento do mercado 2/12",
+   "url": "https://www.dgabc.com.br/Noticia/4372067/fechamento-do-mercado-financeiro"
+  },
+  {
+   "titulo": "InfoMoney: Boletim Focus 30/11",
+   "url": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-30112026/"
+  },
+  {
+   "titulo": "Revista Empreende: Simples e receitas não recebidas",
+   "url": "https://revistaempreende.com.br/simples-receitas-nao-recebidas-apuracao-dezembro-2026/"
+  },
+  {
+   "titulo": "Brasil em Folhas: alíquota da CBS até 9/12",
+   "url": "https://brasilemfolhas.com.br/2026/12/senado-preve-aprovar-aliquota-da-cbs-ate-9-de-dezembro/"
+  },
+  {
+   "titulo": "Sincovaga: 13º deve injetar R$ 399,1 bi",
+   "url": "https://www.sincovaganoticias.com.br/13o-salario-deve-injetar-r-3991-bilhoes-na-economia-mas-endividamento-limita-consumo/"
+  },
+  {
+   "titulo": "FitoApp: boi gordo em MT",
+   "url": "https://fitoapp.com.br/cotacoes/boi-gordo-mt/"
+  },
+  {
+   "titulo": "FitoApp: soja por praça",
+   "url": "https://fitoapp.com.br/cotacoes/soja/"
+  },
+  {
+   "titulo": "Imea via WebTV Paracatu: soja em novembro",
+   "url": "https://www.webtvparacatu.com.br/noticias/soja-cai-3-68-em-chicago-em-novembro-mas-preco-sobe-em-mato-grosso-com-dolar-forte-aponta-imea"
+  },
+  {
+   "titulo": "Folha Agrícola: soja em Paranaguá",
+   "url": "https://folhaagricola.com.br/2026/12/02/soja-amplia-sequencia-de-quedas-em-paranagua-apos-atingir-maior-preco-do-ano/"
+  }
+ ]
+}
