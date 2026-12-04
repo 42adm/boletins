@@ -1,0 +1,203 @@
+{
+ "data_extenso": "Sexta-feira, 4 de dezembro de 2026",
+ "saudacao": "Bom dia e boa sexta! ☀️ O dólar disparou com a dúvida sobre as contas do governo, a indústria caiu de novo e o Simples tem prazo até 20/12. No campo, boi firme no Araguaia e plantio da soja concluído em MT.",
+ "resumo": [
+  "Dólar subiu <b>1,77%</b> e fechou a <b>R$ 5,69</b> ontem (3/12); Ibovespa caiu <b>1,11%</b>, aos <b>170.703</b> pontos.",
+  "Governo prepara pacote fiscal de até <b>R$ 80 bilhões</b>, que pode ser apresentado só na segunda (<b>7/12</b>).",
+  "Indústria caiu <b>0,2%</b> em outubro, a 3ª queda seguida (IBGE).",
+  "Simples: quem optou por pagar IBS e CBS fora do DAS pode desistir até <b>20/12</b>.",
+  "Campo: boi a <b>R$ 372,50</b> em Barra do Garças; MT plantou <b>13,05 milhões</b> de hectares de soja."
+ ],
+ "secoes": [
+  {
+   "tag": "ECONOMIA",
+   "titulo": "Dúvida fiscal empurra o dólar para cima",
+   "cards": [
+    {
+     "rotulo": "Juros básicos (Selic)",
+     "valor": "13,75%",
+     "sub": "ao ano · Copom 8 e 9/12",
+     "cor": "escuro"
+    },
+    {
+     "rotulo": "Dólar (fechamento 3/12)",
+     "valor": "R$ 5,69",
+     "sub": "+1,77% no dia",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "Inflação esperada 2026",
+     "valor": "5,17%",
+     "sub": "Boletim Focus de 30/11",
+     "cor": "azul"
+    },
+    {
+     "rotulo": "Indústria (outubro)",
+     "valor": "-0,2%",
+     "sub": "3ª queda seguida · IBGE",
+     "cor": "vermelho"
+    }
+   ],
+   "texto": "O governo tirou do pacote a mudança nos pisos de saúde e educação, e dólar e juros futuros subiram. O pacote deve somar <b>R$ 70 a 80 bilhões</b> (cerca de <b>R$ 50 bi</b> em cortes e <b>R$ 20 bi</b> em arrecadação). Em 12 meses, a indústria caiu <b>2,8%</b>.",
+   "pratica": "dólar instável até o pacote sair: quem compra insumo importado deve fechar câmbio aos poucos e repassar preço com cuidado. Evite dívida nova antes do Copom de 9/12."
+  },
+  {
+   "tag": "IMPOSTOS",
+   "titulo": "Simples: prazo para rever a opção do IBS e da CBS",
+   "blocos": [
+    {
+     "titulo": "Desistência até 20/12",
+     "texto": "Empresas do Simples que optaram por pagar <b>IBS e CBS fora do DAS</b> no 1º semestre de 2027 podem cancelar a escolha até <b>20/12</b>. Quem não optou segue pagando tudo no DAS, sem fazer nada."
+    },
+    {
+     "titulo": "Alíquota da CBS",
+     "texto": "O relator no Senado quer recalcular e aprovar a alíquota de referência da CBS até <b>9/12</b>; o prazo final é <b>15/12</b>. O pacote fiscal também estuda limitar as <b>compensações tributárias</b> de empresas."
+    }
+   ],
+   "pratica": "se você optou por pagar IBS e CBS fora do DAS, revise com o contador se a escolha ainda compensa (clientes que aproveitam crédito) antes de 20/12."
+  },
+  {
+   "tag": "EMPRESÁRIO",
+   "titulo": "Último fim de semana do Feirão Limpa Nome",
+   "blocos": [
+    {
+     "titulo": "Inadimplência recorde",
+     "texto": "A Serasa conta <b>84,2 milhões</b> de pessoas com o nome sujo, <b>51,1%</b> dos adultos. As dívidas somam <b>R$ 597,4 bilhões</b>, média de <b>R$ 7.093,83</b> por pessoa."
+    },
+    {
+     "titulo": "Feirão vai até domingo",
+     "texto": "O Feirão Limpa Nome termina em <b>6/12</b>, às 23h59, com <b>3,3 mil</b> empresas parceiras oferecendo renegociação. Cliente que limpa o nome pode voltar a comprar a prazo."
+    }
+   ],
+   "pratica": "com metade dos adultos negativada, venda a prazo só com consulta do CPF. Tem cliente devendo? Ofereça um acordo de fim de ano com desconto para pagamento à vista."
+  },
+  {
+   "tag": "CAMPO",
+   "titulo": "Boi firme no Araguaia, plantio concluído em MT",
+   "texto": "O Imea confirmou o fim do plantio da soja em MT: <b>13,05 milhões</b> de hectares e <b>48,88 milhões</b> de toneladas previstas. A média em MT caiu <b>0,46%</b> (<b>R$ 138,05</b>); Paranaguá subiu <b>1,29%</b>.",
+   "tabela": {
+    "colunas": [
+     "Região · praça",
+     "",
+     "Preço (R$)",
+     "Data"
+    ],
+    "linhas": [
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Barra do Garças · boi",
+      "valores": [
+       "372,50 /@",
+       "3/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Vila Rica · boi",
+      "valores": [
+       "371,00 /@",
+       "3/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Barra do Garças · soja",
+      "valores": [
+       "147,38 /sc",
+       "2/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Sorriso · soja (Imea)",
+      "valores": [
+       "137,75 /sc",
+       "3/12"
+      ]
+     },
+     {
+      "regiao": "PORTO",
+      "praca": "Paranaguá · soja (Cepea)",
+      "valores": [
+       "166,14 /sc",
+       "3/12"
+      ]
+     }
+    ],
+    "nota": "Saca de 60 kg; arroba de 15 kg. Fontes: Imea/Scot, FitoApp, Cepea. Canarana: sem cotação publicada."
+   },
+   "pratica_rotulo": "Para o produtor do Araguaia:",
+   "pratica": "dólar alto ajuda o preço da soja: aproveite para travar mais uma parte da safra. No boi, a arroba segue firme; negocie animais prontos na 1ª quinzena."
+  }
+ ],
+ "prazos": [
+  {
+   "data": "6/12",
+   "texto": "Fim do Feirão Limpa Nome"
+  },
+  {
+   "data": "7/12",
+   "texto": "Pacote fiscal e Focus"
+  },
+  {
+   "data": "9/12",
+   "texto": "Copom"
+  },
+  {
+   "data": "20/12",
+   "texto": "Simples: rever IBS/CBS"
+  }
+ ],
+ "dica": "com o dólar a <b>R$ 5,69</b>, uma compra de <b>US$ 10.000</b> custa cerca de <b>R$ 56.864</b>. Cada <b>10 centavos</b> a mais na moeda somam <b>R$ 1.000</b>. Feche o câmbio em partes.",
+ "promo": {
+  "titulo": "Preço certo com dólar instável",
+  "texto": "A 42 ADM calcula o impacto do câmbio e dos novos impostos nos seus custos e monta o fluxo de caixa de 2027 para você decidir com números."
+ },
+ "chamada": "Empresário, quem conhece o próprio custo não perde margem.",
+ "rodape": "Conteúdo informativo, não é recomendação de investimento nem parecer contábil. Mercado: 3/12/2026. Agro: 2 e 3/12.",
+ "fontes": [
+  {
+   "titulo": "O Repórter: fechamento 3/12",
+   "url": "https://oreporter.com/economia/dolar-sobe-56864-ibovespa-recua-3-dezembro-2026"
+  },
+  {
+   "titulo": "DGABC: pacote fiscal",
+   "url": "https://www.dgabc.com.br/Noticia/4372305/governo-prepara-novo-pacote-fiscal-com-impacto-de-ate-rs-80-bilhoes"
+  },
+  {
+   "titulo": "O Povo: Focus 30/11",
+   "url": "https://www.opovo.com.br/noticias/economia/2026/11/30/mercado-eleva-projecoes-de-inflacao-e-dolar-para-2026.html"
+  },
+  {
+   "titulo": "ACIANF: Simples até 20/12",
+   "url": "https://www.acianf.com.br/noticias/CACBpedeadiamentodareformatribut%C3%A1riapara2028,eempresasdoSimplest%C3%AAmat%C3%A920dedezembroparareveraop%C3%A7%C3%A3opeloIBSepelaCBS"
+  },
+  {
+   "titulo": "Jota: CBS até 9/12",
+   "url": "https://jota.info/coberturas-especiais/pulso-da-reforma/aliquota-da-cbs-relator-no-senado-preve-recalculo-e-aprovacao-ate-9-de-dezembro"
+  },
+  {
+   "titulo": "Brasil Inovador: Serasa",
+   "url": "https://brasilinovador.com.br/serasa-inicia-feirao-limpa-nome-com-33-mil-empresas-diante-de-volume-recorde-de-inadimplencia-no-pais/"
+  },
+  {
+   "titulo": "FitoApp: boi MT",
+   "url": "https://fitoapp.com.br/cotacoes/boi-gordo-mt/"
+  },
+  {
+   "titulo": "FitoApp: soja",
+   "url": "https://fitoapp.com.br/cotacoes/soja/"
+  },
+  {
+   "titulo": "Sou News: soja",
+   "url": "https://sounews.com.br/soja-sobe-em-chicago-e-no-parana-e-saca-segue-a-r-167-em-paranagua-e-rio-grande/"
+  },
+  {
+   "titulo": "VG Notícias: plantio MT",
+   "url": "https://www.vgnoticias.com.br/vgn-agro/apos-chuvas-irregulares-mt-conclui-plantio-da-soja-e-mira-a-safrinha/155869"
+  }
+ ]
+}

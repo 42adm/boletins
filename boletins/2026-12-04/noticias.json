@@ -1,0 +1,104 @@
+{
+ "date": "04 · 12 · 2026",
+ "data_curta": "04/12",
+ "noticias": [
+  {
+   "id": "01-dolar-fiscal",
+   "tag": "DÓLAR",
+   "kicker": "Fechamento de quinta · 3/12",
+   "headline": "Dólar <em>dispara</em> com dúvida fiscal",
+   "stats": [
+    {"text": "5,69", "label": "dólar (R$)"},
+    {"text": "+1,77%", "label": "alta no dia"}
+   ],
+   "note": "Ibovespa caiu 1,11%, aos 170.703 pontos",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Compra insumo importado? Feche o câmbio aos poucos e revise preços.",
+   "whatsapp": "*Dólar dispara com dúvida fiscal* 💵\n\nO dólar subiu *1,77%* ontem (3/12) e fechou a *R$ 5,69*. O Ibovespa caiu *1,11%*, aos *170.703* pontos. O mercado reagiu à retirada da mudança nos pisos de saúde e educação do pacote fiscal.\n\n👉 *Na prática:* quem compra insumo importado deve fechar câmbio aos poucos e repassar preço com cuidado.\n\n_Boletim Matinal 42 ADM · 04/12_"
+  },
+  {
+   "id": "02-pacote-fiscal",
+   "tag": "ECONOMIA",
+   "kicker": "Governo · pacote fiscal",
+   "headline": "Pacote fiscal de até <em>R$ 80 bi</em>",
+   "stats": [
+    {"text": "R$50bi", "label": "em corte de gastos"},
+    {"text": "7/12", "label": "possível anúncio"}
+   ],
+   "note": "Mais R$ 20 bi em reforço da arrecadação",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Evite dívida nova até o pacote sair e o Copom decidir em 9/12.",
+   "whatsapp": "*Pacote fiscal de até R$ 80 bilhões* 🏛️\n\nO governo prepara um pacote de *R$ 70 a 80 bilhões*: cerca de *R$ 50 bilhões* em corte de despesas e *R$ 20 bilhões* em mais arrecadação, incluindo limite às compensações tributárias de empresas. A apresentação pode ficar para segunda (*7/12*).\n\n👉 *Na prática:* evite dívida nova até o pacote sair e o Copom decidir os juros em *9/12*.\n\n_Boletim Matinal 42 ADM · 04/12_"
+  },
+  {
+   "id": "03-industria",
+   "tag": "ALERTA",
+   "kicker": "IBGE · outubro",
+   "headline": "Indústria cai pelo <em>3º mês</em> seguido",
+   "stats": [
+    {"text": "-0,2%", "label": "contra setembro"},
+    {"text": "-2,8%", "label": "contra out/2025"}
+   ],
+   "note": "Mercado esperava alta de 0,5%",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Fornecedor da indústria: confira prazos de pagamento e estoques.",
+   "whatsapp": "*Indústria cai pelo 3º mês seguido* 🏭\n\nA produção industrial caiu *0,2%* em outubro, segundo o IBGE, quando o mercado esperava alta. Na comparação com outubro de 2025, a queda é de *2,8%*.\n\n👉 *Na prática:* se você vende para a indústria, confira prazos de pagamento dos clientes e não aumente estoque agora.\n\n_Boletim Matinal 42 ADM · 04/12_"
+  },
+  {
+   "id": "04-simples-ibs-cbs",
+   "tag": "IMPOSTOS",
+   "kicker": "Simples Nacional · reforma",
+   "headline": "Simples: rever IBS e CBS <em>até 20/12</em>",
+   "stats": [
+    {"text": "20/12", "label": "prazo para desistir"},
+    {"text": "15/12", "label": "alíquota da CBS"}
+   ],
+   "note": "Vale para quem optou por pagar fora do DAS",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Revise com o contador se pagar fora do DAS ainda compensa.",
+   "whatsapp": "*Simples: rever IBS e CBS até 20/12* 🧾\n\nEmpresas do Simples que optaram por pagar *IBS e CBS fora do DAS* no 1º semestre de 2027 podem cancelar a escolha até *20/12*. Quem não optou segue pagando tudo no DAS. A alíquota da CBS deve ser aprovada até *15/12*.\n\n👉 *Na prática:* revise com o contador se a opção ainda compensa para os seus clientes antes do prazo.\n\n_Boletim Matinal 42 ADM · 04/12_"
+  },
+  {
+   "id": "05-feirao-serasa",
+   "tag": "COBRANÇA",
+   "kicker": "Serasa · termina em 6/12",
+   "headline": "Metade dos adultos com <em>nome sujo</em>",
+   "stats": [
+    {"text": "84,2mi", "label": "pessoas negativadas"},
+    {"text": "51,1%", "label": "dos adultos"}
+   ],
+   "note": "Feirão Limpa Nome termina domingo (6/12)",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Venda a prazo só com consulta do CPF. Ofereça acordo à vista.",
+   "whatsapp": "*Metade dos adultos com nome sujo* ⚠️\n\nA Serasa conta *84,2 milhões* de pessoas negativadas, *51,1%* dos adultos, com dívidas de *R$ 597,4 bilhões*. O Feirão Limpa Nome termina no domingo (*6/12*).\n\n👉 *Na prática:* venda a prazo só com consulta do CPF. Tem cliente devendo? Ofereça um acordo de fim de ano para pagamento à vista.\n\n_Boletim Matinal 42 ADM · 04/12_"
+  },
+  {
+   "id": "06-campo-araguaia",
+   "tag": "CAMPO",
+   "kicker": "Imea/Scot · 3/12",
+   "headline": "Boi firme no <em>Araguaia</em>",
+   "stats": [
+    {"text": "372,50", "label": "boi Barra do Garças"},
+    {"text": "13,05", "label": "mi ha de soja em MT"}
+   ],
+   "note": "Plantio da soja concluído em Mato Grosso",
+   "takeLabel": "PARA O PRODUTOR",
+   "take": "Dólar alto ajuda a soja: trave mais uma parte da safra.",
+   "whatsapp": "*Boi firme no Araguaia* 🐂\n\nA arroba do boi fechou a *R$ 372,50* em Barra do Garças e *R$ 371,00* em Vila Rica (3/12). O Imea confirmou o fim do plantio da soja em MT: *13,05 milhões* de hectares e *48,88 milhões* de toneladas previstas.\n\n👉 *Para o produtor:* com dólar alto, aproveite para travar mais uma parte da soja. No boi, negocie animais prontos na 1ª quinzena.\n\n_Boletim Matinal 42 ADM · 04/12_"
+  },
+  {
+   "id": "07-dica-dolar",
+   "tag": "DICA DO DIA",
+   "kicker": "Conta simples",
+   "headline": "Quanto o dólar <em>pesa</em> na compra",
+   "stats": [
+    {"text": "R$0,10", "label": "a mais no dólar"},
+    {"text": "R$1mil", "label": "a cada US$ 10 mil"}
+   ],
+   "note": "US$ 10 mil hoje custam cerca de R$ 56.864",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Feche o câmbio em partes e atualize a tabela de preços.",
+   "whatsapp": "*Quanto o dólar pesa na sua compra* 💡\n\nCom o dólar a *R$ 5,69*, uma compra de *US$ 10.000* custa cerca de *R$ 56.864*. Cada *10 centavos* a mais na moeda somam *R$ 1.000* à conta.\n\n👉 *Na prática:* se depende de insumo importado, feche o câmbio em partes e atualize a tabela de preços.\n\n_Boletim Matinal 42 ADM · 04/12_"
+  }
+ ]
+}
