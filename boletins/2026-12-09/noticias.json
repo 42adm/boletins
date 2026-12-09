@@ -1,0 +1,146 @@
+{
+ "date": "09 · 12 · 2026",
+ "data_curta": "09/12",
+ "noticias": [
+  {
+   "id": "01-copom-hoje",
+   "tag": "JUROS",
+   "kicker": "Copom · decisão hoje, 18h30",
+   "headline": "Copom deve manter <em>juro alto</em>",
+   "stats": [
+    {
+     "text": "13,75%",
+     "label": "Selic ao ano"
+    },
+    {
+     "text": "2º tri",
+     "label": "1º corte (2027)"
+    }
+   ],
+   "note": "Fed (EUA) também decide juros hoje",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Crédito segue caro no 1º semestre de 2027: quite primeiro as dívidas mais caras.",
+   "whatsapp": "*Copom deve manter o juro alto hoje* 📊\n\nO Banco Central anuncia a Selic hoje, às *18h30*, e o mercado espera a taxa mantida em *13,75%* ao ano. Os bancos só veem o primeiro corte a partir do *2º trimestre de 2027*. O Fed, nos EUA, também decide juros hoje.\n\n👉 *Na prática:* não conte com crédito mais barato no 1º semestre de 2027. Quite primeiro as dívidas mais caras.\n\n_Boletim Matinal 42 ADM · 09/12_"
+  },
+  {
+   "id": "02-pacote-fiscal",
+   "tag": "ECONOMIA",
+   "kicker": "Governo · anunciado em 7/12",
+   "headline": "Pacote fiscal de <em>R$ 100 bi</em>",
+   "stats": [
+    {
+     "text": "R$78bi",
+     "label": "em cortes (2027)"
+    },
+    {
+     "text": "R$22bi",
+     "label": "em arrecadação"
+    }
+   ],
+   "note": "Impacto total de R$ 100,4 bi em 2027",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Usa créditos de impostos para pagar INSS? Fale com o contador já.",
+   "whatsapp": "*Pacote fiscal de R$ 100 bilhões* 🏛️\n\nO governo anunciou um pacote com impacto de *R$ 100,4 bilhões* em 2027: *R$ 78,4 bilhões* em cortes de gastos e *R$ 22 bilhões* em arrecadação. Para empresas, o pacote proíbe abater débito previdenciário com crédito de outros impostos e sobe a CSLL dos bancos de *20% para 25%*.\n\n👉 *Na prática:* se a empresa usa créditos de impostos para pagar o INSS, converse com o contador: o caixa de 2027 pode precisar de mais dinheiro para a folha.\n\n_Boletim Matinal 42 ADM · 09/12_"
+  },
+  {
+   "id": "03-dolar-bolsa",
+   "tag": "DÓLAR",
+   "kicker": "Fechamento de terça · 8/12",
+   "headline": "Dólar sobe e Bolsa cai <em>6 dias</em> seguidos",
+   "stats": [
+    {
+     "text": "5,72",
+     "label": "dólar (R$)"
+    },
+    {
+     "text": "-0,68%",
+     "label": "Ibovespa no dia"
+    }
+   ],
+   "note": "Ibovespa fechou aos 167.726 pontos",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Depende de importado? Feche o câmbio em partes e revise preços.",
+   "whatsapp": "*Dólar sobe e Bolsa cai pelo 6º dia seguido* 💵\n\nO dólar subiu *0,58%* ontem (8/12) e fechou a *R$ 5,72*. O Ibovespa caiu *0,68%*, aos *167.726* pontos, na 6ª queda seguida. O mercado desconfiou do pacote fiscal e espera os juros de hoje no Brasil e nos EUA.\n\n👉 *Na prática:* se você compra insumo importado, feche o câmbio em partes e revise a tabela de preços.\n\n_Boletim Matinal 42 ADM · 09/12_"
+  },
+  {
+   "id": "04-cbs-simples",
+   "tag": "IMPOSTOS",
+   "kicker": "Reforma tributária · dezembro",
+   "headline": "CBS sai até 15/12; Simples <em>até 20/12</em>",
+   "stats": [
+    {
+     "text": "11,3%",
+     "label": "CBS calculada (TCU)"
+    },
+    {
+     "text": "20/12",
+     "label": "prazo do Simples"
+    }
+   ],
+   "note": "Se o Senado não votar, vale a do TCU",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Optou por IBS e CBS fora do DAS? Reveja com o contador até 20/12.",
+   "whatsapp": "*CBS sai até 15/12; Simples tem prazo até 20/12* 🧾\n\nO Senado tem até *15/12* para fixar a alíquota da CBS de 2027. Se não votar, vale a de *11,3%* calculada pelo TCU. No Simples, quem optou por pagar IBS e CBS fora do DAS pode desistir até *20/12*.\n\n👉 *Na prática:* revise com o contador se a opção ainda compensa antes do prazo.\n\n_Boletim Matinal 42 ADM · 09/12_"
+  },
+  {
+   "id": "05-inadimplencia-empresas",
+   "tag": "COBRANÇA",
+   "kicker": "Serasa · empresas",
+   "headline": "<em>9,4 milhões</em> de empresas em atraso",
+   "stats": [
+    {
+     "text": "+12%",
+     "label": "em um ano"
+    },
+    {
+     "text": "95,2%",
+     "label": "são micro e pequenas"
+    }
+   ],
+   "note": "Feirão Limpa Nome prorrogado até 18/12",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Venda a prazo só com consulta. Cobre os atrasados até 18/12.",
+   "whatsapp": "*9,4 milhões de empresas com contas em atraso* ⚠️\n\nA Serasa conta *9,4 milhões* de empresas inadimplentes, *12%* a mais que há um ano. Micro e pequenas são *95,2%* delas. O Feirão Limpa Nome foi prorrogado até *18/12*, mesmo dia da 2ª parcela do 13º.\n\n👉 *Na prática:* venda a prazo só com consulta do CPF ou CNPJ e cobre os clientes atrasados até 18/12.\n\n_Boletim Matinal 42 ADM · 09/12_"
+  },
+  {
+   "id": "06-campo-araguaia",
+   "tag": "CAMPO",
+   "kicker": "Imea/Scot · 8/12",
+   "headline": "Boi firme no <em>Araguaia</em>",
+   "stats": [
+    {
+     "text": "373,10",
+     "label": "boi Barra do Garças"
+    },
+    {
+     "text": "151,77",
+     "label": "soja Barra do Garças"
+    }
+   ],
+   "note": "Imea elevou a demanda da soja de MT em 2%",
+   "takeLabel": "PARA O PRODUTOR",
+   "take": "Soja vale mais em Barra do Garças que em Sorriso: compare o frete.",
+   "whatsapp": "*Boi firme no Araguaia* 🐂\n\nA arroba do boi fechou a *R$ 373,10* em Barra do Garças e *R$ 371,00* em Vila Rica (8/12). A soja ficou em *R$ 151,77* a saca em Barra do Garças, contra *R$ 147,77* em Sorriso. O Imea elevou a demanda pela soja de MT para *50,13 milhões* de toneladas.\n\n👉 *Para o produtor:* compare o frete antes de vender e aproveite a arroba acima da média de MT.\n\n_Boletim Matinal 42 ADM · 09/12_"
+  },
+  {
+   "id": "07-dica-13",
+   "tag": "DICA DO DIA",
+   "kicker": "Conta simples",
+   "headline": "13º de 2027 <em>sem empréstimo</em>",
+   "stats": [
+    {
+     "text": "1/12",
+     "label": "da folha por mês"
+    },
+    {
+     "text": "2.500",
+     "label": "R$/mês (folha 30 mil)"
+    }
+   ],
+   "note": "Guarde todo mês, a partir de janeiro",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Abra uma reserva só para o 13º e deposite todo mês.",
+   "whatsapp": "*13º do ano que vem sem empréstimo* 💡\n\nGuarde *1/12 da folha* todo mês. Com folha de *R$ 30.000*, são *R$ 2.500* por mês, e o 13º de dezembro já está pago sem precisar de crédito caro.\n\n👉 *Na prática:* abra uma reserva só para o 13º e deposite todo mês, junto com o pagamento da folha.\n\n_Boletim Matinal 42 ADM · 09/12_"
+  }
+ ]
+}

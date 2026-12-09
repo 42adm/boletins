@@ -1,0 +1,211 @@
+{
+ "data_extenso": "Quarta-feira, 9 de dezembro de 2026",
+ "saudacao": "Bom dia e boa quarta! ☀️ Dia de Copom, pacote fiscal de R$ 100 bilhões e dólar em alta. No campo, boi firme no Araguaia.",
+ "resumo": [
+  "Copom decide hoje, às <b>18h30</b>; o mercado espera a Selic mantida em <b>13,75%</b>.",
+  "Pacote fiscal de <b>R$ 100,4 bilhões</b> em 2027: <b>R$ 78,4 bi</b> em cortes e <b>R$ 22 bi</b> em arrecadação.",
+  "Dólar subiu <b>0,58%</b> e fechou a <b>R$ 5,72</b> ontem (8/12); Ibovespa caiu pela <b>6ª vez seguida</b>.",
+  "<b>9,4 milhões</b> de empresas estão com contas em atraso, alta de <b>12%</b> em um ano (Serasa).",
+  "Campo: boi a <b>R$ 373,10</b> em Barra do Garças; demanda pela soja de MT sobe a <b>50,13 mi</b> de t."
+ ],
+ "secoes": [
+  {
+   "tag": "ECONOMIA",
+   "titulo": "Dia de Copom com o pacote fiscal na mesa",
+   "cards": [
+    {
+     "rotulo": "Juros básicos (Selic)",
+     "valor": "13,75%",
+     "sub": "ao ano · decisão hoje",
+     "cor": "escuro"
+    },
+    {
+     "rotulo": "Dólar (fechamento 8/12)",
+     "valor": "R$ 5,72",
+     "sub": "+0,58% no dia",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "Inflação esperada 2026",
+     "valor": "5,18%",
+     "sub": "Boletim Focus de 7/12",
+     "cor": "azul"
+    },
+    {
+     "rotulo": "PIB esperado 2027",
+     "valor": "0,71%",
+     "sub": "era 0,9% · Focus de 7/12",
+     "cor": "vermelho"
+    }
+   ],
+   "texto": "O governo anunciou na segunda (7/12) um pacote de <b>R$ 100,4 bilhões</b> para 2027, e o mercado desconfiou: o Ibovespa caiu <b>0,68%</b>, aos <b>167.726</b> pontos. Bancos só veem corte de juros a partir do 2º trimestre de 2027.",
+   "pratica": "juro alto por mais tempo: não conte com crédito mais barato no 1º semestre de 2027. Priorize quitar dívidas caras e evite estoque parado."
+  },
+  {
+   "tag": "IMPOSTOS",
+   "titulo": "Pacote mexe com compensações; CBS sai até 15/12",
+   "blocos": [
+    {
+     "titulo": "O que muda para empresas",
+     "texto": "O pacote proíbe a <b>compensação cruzada</b>: débito previdenciário não poderá ser abatido com crédito de outros impostos. Também sobe a CSLL dos bancos de <b>20% para 25%</b> e cria IOF em novas LCI e LCA."
+    },
+    {
+     "titulo": "Reforma tributária",
+     "texto": "O Senado tem até <b>15/12</b> para fixar a alíquota da CBS de 2027; se não votar, vale a de <b>11,3%</b> calculada pelo TCU. No Simples, quem optou por pagar IBS e CBS fora do DAS pode desistir até <b>20/12</b>."
+    }
+   ],
+   "pratica": "se a empresa usa créditos de impostos para pagar o INSS, converse com o contador agora: o caixa de 2027 pode precisar de mais dinheiro para a folha."
+  },
+  {
+   "tag": "EMPRESÁRIO",
+   "titulo": "Inadimplência de empresas em alta antes do Natal",
+   "blocos": [
+    {
+     "titulo": "Empresas com contas em atraso",
+     "texto": "A Serasa conta <b>9,4 milhões</b> de empresas inadimplentes, <b>12%</b> a mais que há um ano. Micro e pequenas são <b>95,2%</b> delas."
+    },
+    {
+     "titulo": "Natal incerto e Feirão prorrogado",
+     "texto": "Em pesquisa da Serasa, <b>43,2%</b> das empresas não sabem prever as vendas de Natal. O Feirão Limpa Nome foi prorrogado até <b>18/12</b>, mesmo dia da 2ª parcela do 13º."
+    }
+   ],
+   "pratica": "venda a prazo só com consulta do CPF ou CNPJ e cobre os atrasados até 18/12, quando o 13º entra na conta."
+  },
+  {
+   "tag": "CAMPO",
+   "titulo": "Boi firme no Araguaia e mais demanda pela soja",
+   "texto": "O Imea elevou a demanda pela soja de MT na safra 2026/27 para <b>50,13 milhões</b> de t (+<b>2,01%</b>). A média do boi em MT ficou em <b>R$ 373,98</b>/@.",
+   "tabela": {
+    "colunas": [
+     "Região · praça",
+     "",
+     "Preço (R$)",
+     "Data"
+    ],
+    "linhas": [
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Barra do Garças · boi",
+      "valores": [
+       "373,10 /@",
+       "8/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Vila Rica · boi",
+      "valores": [
+       "371,00 /@",
+       "8/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Barra do Garças · soja",
+      "valores": [
+       "151,77 /sc",
+       "8/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Sorriso · soja",
+      "valores": [
+       "147,77 /sc",
+       "8/12"
+      ]
+     },
+     {
+      "regiao": "PORTO",
+      "praca": "Paranaguá · soja",
+      "valores": [
+       "175,77 /sc",
+       "8/12"
+      ]
+     }
+    ],
+    "nota": "Saca de 60 kg; arroba de 15 kg. Fontes: Imea/Scot e FitoApp. Canarana: sem cotação publicada."
+   },
+   "pratica_rotulo": "Para o produtor do Araguaia:",
+   "pratica": "a soja vale cerca de R$ 4 a mais em Barra do Garças que em Sorriso; compare o frete antes de vender."
+  }
+ ],
+ "prazos": [
+  {
+   "data": "9/12",
+   "texto": "Copom"
+  },
+  {
+   "data": "15/12",
+   "texto": "CBS e DeRE"
+  },
+  {
+   "data": "18/12",
+   "texto": "13º (2ª parcela)"
+  },
+  {
+   "data": "20/12",
+   "texto": "Simples: IBS/CBS"
+  }
+ ],
+ "dica": "separe o 13º do ano que vem desde já: guarde <b>1/12 da folha</b> todo mês. Com folha de <b>R$ 30.000</b>, são <b>R$ 2.500</b> por mês, sem precisar de empréstimo em dezembro.",
+ "promo": {
+  "titulo": "Caixa pronto para 2027",
+  "texto": "A 42 ADM monta o fluxo de caixa de 2027 com juros altos, novos impostos e 13º já provisionado, para você decidir com números."
+ },
+ "chamada": "Empresário, com juro alto, dinheiro parado em cliente atrasado custa caro.",
+ "rodape": "Conteúdo informativo, não é recomendação de investimento nem parecer contábil. Mercado: 8/12/2026. Agro: 8/12/2026.",
+ "fontes": [
+  {
+   "titulo": "Money Times: fechamento 8/12",
+   "url": "https://www.moneytimes.com.br/tempo-real-ibovespa-8-12-26-lils-davs/"
+  },
+  {
+   "titulo": "SBT News: Copom hoje",
+   "url": "https://sbtnews.sbt.com.br/noticia/economia/copom-define-juros-nesta-quarta-9-expectativa-e-de-manutencao-da-taxa"
+  },
+  {
+   "titulo": "Sou Brasília: Focus 7/12",
+   "url": "https://soubrasilia.com/focus-7-dezembro-2026-ipca-5-18-selic-13-75-pib-2027-0-71/"
+  },
+  {
+   "titulo": "Diário RO: pacote fiscal",
+   "url": "https://www.diarioro.com.br/2026/12/08/pacote-fiscal-do-governo-lula-preve-cortes-de-gastos-e-novos-impostos-sobre-bancos-e-big-techs/"
+  },
+  {
+   "titulo": "Spedy: alíquota da CBS",
+   "url": "https://spedy.com.br/blog/aliquota-da-cbs-no-senado"
+  },
+  {
+   "titulo": "Mixvale: Simples até 20/12",
+   "url": "https://www.mixvale.com.br/2026/12/06/simples-nacional-permite-cancelar-opcao-de-ibs-e-cbs-ate-20-12-2026/"
+  },
+  {
+   "titulo": "O Hoje: inadimplência de empresas",
+   "url": "https://ohoje.com/2026/12/07/inadimplencia-recorde-exige-atencao-redobrada-de-pequenos-negocios-no-fim-do-ano/"
+  },
+  {
+   "titulo": "ACIA: Serasa e o Natal",
+   "url": "https://aciara.com.br/serasa-das-empresas-nao-preveem-vendas-de-natal/"
+  },
+  {
+   "titulo": "NSC Total: Feirão até 18/12",
+   "url": "https://www.nsctotal.com.br/economia/com-13o-salario-no-bolso-consumidores-ganham-prazo-ate-18-de-dezembro-no-feirao-serasa-limpa-nome"
+  },
+  {
+   "titulo": "FitoApp: boi MT",
+   "url": "https://fitoapp.com.br/cotacoes/boi-gordo-mt/"
+  },
+  {
+   "titulo": "FitoApp: soja",
+   "url": "https://fitoapp.com.br/cotacoes/soja/"
+  },
+  {
+   "titulo": "Piranot: Imea soja MT",
+   "url": "https://www.piranot.com.br/2026/12/08/noticias/economia/imea-soja-mato-grosso-demanda/"
+  }
+ ]
+}
