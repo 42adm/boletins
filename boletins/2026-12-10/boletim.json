@@ -1,0 +1,203 @@
+{
+ "data_extenso": "Quinta-feira, 10 de dezembro de 2026",
+ "saudacao": "Bom dia e boa quinta! ☀️ Selic mantida, juros em alta nos EUA e o Senado aprovou a CBS de 10,5% para 2027. No Natal, varejo projeta vendas estáveis.",
+ "resumo": [
+  "Copom manteve a Selic em <b>13,75%</b>, por unanimidade, na última reunião de 2026.",
+  "O Fed subiu os juros dos EUA em <b>0,25 ponto</b>, para <b>4% a 4,25%</b> ao ano.",
+  "Dólar caiu <b>0,57%</b> e fechou a <b>R$ 5,68</b>; Ibovespa teve a 1ª alta de dezembro (<b>+0,16%</b>).",
+  "Senado aprovou a CBS de <b>10,5%</b> para 2027, abaixo dos <b>11,3%</b> do TCU.",
+  "Natal: CNC projeta <b>R$ 103,7 bilhões</b> em vendas, alta real de só <b>0,4%</b>."
+ ],
+ "secoes": [
+  {
+   "tag": "ECONOMIA",
+   "titulo": "Selic parada no Brasil, juro subindo nos EUA",
+   "cards": [
+    {
+     "rotulo": "Juros básicos (Selic)",
+     "valor": "13,75%",
+     "sub": "mantida em 9/12",
+     "cor": "escuro"
+    },
+    {
+     "rotulo": "Dólar (fechamento 9/12)",
+     "valor": "R$ 5,68",
+     "sub": "-0,57% no dia",
+     "cor": "verde"
+    },
+    {
+     "rotulo": "Juros nos EUA (Fed)",
+     "valor": "4,25%",
+     "sub": "teto · alta de 0,25 ponto",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "Inflação esperada 2026",
+     "valor": "5,18%",
+     "sub": "Boletim Focus de 7/12",
+     "cor": "azul"
+    }
+   ],
+   "texto": "Foi a 2ª reunião seguida sem corte, depois de cinco reduções em 2026. O BC disse que vai manter a <b>restrição adequada</b> e não deu sinal de quando volta a cortar. O Ibovespa subiu <b>0,16%</b>, aos <b>167.989</b> pontos.",
+   "pratica": "juro alto até pelo menos o início de 2027: renegocie dívidas caras agora e evite capital de giro novo sem necessidade."
+  },
+  {
+   "tag": "IMPOSTOS",
+   "titulo": "CBS de 10,5% aprovada para 2027",
+   "blocos": [
+    {
+     "titulo": "O que foi aprovado",
+     "texto": "O Senado aprovou na quarta (9/12) a alíquota de referência da CBS de <b>10,5%</b> para 2027, <b>0,8 ponto</b> abaixo do cálculo do TCU. O texto segue para promulgação."
+    },
+    {
+     "titulo": "O que muda em janeiro",
+     "texto": "A CBS substitui <b>PIS e Cofins</b> em 2027 e o IPI é zerado (exceto na Zona Franca). O crédito do imposto vai exigir a <b>nota fiscal do fornecedor</b>."
+    }
+   ],
+   "pratica": "revise com o contador a formação de preço de 2027 e cobre nota fiscal de todos os fornecedores: sem nota, sem crédito. No Simples, o prazo para rever IBS/CBS é 20/12."
+  },
+  {
+   "tag": "EMPRESÁRIO",
+   "titulo": "Natal com vendas estáveis e tíquete maior",
+   "blocos": [
+    {
+     "titulo": "Projeção da CNC",
+     "texto": "O comércio deve vender <b>R$ 103,7 bilhões</b> no Natal, alta real de <b>0,4%</b>. Vestuário responde por <b>35%</b> e supermercados por <b>31%</b>. A cesta de Natal está <b>7,1%</b> mais cara."
+    },
+    {
+     "titulo": "Presentes",
+     "texto": "A Abecs e o Datafolha estimam <b>R$ 57,5 bilhões</b> em presentes, com tíquete médio de <b>R$ 547</b> (era R$ 503 em 2025). <b>64%</b> pretendem presentear."
+    }
+   ],
+   "pratica": "o volume não deve crescer, mas o cliente gasta mais por compra: monte kits e combos e evite descontos que comem a margem."
+  },
+  {
+   "tag": "CAMPO",
+   "titulo": "Araguaia segue acima da média de MT",
+   "texto": "Últimas cotações publicadas (8/12). A média do boi em MT ficou em <b>R$ 373,98</b>/@ e a da soja em <b>R$ 147,41</b>/sc. Em Chicago, a soja fechou a <b>1.266,25</b> centavos de dólar por bushel (+0,14%).",
+   "tabela": {
+    "colunas": [
+     "Região · praça",
+     "",
+     "Preço (R$)",
+     "Data"
+    ],
+    "linhas": [
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Barra do Garças · boi",
+      "valores": [
+       "373,10 /@",
+       "8/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Vila Rica · boi",
+      "valores": [
+       "371,00 /@",
+       "8/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Barra do Garças · soja",
+      "valores": [
+       "151,77 /sc",
+       "8/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Sorriso · soja",
+      "valores": [
+       "147,77 /sc",
+       "8/12"
+      ]
+     },
+     {
+      "regiao": "PORTO",
+      "praca": "Paranaguá · soja",
+      "valores": [
+       "175,77 /sc",
+       "8/12"
+      ]
+     }
+    ],
+    "nota": "Saca de 60 kg; arroba de 15 kg. Fontes: Imea/Scot e FitoApp. Canarana: sem cotação publicada."
+   },
+   "pratica_rotulo": "Para o produtor do Araguaia:",
+   "pratica": "com dólar mais baixo, a soja perde um pouco de força: siga vendendo em partes. A CBS de 2027 também vale para compra de insumos; guarde todas as notas."
+  }
+ ],
+ "prazos": [
+  {
+   "data": "18/12",
+   "texto": "13º (2ª parcela)"
+  },
+  {
+   "data": "18/12",
+   "texto": "Fim do Feirão"
+  },
+  {
+   "data": "20/12",
+   "texto": "Simples: IBS/CBS"
+  },
+  {
+   "data": "Jan/27",
+   "texto": "CBS no lugar de PIS/Cofins"
+  }
+ ],
+ "dica": "num produto de <b>R$ 100</b> com lucro de <b>R$ 30</b>, um desconto de <b>10%</b> baixa o lucro para <b>R$ 20</b>. Para ganhar o mesmo, você precisa vender <b>50% a mais</b>. Prefira kit ou brinde a desconto direto.",
+ "promo": {
+  "titulo": "Preço certo para a CBS de 2027",
+  "texto": "A 42 ADM revisa custos, margens e preços com a nova CBS e monta o fluxo de caixa de 2027 para você entrar no ano sem surpresa."
+ },
+ "chamada": "Empresário, imposto novo pede preço revisado antes de janeiro.",
+ "rodape": "Conteúdo informativo, não é recomendação de investimento nem parecer contábil. Mercado: 9/12/2026. Agro: 8/12/2026.",
+ "fontes": [
+  {
+   "titulo": "CNN Brasil: Copom 9/12",
+   "url": "https://www.cnnbrasil.com.br/economia/money/macroeconomia/copom-9-12-2026/"
+  },
+  {
+   "titulo": "Suno: Copom mantém Selic",
+   "url": "https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/"
+  },
+  {
+   "titulo": "SpaceMoney: fechamento 9/12",
+   "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-09-12-2026"
+  },
+  {
+   "titulo": "Sou Brasília: Focus 7/12",
+   "url": "https://soubrasilia.com/focus-7-dezembro-2026-ipca-5-18-selic-13-75-pib-2027-0-71/"
+  },
+  {
+   "titulo": "Agência Senado: CBS 10,5%",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/09/senado-fixa-em-10-5-a-aliquota-de-referencia-da-cbs-novo-tributo-para-2027"
+  },
+  {
+   "titulo": "Mixvale: Simples até 20/12",
+   "url": "https://www.mixvale.com.br/2026/12/06/simples-nacional-permite-cancelar-opcao-de-ibs-e-cbs-ate-20-12-2026/"
+  },
+  {
+   "titulo": "ACIA: CNC e o Natal",
+   "url": "https://aciara.com.br/cnc-projeta-bilhoes-em-vendas-no-comercio-no-natal-de-2026/"
+  },
+  {
+   "titulo": "Mercado&Consumo: presentes",
+   "url": "https://mercadoeconsumo.com.br/08/12/2026/noticias-varejo/varejo-deve-movimentar-r-575-bilhoes-com-presentes-de-natal/"
+  },
+  {
+   "titulo": "FitoApp: boi MT",
+   "url": "https://fitoapp.com.br/cotacoes/boi-gordo-mt/"
+  },
+  {
+   "titulo": "FitoApp: soja",
+   "url": "https://fitoapp.com.br/cotacoes/soja/"
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "date": "10 · 12 · 2026",
+ "data_curta": "10/12",
+ "noticias": [
+  {
+   "id": "01-selic-mantida",
+   "tag": "JUROS",
+   "kicker": "Copom · decisão de 9/12",
+   "headline": "Selic fica em <em>13,75%</em>",
+   "stats": [
+    {"text": "13,75%", "label": "Selic ao ano"},
+    {"text": "2ª", "label": "reunião sem corte"}
+   ],
+   "note": "Decisão unânime, sem sinal de novo corte",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Juro alto por mais tempo: renegocie as dívidas mais caras agora.",
+   "whatsapp": "*Selic fica em 13,75%* 📊\n\nO Copom manteve a Selic em *13,75%* ao ano, por unanimidade, na última reunião de 2026. Foi a *2ª reunião seguida* sem corte, e o Banco Central não deu sinal de quando volta a cortar.\n\n👉 *Na prática:* juro alto por mais tempo. Renegocie as dívidas mais caras agora e evite capital de giro novo sem necessidade.\n\n_Boletim Matinal 42 ADM · 10/12_"
+  },
+  {
+   "id": "02-fed-dolar",
+   "tag": "DÓLAR",
+   "kicker": "Fechamento de quarta · 9/12",
+   "headline": "Fed sobe juro e <em>dólar cai</em>",
+   "stats": [
+    {"text": "5,68", "label": "dólar (R$)"},
+    {"text": "-0,57%", "label": "no dia"}
+   ],
+   "note": "Fed elevou o juro dos EUA para 4% a 4,25%",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Aproveite a queda para fechar parte do câmbio de 2027.",
+   "whatsapp": "*Fed sobe juro e dólar cai* 💵\n\nO Fed subiu os juros dos EUA em *0,25 ponto*, para *4% a 4,25%* ao ano. Mesmo assim, o dólar caiu *0,57%* e fechou a *R$ 5,68* ontem (9/12). O Ibovespa teve a 1ª alta de dezembro, *+0,16%*, aos *167.989* pontos.\n\n👉 *Na prática:* se você depende de importado, aproveite a queda para fechar parte do câmbio de 2027.\n\n_Boletim Matinal 42 ADM · 10/12_"
+  },
+  {
+   "id": "03-cbs-aprovada",
+   "tag": "IMPOSTOS",
+   "kicker": "Senado · aprovada em 9/12",
+   "headline": "CBS de <em>10,5%</em> aprovada para 2027",
+   "stats": [
+    {"text": "10,5%", "label": "CBS em 2027"},
+    {"text": "11,3%", "label": "cálculo do TCU"}
+   ],
+   "note": "Substitui PIS e Cofins a partir de janeiro",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Revise preços de 2027 e cobre nota de todo fornecedor.",
+   "whatsapp": "*CBS de 10,5% aprovada para 2027* 🧾\n\nO Senado aprovou a alíquota de referência da CBS de *10,5%* para 2027, *0,8 ponto* abaixo dos *11,3%* calculados pelo TCU. A CBS substitui *PIS e Cofins* em janeiro, e o crédito do imposto vai exigir a nota fiscal do fornecedor.\n\n👉 *Na prática:* revise com o contador a formação de preço de 2027 e cobre nota fiscal de todos os fornecedores.\n\n_Boletim Matinal 42 ADM · 10/12_"
+  },
+  {
+   "id": "04-natal-vendas",
+   "tag": "VENDAS",
+   "kicker": "CNC e Abecs · Natal 2026",
+   "headline": "Natal estável, <em>tíquete maior</em>",
+   "stats": [
+    {"text": "+0,4%", "label": "vendas (real)"},
+    {"text": "R$547", "label": "tíquete médio"}
+   ],
+   "note": "Cesta de Natal está 7,1% mais cara",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Monte kits e combos; evite descontos que comem a margem.",
+   "whatsapp": "*Natal com vendas estáveis e tíquete maior* 🎄\n\nA CNC projeta *R$ 103,7 bilhões* em vendas no Natal, alta real de só *0,4%*. Já o gasto com presentes deve somar *R$ 57,5 bilhões*, com tíquete médio de *R$ 547* (era R$ 503). A cesta de Natal está *7,1%* mais cara.\n\n👉 *Na prática:* o cliente gasta mais por compra. Monte kits e combos e evite descontos que comem a margem.\n\n_Boletim Matinal 42 ADM · 10/12_"
+  },
+  {
+   "id": "05-campo-araguaia",
+   "tag": "CAMPO",
+   "kicker": "Imea/Scot · 8/12",
+   "headline": "Araguaia acima da <em>média de MT</em>",
+   "stats": [
+    {"text": "373,10", "label": "boi Barra do Garças"},
+    {"text": "151,77", "label": "soja Barra do Garças"}
+   ],
+   "note": "Média MT: boi R$ 373,98 · soja R$ 147,41",
+   "takeLabel": "PARA O PRODUTOR",
+   "take": "Venda a soja em partes e guarde todas as notas de insumos.",
+   "whatsapp": "*Araguaia acima da média de MT* 🐂\n\nNas últimas cotações publicadas (8/12), o boi ficou em *R$ 373,10* em Barra do Garças e *R$ 371,00* em Vila Rica. A soja em Barra do Garças valia *R$ 151,77*, acima da média de MT (*R$ 147,41*).\n\n👉 *Para o produtor:* siga vendendo a soja em partes e guarde todas as notas de insumos para a CBS de 2027.\n\n_Boletim Matinal 42 ADM · 10/12_"
+  },
+  {
+   "id": "06-dica-desconto",
+   "tag": "DICA DO DIA",
+   "kicker": "Conta simples",
+   "headline": "Quanto custa dar <em>10% de desconto</em>",
+   "stats": [
+    {"text": "R$20", "label": "lucro após desconto"},
+    {"text": "+50%", "label": "vendas para compensar"}
+   ],
+   "note": "Produto de R$ 100 com lucro de R$ 30",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Prefira kit ou brinde a desconto direto no preço.",
+   "whatsapp": "*Quanto custa dar 10% de desconto* 💡\n\nNum produto de *R$ 100* com lucro de *R$ 30*, um desconto de *10%* baixa o lucro para *R$ 20*. Para ganhar o mesmo, você precisa vender *50% a mais*.\n\n👉 *Na prática:* no Natal, prefira kit ou brinde a desconto direto no preço.\n\n_Boletim Matinal 42 ADM · 10/12_"
+  }
+ ]
+}
