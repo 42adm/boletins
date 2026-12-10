@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>Relay das capas</title><meta name="robots" content="noindex"></head>
+<body><p id="s">Enviando capas para o WhatsApp Web…</p>
+<script>
+// Usado pela rotina do Boletim: aberto como popup pelo WhatsApp Web, manda as capas do dia para a janela que abriu.
+// Uso: relay.html?dia=AAAA-MM-DD&ids=01-x,02-y
+(async () => {
+  const p = new URLSearchParams(location.search), dia = p.get('dia'), ids = (p.get('ids') || '').split(',').filter(Boolean);
+  const s = document.getElementById('s');
+  if (!window.opener || !/^\d{4}-\d{2}-\d{2}$/.test(dia || '')) { s.textContent = 'Sem janela de origem ou dia inválido.'; return; }
+  for (const id of ids) {
+    if (!/^[\w-]+$/.test(id)) continue;
+    const r = await fetch(`../../boletins/${dia}/whatsapp/capa-${id}.jpg`);
+    if (!r.ok) { s.textContent = 'Falhou: ' + id; continue; }
+    const blob = await r.blob();
+    window.opener.postMessage({ id, blob }, 'https://web.whatsapp.com');
+  }
+  s.textContent = 'Capas enviadas: ' + ids.length;
+})();
+</script></body></html>
