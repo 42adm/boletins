@@ -1,0 +1,176 @@
+{
+ "data_extenso": "Sexta-feira, 11 de dezembro de 2026",
+ "saudacao": "Bom dia e boa sexta! ☀️ O dólar disparou para perto de R$ 5,80, a Câmara aprovou parte do pacote fiscal e o varejo segue parado. No campo, o USDA manteve a safra de soja do Brasil.",
+ "resumo": [
+  "Dólar subiu <b>1,69%</b> e fechou a <b>R$ 5,78</b> ontem (10/12); Ibovespa caiu <b>1,51%</b>, aos <b>165.566</b> pontos.",
+  "Câmara aprovou o projeto do pacote fiscal, com cerca de <b>R$ 18 bilhões</b> de arrecadação em 2027; texto vai ao Senado.",
+  "Varejo cresceu só <b>0,1%</b> em outubro, 3º mês de estabilidade; serviços caíram <b>0,3%</b>.",
+  "USDA manteve a safra de soja do Brasil em <b>186 milhões</b> de toneladas.",
+  "Campo: boi a <b>R$ 373,10</b> em Barra do Garças; soja a <b>R$ 149,64</b> na mesma praça."
+ ],
+ "secoes": [
+  {
+   "tag": "ECONOMIA",
+   "titulo": "Dólar perto de R$ 5,80 com dúvida fiscal",
+   "cards": [
+    {
+     "rotulo": "Dólar (fechamento 10/12)",
+     "valor": "R$ 5,78",
+     "sub": "+1,69% no dia",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "Ibovespa (10/12)",
+     "valor": "165.566",
+     "sub": "-1,51% no dia",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "Juros básicos (Selic)",
+     "valor": "13,75%",
+     "sub": "ao ano · mantida em 9/12",
+     "cor": "escuro"
+    }
+   ],
+   "texto": "O mercado duvidou do ajuste fiscal: a PEC foi alterada no Senado (corte em emendas caiu de 30% para 10%) e volta à Câmara.",
+   "pratica": "dólar instável: quem compra insumo importado deve fechar câmbio em partes e revisar a tabela de preços antes de janeiro."
+  },
+  {
+   "tag": "IMPOSTOS",
+   "titulo": "Câmara aprova o projeto do pacote fiscal",
+   "blocos": [
+    {
+     "titulo": "O que foi aprovado",
+     "texto": "Por <b>361 a 122</b>, a Câmara aprovou o projeto que sobe a CSLL dos bancos de <b>20% para 25%</b>, cria a Cide de <b>5%</b> sobre grandes plataformas digitais e cobra IR de <b>5%</b> sobre novas LCI, LCA, CRI e CRA."
+    },
+    {
+     "titulo": "Sistema S e próximos passos",
+     "texto": "A retenção sobre contribuições ao Sistema S sobe de <b>3,5% para 7%</b>. O texto segue para o Senado."
+    }
+   ],
+   "pratica": "crédito bancário pode ficar mais caro com a CSLL maior: renegocie taxas agora. Se você aplica sobras em LCI ou LCA, os papéis já comprados seguem isentos."
+  },
+  {
+   "tag": "EMPRESÁRIO",
+   "titulo": "Varejo parado pelo 3º mês seguido",
+   "blocos": [
+    {
+     "titulo": "Vendas de outubro",
+     "texto": "O varejo cresceu <b>0,1%</b> em outubro (IBGE) e acumula <b>1,7%</b> no ano. Só os supermercados subiram (<b>+1,1%</b>); vestuário caiu <b>1,5%</b> e móveis e eletros, <b>1,4%</b>."
+    },
+    {
+     "titulo": "Serviços em queda",
+     "texto": "O volume de serviços caiu <b>0,3%</b> em outubro e <b>1,3%</b> contra outubro de 2025."
+    }
+   ],
+   "pratica": "não conte com um dezembro muito acima do ano passado: compre estoque com cautela e reforce a cobrança antes do 13º acabar."
+  },
+  {
+   "tag": "CAMPO",
+   "titulo": "USDA mantém soja do Brasil em 186 mi t",
+   "texto": "O USDA manteve a safra 2026/27 do Brasil em <b>186 milhões</b> de t e elevou os estoques mundiais para <b>124,06 milhões</b> de t. Em Chicago, a soja subiu pela 3ª vez seguida (janeiro a <b>US$ 12,72</b>/bushel).",
+   "tabela": {
+    "colunas": [
+     "Região · praça",
+     "",
+     "Preço (R$)",
+     "Data"
+    ],
+    "linhas": [
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Barra do Garças · boi",
+      "valores": [
+       "373,10 /@",
+       "9/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Barra do Garças · soja",
+      "valores": [
+       "149,64 /sc",
+       "9/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Sorriso · soja",
+      "valores": [
+       "145,64 /sc",
+       "9/12"
+      ]
+     },
+     {
+      "regiao": "PORTO",
+      "praca": "Paranaguá · soja",
+      "valores": [
+       "173,64 /sc",
+       "9/12"
+      ]
+     }
+    ],
+    "nota": "Saca de 60 kg; arroba de 15 kg. Fontes: Imea/Scot e FitoApp. Média MT: boi R$ 373,98/@ e soja R$ 145,28/sc."
+   },
+   "pratica_rotulo": "Para o produtor do Araguaia:",
+   "pratica": "dólar perto de R$ 5,80 e Chicago em alta ajudam o preço da soja: aproveite para travar mais uma parte da safra."
+  }
+ ],
+ "prazos": [
+  {
+   "data": "14/12",
+   "texto": "Boletim Focus"
+  },
+  {
+   "data": "18/12",
+   "texto": "13º (2ª parcela)"
+  },
+  {
+   "data": "18/12",
+   "texto": "Fim do Feirão"
+  },
+  {
+   "data": "20/12",
+   "texto": "Simples: IBS/CBS"
+  }
+ ],
+ "dica": "monte uma reserva de caixa de <b>3 meses</b> de despesas fixas. Se a empresa gasta <b>R$ 40.000</b> por mês, a meta é <b>R$ 120.000</b>. Comece guardando <b>5%</b> do faturamento todo mês.",
+ "promo": {
+  "titulo": "Caixa forte para 2027",
+  "texto": "A 42 ADM organiza seu fluxo de caixa, monta a reserva de emergência e renegocia dívidas para você entrar em 2027 com folga."
+ },
+ "chamada": "Empresário, em ano de juro alto, caixa guardado vale mais que venda a prazo.",
+ "rodape": "Conteúdo informativo, não é recomendação de investimento nem parecer contábil. Mercado: 10/12/2026. Agro: 9 e 10/12/2026.",
+ "fontes": [
+  {
+   "titulo": "O Repórter: fechamento 10/12",
+   "url": "https://oreporter.com/economia/dolar-sobe-169-ibovespa-cai-151-fechamento-10-dezembro-2026"
+  },
+  {
+   "titulo": "News Rondônia: Câmara aprova pacote",
+   "url": "https://newsrondonia.com.br/politica/2026/12/10/camara-dos-deputados-aprova-projeto-de-pacote-fiscal-do-governo"
+  },
+  {
+   "titulo": "Suno: Copom mantém Selic",
+   "url": "https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/"
+  },
+  {
+   "titulo": "Sago: varejo de outubro",
+   "url": "https://www.sagoinvestimentos.com.br/post/vendas-varejo-outubro-2026-ibge-supermercados"
+  },
+  {
+   "titulo": "Canal Rural: USDA dezembro",
+   "url": "https://www.canalrural.com.br/agricultura/projeto-soja-brasil/usda-mantem-projecao-para-safra-brasileira-de-soja-2026-27-confira-os-numeros-do-relatorio-de-dezembro/"
+  },
+  {
+   "titulo": "Floresta Notícias: soja 10/12",
+   "url": "https://www.florestanoticias.com/2026/12/10/dolar-e-chicago-sobem-e-impulsionam-negocios-da-soja-confira-os-dados-de-mercado/"
+  },
+  {
+   "titulo": "FitoApp: boi MT",
+   "url": "https://fitoapp.com.br/cotacoes/boi-gordo-mt/"
+  }
+ ]
+}

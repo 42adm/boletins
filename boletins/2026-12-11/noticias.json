@@ -1,0 +1,90 @@
+{
+ "date": "11 · 12 · 2026",
+ "data_curta": "11/12",
+ "noticias": [
+  {
+   "id": "01-dolar-dispara",
+   "tag": "DÓLAR",
+   "kicker": "Fechamento de quinta · 10/12",
+   "headline": "Dólar dispara para <em>R$ 5,78</em>",
+   "stats": [
+    {"text": "+1,69%", "label": "dólar no dia"},
+    {"text": "-1,51%", "label": "Ibovespa no dia"}
+   ],
+   "note": "Ibovespa fechou aos 165.566 pontos",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Depende de importado? Feche o câmbio em partes e revise preços.",
+   "whatsapp": "*Dólar dispara para R$ 5,78* 💵\n\nO dólar subiu *1,69%* ontem (10/12) e fechou a *R$ 5,78*. O Ibovespa caiu *1,51%*, aos *165.566* pontos. O mercado duvidou do alcance do ajuste fiscal, e a alta de juros nos EUA também pesou.\n\n👉 *Na prática:* se você compra insumo importado, feche o câmbio em partes e revise a tabela de preços antes de janeiro.\n\n_Boletim Matinal 42 ADM · 11/12_"
+  },
+  {
+   "id": "02-pacote-camara",
+   "tag": "IMPOSTOS",
+   "kicker": "Câmara · 361 a 122",
+   "headline": "Câmara aprova <em>pacote fiscal</em>",
+   "stats": [
+    {"text": "25%", "label": "CSLL dos bancos"},
+    {"text": "5%", "label": "IR em novas LCI/LCA"}
+   ],
+   "note": "Texto segue agora para o Senado",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Crédito pode encarecer: renegocie as taxas com o banco agora.",
+   "whatsapp": "*Câmara aprova projeto do pacote fiscal* 🏛️\n\nPor *361 a 122*, a Câmara aprovou o projeto que sobe a CSLL dos bancos de *20% para 25%*, cria a Cide de *5%* sobre grandes plataformas digitais e cobra IR de *5%* sobre novas LCI, LCA, CRI e CRA. A arrecadação prevista é de cerca de *R$ 18 bilhões* em 2027. O texto vai ao Senado.\n\n👉 *Na prática:* crédito bancário pode ficar mais caro. Renegocie as taxas agora. Papéis já comprados seguem isentos.\n\n_Boletim Matinal 42 ADM · 11/12_"
+  },
+  {
+   "id": "03-varejo-parado",
+   "tag": "VENDAS",
+   "kicker": "IBGE · outubro",
+   "headline": "Varejo parado pelo <em>3º mês</em>",
+   "stats": [
+    {"text": "+0,1%", "label": "varejo em outubro"},
+    {"text": "-0,3%", "label": "serviços em outubro"}
+   ],
+   "note": "Só supermercados subiram (+1,1%)",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Compre estoque com cautela e reforce a cobrança antes do 13º.",
+   "whatsapp": "*Varejo parado pelo 3º mês seguido* 🛒\n\nO varejo cresceu só *0,1%* em outubro (IBGE). Supermercados subiram *1,1%*, mas vestuário caiu *1,5%* e móveis e eletros, *1,4%*. O volume de serviços caiu *0,3%* no mês.\n\n👉 *Na prática:* não conte com um dezembro muito acima do ano passado. Compre estoque com cautela e reforce a cobrança.\n\n_Boletim Matinal 42 ADM · 11/12_"
+  },
+  {
+   "id": "04-usda-soja",
+   "tag": "CAMPO",
+   "kicker": "USDA · relatório de dezembro",
+   "headline": "USDA mantém soja do Brasil em <em>186 mi t</em>",
+   "stats": [
+    {"text": "186", "label": "mi t no Brasil"},
+    {"text": "12,72", "label": "US$/bushel Chicago"}
+   ],
+   "note": "Estoques mundiais subiram a 124,06 mi t",
+   "takeLabel": "PARA O PRODUTOR",
+   "take": "Dólar alto e Chicago em alta: trave mais uma parte da safra.",
+   "whatsapp": "*USDA mantém soja do Brasil em 186 milhões de t* 🌱\n\nO USDA manteve a safra 2026/27 do Brasil em *186 milhões* de toneladas e elevou os estoques mundiais para *124,06 milhões*. Em Chicago, a soja subiu pela 3ª vez seguida, com o contrato de janeiro a *US$ 12,72* por bushel.\n\n👉 *Para o produtor:* dólar perto de R$ 5,80 e Chicago em alta ajudam o preço. Aproveite para travar mais uma parte da safra.\n\n_Boletim Matinal 42 ADM · 11/12_"
+  },
+  {
+   "id": "05-campo-araguaia",
+   "tag": "CAMPO",
+   "kicker": "Imea/Scot · 9/12",
+   "headline": "Boi firme no <em>Araguaia</em>",
+   "stats": [
+    {"text": "373,10", "label": "boi Barra do Garças"},
+    {"text": "149,64", "label": "soja Barra do Garças"}
+   ],
+   "note": "Média MT: soja R$ 145,28 · boi R$ 373,98",
+   "takeLabel": "PARA O PRODUTOR",
+   "take": "Soja vale mais no Araguaia que em Sorriso: compare o frete.",
+   "whatsapp": "*Boi firme no Araguaia* 🐂\n\nEm 9/12, a arroba do boi ficou em *R$ 373,10* em Barra do Garças e *R$ 371,00* em Vila Rica. A soja valia *R$ 149,64* em Barra do Garças, contra *R$ 145,64* em Sorriso e média de *R$ 145,28* em MT.\n\n👉 *Para o produtor:* compare o frete antes de vender e aproveite a arroba firme.\n\n_Boletim Matinal 42 ADM · 11/12_"
+  },
+  {
+   "id": "06-dica-reserva",
+   "tag": "DICA DO DIA",
+   "kicker": "Conta simples",
+   "headline": "Reserva de caixa de <em>3 meses</em>",
+   "stats": [
+    {"text": "120mil", "label": "R$ p/ despesa de 40 mil"},
+    {"text": "5%", "label": "do faturamento/mês"}
+   ],
+   "note": "Guarde todo mês até chegar à meta",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Separe a reserva numa conta só para emergências.",
+   "whatsapp": "*Reserva de caixa de 3 meses* 💡\n\nMonte uma reserva de *3 meses* de despesas fixas. Se a empresa gasta *R$ 40.000* por mês, a meta é *R$ 120.000*. Comece guardando *5%* do faturamento todo mês.\n\n👉 *Na prática:* separe a reserva numa conta só para emergências e não use para capital de giro.\n\n_Boletim Matinal 42 ADM · 11/12_"
+  }
+ ]
+}
