@@ -1,0 +1,195 @@
+{
+ "data_extenso": "Sábado, 12 de dezembro de 2026",
+ "saudacao": "Bom dia e bom sábado! ☀️ Resumo da semana: Selic mantida, inflação de alimentos acelerou, a Bolsa caiu 3% e o Congresso concluiu a PEC do ajuste fiscal. Os números de mercado são do fechamento de sexta (11/12).",
+ "resumo": [
+  "Na semana, o dólar subiu <b>0,74%</b> e fechou a <b>R$ 5,75</b> na sexta; o Ibovespa caiu <b>3%</b>, aos <b>165.174</b> pontos.",
+  "Inflação (IPCA) foi de <b>0,36%</b> em novembro; alimentos subiram <b>1,70%</b>. Em 12 meses, <b>4,82%</b>.",
+  "Câmara aprovou a PEC do ajuste fiscal em 2º turno por <b>362 a 121</b>; o teto de alta real dos gastos cai de <b>2,5%</b> para <b>1,8%</b> ao ano.",
+  "Serasa: <b>43,2%</b> das empresas não sabem prever as vendas de Natal.",
+  "Campo: soja a <b>R$ 150,54</b> e boi a <b>R$ 371,00</b> em Barra do Garças."
+ ],
+ "secoes": [
+  {
+   "tag": "ECONOMIA",
+   "titulo": "Semana de Bolsa em queda e inflação maior",
+   "cards": [
+    {
+     "rotulo": "Dólar (sexta 11/12)",
+     "valor": "R$ 5,75",
+     "sub": "+0,74% na semana",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "Ibovespa (sexta 11/12)",
+     "valor": "165.174",
+     "sub": "-3% na semana",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "Juros básicos (Selic)",
+     "valor": "13,75%",
+     "sub": "ao ano · mantida em 9/12",
+     "cor": "escuro"
+    },
+    {
+     "rotulo": "IPCA novembro",
+     "valor": "0,36%",
+     "sub": "4,82% em 12 meses",
+     "cor": "vermelho"
+    }
+   ],
+   "texto": "Na sexta, o dólar caiu <b>0,54%</b>, mas subiu na semana. Alimentos subiram <b>1,70%</b> em novembro, maior alta desde abril de 2022 (tomate <b>+43,36%</b>, carnes <b>+3,54%</b>).",
+   "pratica": "com alimentos e insumos subindo, revise custos e preços agora. Evite dívida nova cara."
+  },
+  {
+   "tag": "IMPOSTOS",
+   "titulo": "PEC do ajuste fiscal aprovada",
+   "blocos": [
+    {
+     "titulo": "O que muda",
+     "texto": "A Câmara concluiu a PEC na sexta (11/12), por <b>362 a 121</b>. A alta real dos gastos cai de <b>2,5%</b> para <b>1,8%</b> ao ano e as emendas têm corte de <b>10%</b>."
+    },
+    {
+     "titulo": "Próximos passos",
+     "texto": "A PEC não precisa de sanção. O projeto que sobe a CSLL dos bancos e cria a Cide de <b>5%</b> sobre plataformas digitais seguiu para o Senado."
+    }
+   ],
+   "pratica": "gasto público mais contido pode aliviar os juros no médio prazo, mas não conte com crédito barato em 2027."
+  },
+  {
+   "tag": "EMPRESÁRIO",
+   "titulo": "Natal incerto para as empresas",
+   "blocos": [
+    {
+     "titulo": "Pesquisa Serasa",
+     "texto": "Entre <b>801</b> empresas, <b>43,2%</b> não sabem prever as vendas de Natal; <b>31,3%</b> esperam crescer."
+    },
+    {
+     "titulo": "Crédito faz diferença",
+     "texto": "Das empresas que usaram crédito para a data, <b>58,7%</b> esperam vender mais; entre as que usaram recursos próprios, <b>37,4%</b>."
+    }
+   ],
+   "pratica": "compre estoque com base nas vendas reais de dezembro do ano passado e só pegue crédito se a margem cobrir os juros."
+  },
+  {
+   "tag": "CAMPO",
+   "titulo": "Soja firme no Araguaia; milho cai em Chicago",
+   "texto": "Em Chicago, a soja (janeiro) fechou a sexta a <b>US$ 12,64</b>/bushel, alta de <b>0,16%</b> na semana. O milho (março) caiu <b>3,53%</b> na semana, a <b>US$ 4,44</b> (CNN Brasil).",
+   "tabela": {
+    "colunas": [
+     "Região · praça",
+     "",
+     "Preço (R$)",
+     "Data"
+    ],
+    "linhas": [
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Barra do Garças · soja",
+      "valores": [
+       "150,54 /sc",
+       "11/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Barra do Garças · boi",
+      "valores": [
+       "371,00 /@",
+       "10/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Vila Rica · boi",
+      "valores": [
+       "371,00 /@",
+       "10/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Sorriso · soja",
+      "valores": [
+       "146,54 /sc",
+       "11/12"
+      ]
+     },
+     {
+      "regiao": "PORTO",
+      "praca": "Paranaguá · soja",
+      "valores": [
+       "174,54 /sc",
+       "11/12"
+      ]
+     }
+    ],
+    "nota": "Saca de 60 kg; arroba de 15 kg. Fontes: FitoApp (Imea/Scot e Deral). Média MT: soja R$ 146,18/sc (11/12) e boi R$ 372,38/@ (10/12)."
+   },
+   "pratica_rotulo": "Para o produtor do Araguaia:",
+   "pratica": "a soja em Barra do Garças está acima da média de MT. Compare o preço local com o frete antes de vender."
+  }
+ ],
+ "prazos": [
+  {
+   "data": "14/12",
+   "texto": "Boletim Focus"
+  },
+  {
+   "data": "18/12",
+   "texto": "13º (2ª parcela)"
+  },
+  {
+   "data": "18/12",
+   "texto": "Fim do Feirão"
+  },
+  {
+   "data": "20/12",
+   "texto": "Simples: IBS/CBS"
+  }
+ ],
+ "dica": "repasse a inflação para o preço. Se um produto custa <b>R$ 100</b> e é vendido a <b>R$ 130</b>, o lucro é <b>R$ 30</b>. Com o custo <b>4,82%</b> maior (IPCA de 12 meses), o lucro cai para <b>R$ 25,18</b>: <b>16%</b> a menos.",
+ "promo": {
+  "titulo": "Preço certo em 2027",
+  "texto": "A 42 ADM revisa seus custos, calcula a margem de cada produto e monta a tabela de preços para você não perder lucro com a inflação."
+ },
+ "chamada": "Empresário, quem não revisa o preço paga a inflação do próprio bolso.",
+ "rodape": "Conteúdo informativo, não é recomendação de investimento nem parecer contábil. Mercado: 11/12/2026. Agro: 10 e 11/12/2026.",
+ "fontes": [
+  {
+   "titulo": "Itabira Online: fechamento da semana",
+   "url": "https://itabiraonline.com.br/2026/12/11/dolar-fecha-em-queda-a-r-575-mas-acumula-alta-na-semana-ibovespa-recua-3/"
+  },
+  {
+   "titulo": "IBGE: IPCA de novembro",
+   "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49020-com-alta-em-alimentacao-e-bebidas-inflacao-acelera-para-0-36-em-novembro"
+  },
+  {
+   "titulo": "ABCD News: PEC do ajuste fiscal",
+   "url": "https://www.abcdnews.com.br/noticia/camara-conclui-votacao-da-pec-do-ajuste-fiscal-e-texto-vai-a-promulgacao-nesta-sexta"
+  },
+  {
+   "titulo": "Suno: Copom mantém Selic",
+   "url": "https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/"
+  },
+  {
+   "titulo": "ACIA Araçatuba: Serasa e o Natal",
+   "url": "https://aciara.com.br/serasa-das-empresas-nao-preveem-vendas-de-natal/"
+  },
+  {
+   "titulo": "CNN Brasil: soja em Chicago",
+   "url": "https://www.cnnbrasil.com.br/agro/soja-fecha-em-baixa-em-chicago-com-pressao-da-oferta-sul-americana/"
+  },
+  {
+   "titulo": "FitoApp: soja",
+   "url": "https://fitoapp.com.br/cotacoes/soja/"
+  },
+  {
+   "titulo": "FitoApp: boi MT",
+   "url": "https://fitoapp.com.br/cotacoes/boi-gordo-mt/"
+  }
+ ]
+}

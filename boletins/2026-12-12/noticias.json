@@ -1,0 +1,126 @@
+{
+ "date": "12 · 12 · 2026",
+ "data_curta": "12/12",
+ "noticias": [
+  {
+   "id": "01-bolsa-semana",
+   "tag": "MERCADO",
+   "kicker": "Fechamento de sexta · 11/12",
+   "headline": "Bolsa cai <em>3%</em> na semana",
+   "stats": [
+    {
+     "text": "-3%",
+     "label": "Ibovespa na semana"
+    },
+    {
+     "text": "+0,74%",
+     "label": "dólar na semana"
+    }
+   ],
+   "note": "Dólar fechou a sexta a R$ 5,75",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Juro alto segue: evite dívida nova cara e proteja o caixa.",
+   "whatsapp": "*Bolsa cai 3% na semana* 📉\n\nO Ibovespa fechou a sexta (11/12) aos *165.174* pontos e perdeu *3%* na semana. O dólar caiu *0,54%* na sexta, a *R$ 5,75*, mas subiu *0,74%* na semana.\n\n👉 *Na prática:* o mercado segue nervoso e o juro continua alto. Evite dívida nova cara e proteja o caixa.\n\n_Boletim Matinal 42 ADM · 12/12_"
+  },
+  {
+   "id": "02-inflacao-alimentos",
+   "tag": "INFLAÇÃO",
+   "kicker": "IBGE · novembro",
+   "headline": "Alimentos sobem <em>1,70%</em> em novembro",
+   "stats": [
+    {
+     "text": "0,36%",
+     "label": "IPCA no mês"
+    },
+    {
+     "text": "4,82%",
+     "label": "IPCA em 12 meses"
+    }
+   ],
+   "note": "Maior alta de alimentos desde abril de 2022",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Revise custos e a tabela de preços antes de janeiro.",
+   "whatsapp": "*Alimentos sobem 1,70% em novembro* 🍅\n\nA inflação (IPCA) foi de *0,36%* em novembro e chegou a *4,82%* em 12 meses. Alimentos subiram *1,70%*, a maior alta desde abril de 2022. O tomate subiu *43,36%* e as carnes, *3,54%*.\n\n👉 *Na prática:* revise seus custos e a tabela de preços antes de janeiro.\n\n_Boletim Matinal 42 ADM · 12/12_"
+  },
+  {
+   "id": "03-pec-fiscal",
+   "tag": "IMPOSTOS",
+   "kicker": "Câmara · 362 a 121",
+   "headline": "PEC do ajuste fiscal <em>aprovada</em>",
+   "stats": [
+    {
+     "text": "1,8%",
+     "label": "teto de alta real dos gastos"
+    },
+    {
+     "text": "-10%",
+     "label": "nas emendas"
+    }
+   ],
+   "note": "Antes, o teto era de 2,5% ao ano",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Não conte com crédito barato em 2027.",
+   "whatsapp": "*PEC do ajuste fiscal aprovada* 🏛️\n\nA Câmara concluiu a PEC na sexta (11/12), por *362 a 121*. A alta real dos gastos públicos cai de *2,5%* para *1,8%* ao ano e as emendas parlamentares têm corte de *10%*. A PEC não precisa de sanção.\n\n👉 *Na prática:* gasto público mais contido pode aliviar os juros no médio prazo, mas não conte com crédito barato em 2027.\n\n_Boletim Matinal 42 ADM · 12/12_"
+  },
+  {
+   "id": "04-natal-serasa",
+   "tag": "VENDAS",
+   "kicker": "Serasa · 801 empresas",
+   "headline": "Natal incerto para <em>43%</em> das empresas",
+   "stats": [
+    {
+     "text": "43,2%",
+     "label": "não sabem prever"
+    },
+    {
+     "text": "31,3%",
+     "label": "esperam crescer"
+    }
+   ],
+   "note": "Com crédito, 58,7% esperam vender mais",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Compre estoque com base nas vendas reais do ano passado.",
+   "whatsapp": "*Natal incerto para as empresas* 🎄\n\nPesquisa da Serasa com *801* empresas: *43,2%* não sabem prever as vendas de Natal e *31,3%* esperam crescer. Entre as que usaram crédito para a data, *58,7%* esperam vender mais.\n\n👉 *Na prática:* compre estoque com base nas vendas reais de dezembro do ano passado e só pegue crédito se a margem cobrir os juros.\n\n_Boletim Matinal 42 ADM · 12/12_"
+  },
+  {
+   "id": "05-campo-araguaia",
+   "tag": "CAMPO",
+   "kicker": "FitoApp · 10 e 11/12",
+   "headline": "Soja firme no <em>Araguaia</em>",
+   "stats": [
+    {
+     "text": "150,54",
+     "label": "soja Barra do Garças"
+    },
+    {
+     "text": "371,00",
+     "label": "boi Barra do Garças"
+    }
+   ],
+   "note": "Média MT: soja R$ 146,18 · boi R$ 372,38",
+   "takeLabel": "PARA O PRODUTOR",
+   "take": "Compare o preço local com o frete antes de vender.",
+   "whatsapp": "*Soja firme no Araguaia* 🌱\n\nEm 11/12, a soja valia *R$ 150,54* a saca em Barra do Garças, acima da média de MT (*R$ 146,18*). O boi ficou em *R$ 371,00* a arroba em Barra do Garças e Vila Rica (10/12). Em Chicago, a soja subiu *0,16%* na semana.\n\n👉 *Para o produtor:* compare o preço local com o frete antes de vender.\n\n_Boletim Matinal 42 ADM · 12/12_"
+  },
+  {
+   "id": "06-dica-preco",
+   "tag": "DICA DO DIA",
+   "kicker": "Conta simples",
+   "headline": "Inflação come <em>16%</em> do lucro",
+   "stats": [
+    {
+     "text": "R$ 30",
+     "label": "lucro antes"
+    },
+    {
+     "text": "R$ 25",
+     "label": "lucro sem reajuste"
+    }
+   ],
+   "note": "Custo 4,82% maior, preço igual",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Repasse o aumento de custo para o preço.",
+   "whatsapp": "*Inflação come o seu lucro* 💡\n\nSe um produto custa *R$ 100* e é vendido a *R$ 130*, o lucro é *R$ 30*. Com o custo *4,82%* maior (IPCA de 12 meses) e o preço igual, o lucro cai para *R$ 25,18*: *16%* a menos.\n\n👉 *Na prática:* revise a tabela e repasse o aumento de custo para o preço.\n\n_Boletim Matinal 42 ADM · 12/12_"
+  }
+ ]
+}
