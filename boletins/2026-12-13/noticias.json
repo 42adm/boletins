@@ -1,0 +1,102 @@
+{
+ "date": "13 · 12 · 2026",
+ "data_curta": "13/12",
+ "noticias": [
+  {
+   "id": "01-agenda-copom",
+   "tag": "JUROS",
+   "kicker": "Agenda da semana",
+   "headline": "Ata do Copom sai na <em>terça</em>",
+   "stats": [
+    {
+     "text": "13,75%",
+     "label": "Selic ao ano"
+    },
+    {
+     "text": "15/12",
+     "label": "ata do Copom"
+    }
+   ],
+   "note": "Quinta (17/12): relatório do Banco Central",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Vai renegociar dívida? Acompanhe o tom da ata.",
+   "whatsapp": "*Ata do Copom sai na terça* 🏦\n\nNa terça (15/12), às 8h, o Banco Central publica a ata da reunião que manteve a Selic em *13,75%*. Na quinta (17/12), sai o Relatório de Política Monetária. Segunda (14/12) tem Boletim Focus.\n\n👉 *Na prática:* se você pensa em renegociar dívidas ou tomar crédito, acompanhe o tom da ata: ele indica quando os juros podem começar a cair.\n\n_Boletim Matinal 42 ADM · 13/12_"
+  },
+  {
+   "id": "02-decimo-terceiro",
+   "tag": "ALERTA",
+   "kicker": "Prazo · sexta 18/12",
+   "headline": "2ª parcela do 13º vence <em>sexta</em>",
+   "stats": [
+    {
+     "text": "18/12",
+     "label": "prazo da 2ª parcela"
+    }
+   ],
+   "note": "Desconte INSS e IR na 2ª parcela",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Monte hoje o caixa das próximas 3 semanas.",
+   "whatsapp": "*2ª parcela do 13º vence sexta (18/12)* 📅\n\nA segunda parcela do 13º salário vence na sexta-feira. É nela que entram os descontos de INSS e IR. Dezembro ainda junta férias e compras de fim de ano.\n\n👉 *Na prática:* faça hoje um fluxo de caixa das próximas 3 semanas, dia a dia, e antecipe cobranças de clientes.\n\n_Boletim Matinal 42 ADM · 13/12_"
+  },
+  {
+   "id": "03-safra-imea",
+   "tag": "CAMPO",
+   "kicker": "Imea · safra 2026/27",
+   "headline": "Soja de MT sobe para <em>50,14 mi t</em>",
+   "stats": [
+    {
+     "text": "50,14",
+     "label": "mi t de soja em MT"
+    },
+    {
+     "text": "64,06",
+     "label": "sacas por hectare"
+    }
+   ],
+   "note": "Antes: 62,44 sc/ha · área de 13,05 mi ha",
+   "takeLabel": "PARA O PRODUTOR",
+   "take": "Safra maior pode pesar no preço: avalie travar parte.",
+   "whatsapp": "*Soja de MT sobe para 50,14 milhões de t* 🌱\n\nO Imea elevou a safra 2026/27 de Mato Grosso para *50,14 milhões* de toneladas. A produtividade estimada subiu de *62,44* para *64,06* sacas por hectare, em *13,05 milhões* de hectares. As exportações do estado devem somar *32,30 milhões* de t.\n\n👉 *Para o produtor:* safra maior pode pesar no preço na colheita. Avalie travar parte da produção.\n\n_Boletim Matinal 42 ADM · 13/12_"
+  },
+  {
+   "id": "04-campo-araguaia",
+   "tag": "CAMPO",
+   "kicker": "FitoApp · 10 e 11/12",
+   "headline": "Saca acima de <em>R$ 150</em> no Araguaia",
+   "stats": [
+    {
+     "text": "150,54",
+     "label": "soja Barra do Garças"
+    },
+    {
+     "text": "371,00",
+     "label": "boi Barra do Garças"
+    }
+   ],
+   "note": "Sorriso: R$ 146,54 · Paranaguá: R$ 174,54",
+   "takeLabel": "PARA O PRODUTOR",
+   "take": "Compare o preço local com o frete antes de vender.",
+   "whatsapp": "*Soja acima de R$ 150 no Araguaia* 🐂\n\nNa sexta (11/12), a soja valia *R$ 150,54* a saca em Barra do Garças, contra *R$ 146,54* em Sorriso e *R$ 174,54* em Paranaguá. O boi ficou em *R$ 371,00* a arroba em Barra do Garças (10/12).\n\n👉 *Para o produtor:* compare o preço local com o frete antes de vender.\n\n_Boletim Matinal 42 ADM · 13/12_"
+  },
+  {
+   "id": "05-dica-13",
+   "tag": "DICA DO DIA",
+   "kicker": "Conta simples",
+   "headline": "Provisione o <em>13º</em> todo mês",
+   "stats": [
+    {
+     "text": "24mil",
+     "label": "R$ de folha por mês"
+    },
+    {
+     "text": "2mil",
+     "label": "R$ para guardar/mês"
+    }
+   ],
+   "note": "1/12 da folha numa conta separada",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Comece em janeiro e dezembro fica tranquilo.",
+   "whatsapp": "*Provisione o 13º todo mês* 💡\n\nSe a folha da empresa é de *R$ 24.000* por mês, guarde *R$ 2.000* por mês (1/12 da folha) numa conta separada. Em dezembro de 2027 o 13º já estará pago, sem empréstimo.\n\n👉 *Na prática:* comece a provisão já em janeiro.\n\n_Boletim Matinal 42 ADM · 13/12_"
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+{
+ "data_extenso": "Domingo, 13 de dezembro de 2026",
+ "saudacao": "Bom dia e bom domingo! ☀️ Edição leve com o que vem na semana: ata do Copom, prazo do 13º e números da safra. Os dados de mercado são do fechamento de sexta (11/12).",
+ "resumo": [
+  "Segunda (14/12) sai o Boletim Focus; terça (15/12), a <b>ata do Copom</b>, que manteve a Selic em <b>13,75%</b>.",
+  "Quinta (17/12): Banco Central publica o Relatório de Política Monetária e o CMN se reúne.",
+  "Sexta (18/12) é o prazo da <b>2ª parcela do 13º</b>.",
+  "Imea elevou a safra de soja de MT para <b>50,14 milhões</b> de toneladas.",
+  "Dólar fechou a sexta a <b>R$ 5,75</b>; inflação em 12 meses está em <b>4,82%</b>."
+ ],
+ "secoes": [
+  {
+   "tag": "ECONOMIA",
+   "titulo": "Semana da ata do Copom",
+   "cards": [
+    {
+     "rotulo": "Juros básicos (Selic)",
+     "valor": "13,75%",
+     "sub": "ao ano · mantida em 9/12",
+     "cor": "escuro"
+    },
+    {
+     "rotulo": "Dólar (sexta 11/12)",
+     "valor": "R$ 5,75",
+     "sub": "+0,74% na semana",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "IPCA 12 meses",
+     "valor": "4,82%",
+     "sub": "até novembro · IBGE",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "Ata do Copom",
+     "valor": "15/12",
+     "sub": "terça · 8h",
+     "cor": "escuro"
+    }
+   ],
+   "texto": "A ata detalha os motivos da decisão e dá pistas sobre os próximos passos dos juros. Na quinta (17/12), sai o Relatório de Política Monetária do 4º trimestre, com as novas projeções do BC.",
+   "pratica": "se você pensa em renegociar dívidas ou tomar crédito, acompanhe o tom da ata: ele indica quando os juros podem começar a cair."
+  },
+  {
+   "tag": "EMPRESÁRIO",
+   "titulo": "Semana de caixa apertado",
+   "blocos": [
+    {
+     "titulo": "13º salário",
+     "texto": "A <b>2ª parcela do 13º</b> vence na sexta (18/12). Confira o saldo, os descontos de INSS e IR e programe o pagamento com antecedência."
+    },
+    {
+     "titulo": "Fim de ano",
+     "texto": "Dezembro junta 13º, férias coletivas e compras de fim de ano. Antecipe cobranças de clientes e evite novas despesas fixas até janeiro."
+    }
+   ],
+   "pratica": "faça hoje um fluxo de caixa das próximas 3 semanas, dia a dia, com todas as saídas de dezembro."
+  },
+  {
+   "tag": "CAMPO",
+   "titulo": "Imea eleva safra de soja de MT",
+   "texto": "O Imea elevou a safra 2026/27 de Mato Grosso para <b>50,14 milhões</b> de t, com produtividade de <b>64,06</b> sacas/ha (antes <b>62,44</b>) e área de <b>13,05 milhões</b> de ha. As exportações do estado são estimadas em <b>32,30 milhões</b> de t.",
+   "tabela": {
+    "colunas": [
+     "Região · praça",
+     "",
+     "Preço (R$)",
+     "Data"
+    ],
+    "linhas": [
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Barra do Garças · soja",
+      "valores": [
+       "150,54 /sc",
+       "11/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Barra do Garças · boi",
+      "valores": [
+       "371,00 /@",
+       "10/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Sorriso · soja",
+      "valores": [
+       "146,54 /sc",
+       "11/12"
+      ]
+     },
+     {
+      "regiao": "PORTO",
+      "praca": "Paranaguá · soja",
+      "valores": [
+       "174,54 /sc",
+       "11/12"
+      ]
+     }
+    ],
+    "nota": "Saca de 60 kg; arroba de 15 kg. Fonte: FitoApp (Imea/Scot e Deral). Na semana: Conab e custos de produção do Imea (15/12) e evolução das lavouras de MT (18/12)."
+   },
+   "pratica_rotulo": "Para o produtor do Araguaia:",
+   "pratica": "safra maior em MT pode pesar no preço na colheita. Avalie travar parte da produção enquanto a saca está acima de R$ 150 em Barra do Garças."
+  }
+ ],
+ "prazos": [
+  {
+   "data": "14/12",
+   "texto": "Boletim Focus"
+  },
+  {
+   "data": "15/12",
+   "texto": "Ata do Copom"
+  },
+  {
+   "data": "17/12",
+   "texto": "Relatório do BC"
+  },
+  {
+   "data": "18/12",
+   "texto": "13º (2ª parcela)"
+  }
+ ],
+ "dica": "provisione o 13º todo mês. Se a folha da empresa é de <b>R$ 24.000</b> por mês, guarde <b>R$ 2.000</b> por mês (1/12 da folha) numa conta separada. Em dezembro de 2027 o 13º já estará pago.",
+ "promo": {
+  "titulo": "Dezembro sem susto",
+  "texto": "A 42 ADM monta o fluxo de caixa de fim de ano, calcula a provisão do 13º e das férias e organiza os pagamentos da sua empresa."
+ },
+ "chamada": "Empresário, quem provisiona o 13º não precisa de empréstimo em dezembro.",
+ "rodape": "Conteúdo informativo, não é recomendação de investimento nem parecer contábil. Mercado: 11/12/2026. Agro: 10 e 11/12/2026.",
+ "fontes": [
+  {
+   "titulo": "Safras & Mercado: agenda da semana",
+   "url": "https://safras.com.br/confira-os-indicadores-previstos-para-o-agronegocio-na-proxima-semana"
+  },
+  {
+   "titulo": "Portal do Agronegócio: Imea 50,14 mi t",
+   "url": "https://www.portaldoagronegocio.com.br/agricultura/soja/noticias/safra-de-soja-2026-27-em-mato-grosso-deve-chegar-a-50-14-milhoes-de-toneladas-estima-imea"
+  },
+  {
+   "titulo": "Itabira Online: fechamento da semana",
+   "url": "https://itabiraonline.com.br/2026/12/11/dolar-fecha-em-queda-a-r-575-mas-acumula-alta-na-semana-ibovespa-recua-3/"
+  },
+  {
+   "titulo": "IBGE: IPCA de novembro",
+   "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49020-com-alta-em-alimentacao-e-bebidas-inflacao-acelera-para-0-36-em-novembro"
+  },
+  {
+   "titulo": "Suno: Copom mantém Selic",
+   "url": "https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/"
+  },
+  {
+   "titulo": "FitoApp: soja",
+   "url": "https://fitoapp.com.br/cotacoes/soja/"
+  },
+  {
+   "titulo": "FitoApp: boi MT",
+   "url": "https://fitoapp.com.br/cotacoes/boi-gordo-mt/"
+  }
+ ]
+}
