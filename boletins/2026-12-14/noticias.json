@@ -1,0 +1,106 @@
+{
+ "date": "14 · 12 · 2026",
+ "data_curta": "14/12",
+ "noticias": [
+  {
+   "id": "01-focus-inflacao",
+   "tag": "JUROS",
+   "kicker": "Focus de 7/12 · BC",
+   "headline": "Mercado vê inflação de <em>5,18%</em>",
+   "stats": [
+    {
+     "text": "5,18%",
+     "label": "IPCA 2026"
+    },
+    {
+     "text": "13,75%",
+     "label": "Selic no fim de 2026"
+    }
+   ],
+   "note": "Ata do Copom sai amanhã (15/12)",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Planeje 2027 com crédito caro.",
+   "whatsapp": "*Mercado vê inflação de 5,18% em 2026* 📊\n\nNo último Boletim Focus (7/12), o mercado projetou inflação de *5,18%* em 2026 e *5,32%* em 2027, acima do teto da meta (*4,5%*). A Selic deve fechar 2026 em *13,75%*. O novo Focus sai hoje e a ata do Copom, amanhã (15/12).\n\n👉 *Na prática:* o mercado não espera juro baixo tão cedo. Planeje 2027 com crédito caro.\n\n_Boletim Matinal 42 ADM · 14/12_"
+  },
+  {
+   "id": "02-cbs-cooperativas",
+   "tag": "IMPOSTOS",
+   "kicker": "Prazo · 15/12",
+   "headline": "Cooperativas: opção da CBS até <em>amanhã</em>",
+   "stats": [
+    {
+     "text": "15/12",
+     "label": "prazo da opção"
+    },
+    {
+     "text": "1º/1",
+     "label": "CBS entra em vigor"
+    }
+   ],
+   "note": "CBS substitui PIS e Cofins em 2027",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Confira se o sistema de notas está pronto.",
+   "whatsapp": "*Cooperativas: opção da CBS vai até amanhã* 🧾\n\nAs cooperativas têm até *15/12* para optar pelo regime específico da CBS e do IBS no Portal de Serviços da Receita. A escolha vale para todo o ano de 2027. A CBS substitui PIS e Cofins a partir de *1º de janeiro*.\n\n👉 *Na prática:* confirme com a contabilidade se o seu sistema de notas fiscais está pronto para janeiro.\n\n_Boletim Matinal 42 ADM · 14/12_"
+  },
+  {
+   "id": "03-feirao-serasa",
+   "tag": "COBRANÇA",
+   "kicker": "Serasa · até 18/12",
+   "headline": "Última semana do <em>Feirão Serasa</em>",
+   "stats": [
+    {
+     "text": "99%",
+     "label": "desconto máximo"
+    },
+    {
+     "text": "18/12",
+     "label": "último dia"
+    }
+   ],
+   "note": "Mesmo dia da 2ª parcela do 13º",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Cliente em atraso? Hora de cobrar e propor acordo.",
+   "whatsapp": "*Última semana do Feirão Serasa* 💳\n\nO Feirão Serasa Limpa Nome foi prorrogado até *18/12*, com descontos de até *99%*. No mesmo dia vence a 2ª parcela do 13º.\n\n👉 *Na prática:* tem cliente em atraso? Nesta semana ele pode querer limpar o nome. É um bom momento para cobrar e propor acordo.\n\n_Boletim Matinal 42 ADM · 14/12_"
+  },
+  {
+   "id": "04-boi-cai",
+   "tag": "CAMPO",
+   "kicker": "Cepea · semana até 11/12",
+   "headline": "Arroba do boi <em>perde força</em>",
+   "stats": [
+    {
+     "text": "395",
+     "label": "R$/@ Cepea"
+    },
+    {
+     "text": "380",
+     "label": "R$/@ Cuiabá"
+    }
+   ],
+   "note": "Frigoríficos adotam turno 5x2 a partir de 16/12",
+   "takeLabel": "PARA O PRODUTOR",
+   "take": "Evite vender com pressa e compare praças.",
+   "whatsapp": "*Arroba do boi perde força* 🐂\n\nO indicador Cepea caiu *0,63%* na semana, a *R$ 395* a arroba, após seis semanas de alta. Em Cuiabá, *R$ 380* (10/12); em Barra do Garças, *R$ 371,00*. Frigoríficos estão com escalas longas e adotam turno 5x2 a partir de 16/12.\n\n👉 *Para o produtor:* evite vender boi com pressa, negocie o prazo de abate e compare praças.\n\n_Boletim Matinal 42 ADM · 14/12_"
+  },
+  {
+   "id": "05-dica-acordo",
+   "tag": "DICA DO DIA",
+   "kicker": "Conta simples",
+   "headline": "Desconto bom é o que <em>cabe no caixa</em>",
+   "stats": [
+    {
+     "text": "60%",
+     "label": "de desconto"
+    },
+    {
+     "text": "R$ 3mil",
+     "label": "de economia"
+    }
+   ],
+   "note": "Dívida de R$ 5.000 quitada por R$ 2.000",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Só feche se não atrasar folha e impostos.",
+   "whatsapp": "*Desconto bom é o que cabe no caixa* 💡\n\nUma dívida de *R$ 5.000* quitada por *R$ 2.000* à vista tem desconto de *60%*: economia de *R$ 3.000*. Mas só vale se o pagamento couber no caixa.\n\n👉 *Na prática:* antes de fechar acordo, confira se não vai atrasar folha e impostos.\n\n_Boletim Matinal 42 ADM · 14/12_"
+  }
+ ]
+}

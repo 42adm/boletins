@@ -1,0 +1,186 @@
+{
+ "data_extenso": "Segunda-feira, 14 de dezembro de 2026",
+ "saudacao": "Bom dia e boa segunda! ☀️ Semana com ata do Copom, prazo do 13º e fim do Feirão Serasa. No campo, a arroba do boi perdeu força. Os dados de mercado são do fechamento de sexta (11/12).",
+ "resumo": [
+  "Focus da semana passada: mercado vê inflação de <b>5,18%</b> em 2026 e Selic em <b>13,75%</b> no fim do ano. Novo Focus sai hoje às 8h25.",
+  "Ata do Copom sai amanhã (15/12). Dólar fechou a sexta a <b>R$ 5,75</b>.",
+  "Cooperativas têm até amanhã (15/12) para optar pelo regime específico da CBS e do IBS em 2027.",
+  "Feirão Serasa Limpa Nome foi prorrogado até <b>18/12</b>, mesmo dia da 2ª parcela do 13º.",
+  "Boi: Cepea caiu <b>0,63%</b> na semana, a <b>R$ 395</b>; em Cuiabá, <b>R$ 380</b>."
+ ],
+ "secoes": [
+  {
+   "tag": "ECONOMIA",
+   "titulo": "Mercado vê inflação acima da meta",
+   "cards": [
+    {
+     "rotulo": "Juros básicos (Selic)",
+     "valor": "13,75%",
+     "sub": "ao ano · mantida em 9/12",
+     "cor": "escuro"
+    },
+    {
+     "rotulo": "Dólar (sexta 11/12)",
+     "valor": "R$ 5,75",
+     "sub": "+0,74% na semana",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "IPCA 2026 (Focus 7/12)",
+     "valor": "5,18%",
+     "sub": "teto da meta: 4,5%",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "Ata do Copom",
+     "valor": "15/12",
+     "sub": "terça · 8h",
+     "cor": "escuro"
+    }
+   ],
+   "texto": "No Focus de 7/12, o mercado subiu a inflação de 2027 para <b>5,32%</b> e cortou o PIB de 2027 para <b>0,71%</b>. O novo Focus sai hoje.",
+   "pratica": "o mercado não espera juro baixo tão cedo. Planeje 2027 com crédito caro."
+  },
+  {
+   "tag": "IMPOSTOS",
+   "titulo": "CBS começa em 1º de janeiro",
+   "blocos": [
+    {
+     "titulo": "Cooperativas: prazo amanhã",
+     "texto": "Cooperativas têm até <b>15/12</b> para optar pelo regime específico da CBS e do IBS. A escolha vale para todo 2027."
+    },
+    {
+     "titulo": "Simples Nacional",
+     "texto": "A CBS substitui PIS e Cofins em <b>1º/1/2027</b>. No Simples, as novas regras de nota começam em 1º/1 ou <b>1º/3/2027</b>, conforme o caso."
+    }
+   ],
+   "pratica": "confirme com a contabilidade se o sistema de notas está pronto para janeiro."
+  },
+  {
+   "tag": "EMPRESÁRIO",
+   "titulo": "Última semana do Feirão Serasa",
+   "blocos": [
+    {
+     "titulo": "Feirão prorrogado",
+     "texto": "O Feirão Serasa Limpa Nome foi prorrogado até <b>18/12</b>, com descontos de até <b>99%</b>."
+    },
+    {
+     "titulo": "13º na sexta",
+     "texto": "A <b>2ª parcela do 13º</b> vence no mesmo dia (18/12). Organize o caixa antes de negociar."
+    }
+   ],
+   "pratica": "tem cliente em atraso? Nesta semana ele pode querer limpar o nome: bom momento para cobrar e propor acordo."
+  },
+  {
+   "tag": "CAMPO",
+   "titulo": "Arroba do boi perde força",
+   "texto": "O indicador Cepea do boi caiu <b>0,63%</b> na semana, a <b>R$ 395</b>/@, após seis semanas de alta. Frigoríficos têm escalas longas e adotam turno 5x2 a partir de 16/12.",
+   "tabela": {
+    "colunas": [
+     "Região · praça",
+     "",
+     "Preço (R$)",
+     "Data"
+    ],
+    "linhas": [
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Barra do Garças · soja",
+      "valores": [
+       "150,54 /sc",
+       "11/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Barra do Garças · boi",
+      "valores": [
+       "371,00 /@",
+       "10/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Cuiabá · boi",
+      "valores": [
+       "380,00 /@",
+       "10/12"
+      ]
+     },
+     {
+      "regiao": "PORTO",
+      "praca": "Paranaguá · soja",
+      "valores": [
+       "174,54 /sc",
+       "11/12"
+      ]
+     }
+    ],
+    "nota": "Saca de 60 kg; arroba de 15 kg. Fontes: FitoApp (Imea/Scot e Deral), Safras & Mercado (Cuiabá, a prazo) e Cepea. Imea divulga hoje a comercialização da safra de MT."
+   },
+   "pratica_rotulo": "Para o produtor do Araguaia:",
+   "pratica": "com frigoríficos de escala cheia, evite vender boi com pressa e compare praças."
+  }
+ ],
+ "prazos": [
+  {
+   "data": "15/12",
+   "texto": "Ata do Copom"
+  },
+  {
+   "data": "15/12",
+   "texto": "Cooperativas: CBS/IBS"
+  },
+  {
+   "data": "18/12",
+   "texto": "13º (2ª parcela)"
+  },
+  {
+   "data": "18/12",
+   "texto": "Fim do Feirão"
+  }
+ ],
+ "dica": "compare antes de fechar acordo. Uma dívida de <b>R$ 5.000</b> quitada por <b>R$ 2.000</b> à vista tem desconto de <b>60%</b>: economia de <b>R$ 3.000</b>. Só feche se couber no caixa.",
+ "promo": {
+  "titulo": "Renegociação de dívidas",
+  "texto": "A 42 ADM levanta todas as dívidas da empresa, calcula o desconto real de cada proposta e negocia com bancos e fornecedores por você."
+ },
+ "chamada": "Empresário, desconto bom é o que cabe no seu caixa.",
+ "rodape": "Conteúdo informativo, não é recomendação de investimento nem parecer contábil. Mercado: 11/12/2026. Agro: 10 e 11/12/2026.",
+ "fontes": [
+  {
+   "titulo": "InfoMoney: Focus de 7/12",
+   "url": "https://www.infomoney.com.br/economia/boletim-focus-projecoes-macroeconomicas-07122026/"
+  },
+  {
+   "titulo": "Itabira Online: fechamento da semana",
+   "url": "https://itabiraonline.com.br/2026/12/11/dolar-fecha-em-queda-a-r-575-mas-acumula-alta-na-semana-ibovespa-recua-3/"
+  },
+  {
+   "titulo": "Mix Vale: cooperativas até 15/12",
+   "url": "https://www.mixvale.com.br/2026/12/12/cbs-e-ibs-cooperativas-ganham-prazo-ate-15-de-dezembro-de-2026/"
+  },
+  {
+   "titulo": "Agência GBC: Feirão até 18/12",
+   "url": "https://agenciagbc.com/2026/12/13/feirao-da-serasa-ganha-novo-prazo-e-oferece-acordos-com-descontos-de-ate-99/"
+  },
+  {
+   "titulo": "Folha Agrícola: boi a R$ 395",
+   "url": "https://folhaagricola.com.br/2026/12/12/precos-do-boi-gordo-caem-com-vendas-mais-lentas-de-carne-bovina/"
+  },
+  {
+   "titulo": "Floresta Notícias: escalas e 5x2",
+   "url": "https://www.florestanoticias.com/2026/12/13/escalas-de-abate-e-de-trabalho-5x2-contribuem-para-queda-da-arroba-do-boi/"
+  },
+  {
+   "titulo": "FitoApp: soja",
+   "url": "https://fitoapp.com.br/cotacoes/soja/"
+  },
+  {
+   "titulo": "FitoApp: boi MT",
+   "url": "https://fitoapp.com.br/cotacoes/boi-gordo-mt/"
+  }
+ ]
+}
