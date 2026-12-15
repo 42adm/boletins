@@ -1,0 +1,126 @@
+{
+ "date": "15 · 12 · 2026",
+ "data_curta": "15/12",
+ "noticias": [
+  {
+   "id": "01-bolsa-minima",
+   "tag": "MERCADO",
+   "kicker": "Fechamento de segunda · 14/12",
+   "headline": "Bolsa no menor nível desde <em>janeiro</em>",
+   "stats": [
+    {
+     "text": "-0,98%",
+     "label": "Ibovespa no dia"
+    },
+    {
+     "text": "R$ 5,77",
+     "label": "dólar"
+    }
+   ],
+   "note": "Ibovespa fechou aos 163.550 pontos",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Segure despesas fixas novas até o cenário clarear.",
+   "whatsapp": "*Bolsa no menor nível desde janeiro* 📉\n\nO Ibovespa caiu *0,98%* ontem (14/12), aos *163.550* pontos, puxado pela Vale. O dólar subiu *0,41%*, a *R$ 5,77*, com a expectativa de juros mais altos nos EUA e a preocupação fiscal no Brasil.\n\n👉 *Na prática:* mercado nervoso pede cautela. Segure despesas fixas novas até o cenário clarear.\n\n_Boletim Matinal 42 ADM · 15/12_"
+  },
+  {
+   "id": "02-focus-ipca",
+   "tag": "JUROS",
+   "kicker": "Focus · 14/12",
+   "headline": "Inflação prevista sobe para <em>5,20%</em>",
+   "stats": [
+    {
+     "text": "5,20%",
+     "label": "IPCA 2026"
+    },
+    {
+     "text": "0,70%",
+     "label": "PIB 2027"
+    }
+   ],
+   "note": "Ata do Copom sai hoje às 8h",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Revise preços com cuidado: 2027 terá PIB fraco.",
+   "whatsapp": "*Inflação prevista sobe para 5,20%* 📊\n\nNo Boletim Focus de ontem, o mercado subiu a previsão de inflação de 2026 para *5,20%*, a 4ª alta seguida, acima do teto da meta. O PIB de 2027 caiu para *0,70%*. A ata do Copom sai hoje.\n\n👉 *Na prática:* inflação alta com economia fraca em 2027. Revise preços com cuidado e segure custos.\n\n_Boletim Matinal 42 ADM · 15/12_"
+  },
+  {
+   "id": "03-margem-pequenas",
+   "tag": "ALERTA",
+   "kicker": "Itera · 2.612 indústrias",
+   "headline": "Margem das pequenas cai para <em>3,78%</em>",
+   "stats": [
+    {
+     "text": "8,62%",
+     "label": "margem em 2023"
+    },
+    {
+     "text": "3,78%",
+     "label": "margem até set/2026"
+    }
+   ],
+   "note": "Dívidas com +90 dias somam R$ 90,5 bi",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Troque dívida cara e acompanhe a margem todo mês.",
+   "whatsapp": "*Margem das pequenas indústrias cai para 3,78%* ⚠️\n\nPesquisa da Itera com *2.612* indústrias de até R$ 30 milhões de faturamento: a margem líquida caiu de *8,62%* em 2023 para *3,78%* até setembro de 2026. Juro alto vira despesa financeira e come o lucro.\n\n👉 *Na prática:* troque dívida cara por mais barata e acompanhe a margem todo mês.\n\n_Boletim Matinal 42 ADM · 15/12_"
+  },
+  {
+   "id": "04-cbs-estoque",
+   "tag": "IMPOSTOS",
+   "kicker": "CBS · 1º/1/2027",
+   "headline": "Simples e o crédito sobre <em>estoque</em>",
+   "stats": [
+    {
+     "text": "92,5mil",
+     "label": "R$ em R$ 1 mi de estoque"
+    },
+    {
+     "text": "31/12",
+     "label": "inventário"
+    }
+   ],
+   "note": "Cooperativas: opção da CBS vai até hoje",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Confira seu regime e prepare o inventário.",
+   "whatsapp": "*CBS: Simples e o crédito sobre estoque* 🧾\n\nA CBS começa em *1º de janeiro*. Especialista alerta que empresas do Simples que migraram para o regime regular da CBS não têm regra geral de crédito sobre o estoque: em *R$ 1 milhão* de estoque, a diferença chega a *R$ 92,5 mil*. O inventário para o crédito é feito em *31/12*.\n\n👉 *Na prática:* fale com a contabilidade, confira o regime da empresa e prepare o inventário.\n\n_Boletim Matinal 42 ADM · 15/12_"
+  },
+  {
+   "id": "05-vendas-soja",
+   "tag": "CAMPO",
+   "kicker": "Imea · safra 2026/27",
+   "headline": "MT já vendeu <em>52,83%</em> da soja nova",
+   "stats": [
+    {
+     "text": "52,83%",
+     "label": "soja 2026/27 vendida"
+    },
+    {
+     "text": "38,4%",
+     "label": "há um ano"
+    }
+   ],
+   "note": "Farelo: exportação recorde de 2,91 mi t em novembro",
+   "takeLabel": "PARA O PRODUTOR",
+   "take": "Veja se o que falta vender cobre os custos.",
+   "whatsapp": "*MT já vendeu 52,83% da soja nova* 🌱\n\nSegundo o Imea, *52,83%* da soja 2026/27 de Mato Grosso já foi negociada, contra *38,4%* há um ano. Do milho 2026/27, *28,64%*. O Brasil exportou *2,91 milhões* de t de farelo em novembro, recorde.\n\n👉 *Para o produtor:* confira se o que falta vender cobre os custos da safra antes de travar mais.\n\n_Boletim Matinal 42 ADM · 15/12_"
+  },
+  {
+   "id": "06-dica-margem",
+   "tag": "DICA DO DIA",
+   "kicker": "Conta simples",
+   "headline": "Cada ponto de margem vale <em>R$ 1.000</em>",
+   "stats": [
+    {
+     "text": "3.780",
+     "label": "R$ de lucro a 3,78%"
+    },
+    {
+     "text": "8.620",
+     "label": "R$ de lucro a 8,62%"
+    }
+   ],
+   "note": "Faturamento de R$ 100 mil por mês",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Calcule sua margem líquida todo mês.",
+   "whatsapp": "*Cada ponto de margem vale dinheiro* 💡\n\nCom faturamento de *R$ 100 mil*, margem líquida de *3,78%* deixa *R$ 3.780* de lucro. Com *8,62%*, seriam *R$ 8.620*. Cada ponto de margem vale *R$ 1.000* nesse caso.\n\n👉 *Na prática:* calcule sua margem líquida todo mês e corte o que não traz retorno.\n\n_Boletim Matinal 42 ADM · 15/12_"
+  }
+ ]
+}

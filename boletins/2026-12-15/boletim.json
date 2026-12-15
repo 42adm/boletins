@@ -1,0 +1,198 @@
+{
+ "data_extenso": "Terça-feira, 15 de dezembro de 2026",
+ "saudacao": "Bom dia e boa terça! ☀️ A Bolsa caiu ao menor nível desde janeiro, o mercado subiu de novo a previsão de inflação e a ata do Copom sai hoje. No campo, MT já vendeu mais da metade da soja nova.",
+ "resumo": [
+  "Dólar subiu <b>0,41%</b> e fechou a <b>R$ 5,77</b> ontem (14/12); Ibovespa caiu <b>0,98%</b>, aos <b>163.550</b> pontos.",
+  "Focus: inflação de 2026 prevista em <b>5,20%</b>, 4ª alta seguida. Ata do Copom sai hoje às 8h.",
+  "Pequenas indústrias: margem líquida caiu de <b>8,62%</b> (2023) para <b>3,78%</b> (até set/2026), aponta a Itera.",
+  "Imea: MT já vendeu <b>52,83%</b> da soja 2026/27, contra <b>38,4%</b> há um ano.",
+  "Cooperativas: hoje (15/12) é o último dia para optar pelo regime específico da CBS e do IBS."
+ ],
+ "secoes": [
+  {
+   "tag": "ECONOMIA",
+   "titulo": "Bolsa no menor nível desde janeiro",
+   "cards": [
+    {
+     "rotulo": "Dólar (14/12)",
+     "valor": "R$ 5,77",
+     "sub": "+0,41% no dia",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "Ibovespa (14/12)",
+     "valor": "163.550",
+     "sub": "-0,98% no dia",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "IPCA 2026 (Focus)",
+     "valor": "5,20%",
+     "sub": "4ª alta seguida",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "Juros básicos (Selic)",
+     "valor": "13,75%",
+     "sub": "ata do Copom hoje · 8h",
+     "cor": "escuro"
+    }
+   ],
+   "texto": "A Vale caiu com o minério de ferro na China e puxou a Bolsa. O dólar subiu com a expectativa de juros mais altos nos EUA e a preocupação fiscal no Brasil. No Focus, o PIB de 2027 caiu para <b>0,70%</b>, 9º corte seguido.",
+   "pratica": "inflação acima da meta e PIB fraco em 2027: revise preços com cuidado e segure despesas fixas novas."
+  },
+  {
+   "tag": "IMPOSTOS",
+   "titulo": "CBS e o estoque das empresas do Simples",
+   "blocos": [
+    {
+     "titulo": "Crédito sobre estoque",
+     "texto": "A CBS começa em <b>1º/1/2027</b>. Especialista alerta que empresas do Simples que migraram para o regime regular da CBS não têm regra geral de crédito sobre o estoque. Em <b>R$ 1 milhão</b> de estoque, a diferença chega a <b>R$ 92,5 mil</b>."
+    },
+    {
+     "titulo": "Inventário em 31/12",
+     "texto": "Quem tem direito ao crédito precisa fazer o inventário do estoque em <b>31/12/2026</b>. Cooperativas têm até hoje para optar pelo regime específico."
+    }
+   ],
+   "pratica": "fale hoje com a contabilidade: confira o regime da sua empresa e prepare o inventário de 31/12."
+  },
+  {
+   "tag": "EMPRESÁRIO",
+   "titulo": "Juro alto come o lucro das pequenas",
+   "blocos": [
+    {
+     "titulo": "Margem em queda",
+     "texto": "Pesquisa da Itera com <b>2.612</b> indústrias de até R$ 30 milhões de faturamento: a margem líquida caiu de <b>8,62%</b> em 2023 para <b>3,78%</b> até setembro de 2026. No comércio, foi de <b>4,49%</b> para <b>3,69%</b>."
+    },
+    {
+     "titulo": "Dívidas atrasadas",
+     "texto": "Segundo a FecomercioSP, as dívidas de empresas com mais de 90 dias de atraso somaram <b>R$ 90,5 bilhões</b> no 3º trimestre, alta real de <b>20,6%</b> em um ano."
+    }
+   ],
+   "pratica": "juro alto vira despesa financeira que some com o lucro. Troque dívida cara por mais barata e acompanhe a margem todo mês."
+  },
+  {
+   "tag": "CAMPO",
+   "titulo": "MT já vendeu mais da metade da soja nova",
+   "texto": "Segundo o Imea, <b>52,83%</b> da soja 2026/27 de MT já foi negociada, contra <b>38,4%</b> há um ano. Do milho 2026/27, <b>28,64%</b>. O Brasil exportou <b>2,91 milhões</b> de t de farelo de soja em novembro, recorde e alta de <b>70,9%</b>.",
+   "tabela": {
+    "colunas": [
+     "Região · praça",
+     "",
+     "Preço (R$)",
+     "Data"
+    ],
+    "linhas": [
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Barra do Garças · soja",
+      "valores": [
+       "150,54 /sc",
+       "11/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Barra do Garças · boi",
+      "valores": [
+       "371,00 /@",
+       "10/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Indicador Imea · soja",
+      "valores": [
+       "137,67 /sc",
+       "14/12"
+      ]
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Cuiabá · boi",
+      "valores": [
+       "380,00 /@",
+       "10/12"
+      ]
+     },
+     {
+      "regiao": "PORTO",
+      "praca": "Paranaguá · soja",
+      "valores": [
+       "166,00 /sc",
+       "14/12"
+      ]
+     }
+    ],
+    "nota": "Saca de 60 kg; arroba de 15 kg. Fontes: FitoApp (Imea/Scot), Portal do Agronegócio/NX1 (Imea e Paranaguá) e Safras & Mercado (Cuiabá, a prazo)."
+   },
+   "pratica_rotulo": "Para o produtor do Araguaia:",
+   "pratica": "com a venda antecipada adiantada, confira se o que falta vender cobre os custos da safra antes de travar mais."
+  }
+ ],
+ "prazos": [
+  {
+   "data": "15/12",
+   "texto": "Ata do Copom"
+  },
+  {
+   "data": "15/12",
+   "texto": "Cooperativas: CBS/IBS"
+  },
+  {
+   "data": "17/12",
+   "texto": "Relatório do BC"
+  },
+  {
+   "data": "18/12",
+   "texto": "13º e fim do Feirão"
+  }
+ ],
+ "dica": "acompanhe a margem líquida. Com faturamento de <b>R$ 100 mil</b>, margem de <b>3,78%</b> deixa <b>R$ 3.780</b> de lucro; com <b>8,62%</b>, seriam <b>R$ 8.620</b>. Cada ponto de margem vale <b>R$ 1.000</b> nesse caso.",
+ "promo": {
+  "titulo": "Margem sob controle",
+  "texto": "A 42 ADM monta o DRE mensal da sua empresa, mostra onde o lucro está vazando e renegocia as dívidas caras."
+ },
+ "chamada": "Empresário, faturar mais não adianta se a margem não sobra.",
+ "rodape": "Conteúdo informativo, não é recomendação de investimento nem parecer contábil. Mercado: 14/12/2026. Agro: 10 a 14/12/2026.",
+ "fontes": [
+  {
+   "titulo": "O Repórter: fechamento 14/12",
+   "url": "https://oreporter.com/economia/dolar-fecha-57739-ibovespa-cai-098-14-dezembro-2026"
+  },
+  {
+   "titulo": "SpaceMoney: Focus 14/12",
+   "url": "https://www.spacemoney.com.br/economia/indicadores-economicos/boletim-focus-ipca-2026-pib-2027"
+  },
+  {
+   "titulo": "Conexão Tocantins: CBS e estoques",
+   "url": "https://conexaoto.com.br/2026/12/14/reforma-deixa-pequenas-empresas-sem-credito-sobre-estoques-criando-desvantagem-sobre-as-demais"
+  },
+  {
+   "titulo": "ND Mais: margem das pequenas",
+   "url": "https://ndmais.com.br/economia/negocios/lucro-industria-mercado-selic-juros-endividamento/"
+  },
+  {
+   "titulo": "Folha Agrícola: vendas de soja MT",
+   "url": "https://folhaagricola.com.br/2026/12/14/vendas-de-soja-de-mt-estao-adiantadas-e-superam-50-da-safra-prevista-em-2026-27-diz-imea/"
+  },
+  {
+   "titulo": "NX1: farelo recorde",
+   "url": "https://nx1.com.br/2026/12/14/soja-cai-em-chicago-e-brasil-bate-recorde-na-exportacao-de-farelo/"
+  },
+  {
+   "titulo": "FitoApp: soja",
+   "url": "https://fitoapp.com.br/cotacoes/soja/"
+  },
+  {
+   "titulo": "FitoApp: boi MT",
+   "url": "https://fitoapp.com.br/cotacoes/boi-gordo-mt/"
+  },
+  {
+   "titulo": "Floresta Notícias: boi em Cuiabá",
+   "url": "https://www.florestanoticias.com/2026/12/13/escalas-de-abate-e-de-trabalho-5x2-contribuem-para-queda-da-arroba-do-boi/"
+  }
+ ]
+}
