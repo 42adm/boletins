@@ -1,0 +1,126 @@
+{
+ "date": "16 · 12 · 2026",
+ "data_curta": "16/12",
+ "noticias": [
+  {
+   "id": "01-ata-copom",
+   "tag": "JUROS",
+   "kicker": "Ata do Copom · 15/12",
+   "headline": "Juros altos por <em>mais tempo</em>",
+   "stats": [
+    {
+     "text": "13,75%",
+     "label": "Selic"
+    },
+    {
+     "text": "5,1%",
+     "label": "IPCA 2027 projetado"
+    }
+   ],
+   "note": "Projeção de 2027 subiu de 4,7% para 5,1%",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Planeje o caixa de 2027 com a Selic em 13,75%.",
+   "whatsapp": "*Copom: juros altos por mais tempo* 📊\n\nA ata do Copom, divulgada ontem (15/12), diz que a Selic de *13,75%* precisa ficar alta por mais tempo, porque as expectativas de inflação seguem acima da meta. A projeção de inflação de 2027 subiu de *4,7%* para *5,1%*, acima do teto. O fim da escala 6x1 foi citado como pressão no custo do trabalho.\n\n👉 *Na prática:* não conte com juro menor no começo de 2027. Planeje o caixa com a Selic em 13,75%.\n\n_Boletim Matinal 42 ADM · 16/12_"
+  },
+  {
+   "id": "02-bolsa-queda",
+   "tag": "MERCADO",
+   "kicker": "Fechamento de terça · 15/12",
+   "headline": "Bolsa cai de novo após a <em>ata</em>",
+   "stats": [
+    {
+     "text": "-0,66%",
+     "label": "Ibovespa no dia"
+    },
+    {
+     "text": "R$ 5,77",
+     "label": "dólar"
+    }
+   ],
+   "note": "Ibovespa fechou aos 162.466 pontos",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Evite decisões grandes no impulso do mercado.",
+   "whatsapp": "*Bolsa cai de novo após a ata do Copom* 📉\n\nO Ibovespa caiu *0,66%* ontem (15/12), aos *162.466* pontos, a 10ª queda em 11 pregões de dezembro. O dólar ficou estável, a *R$ 5,77*.\n\n👉 *Na prática:* mercado nervoso pede cautela. Evite decisões grandes no impulso e segure despesas fixas novas.\n\n_Boletim Matinal 42 ADM · 16/12_"
+  },
+  {
+   "id": "03-escala-5x2",
+   "tag": "ALERTA",
+   "kicker": "Começa hoje · 16/12",
+   "headline": "Jornada cai para <em>42 horas</em>",
+   "stats": [
+    {
+     "text": "44→42",
+     "label": "horas por semana"
+    },
+    {
+     "text": "+4,8%",
+     "label": "valor da hora"
+    }
+   ],
+   "note": "Em 16/12/2027, a jornada cai para 40 horas",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Refaça a escala e o custo da folha de janeiro.",
+   "whatsapp": "*Escala 5x2 começa hoje* ⚠️\n\nPela Emenda Constitucional 141/2026, a jornada cai de *44* para *42 horas* por semana a partir de hoje (16/12). O valor da hora sobe cerca de *4,8%* nessa etapa. Em 16/12/2027, a jornada cai para *40 horas*.\n\n👉 *Na prática:* refaça a escala e o custo da folha de janeiro já com a jornada de 42 horas.\n\n_Boletim Matinal 42 ADM · 16/12_"
+  },
+  {
+   "id": "04-cbs-adiamento",
+   "tag": "IMPOSTOS",
+   "kicker": "CNI · pesquisa Nexus",
+   "headline": "Indústria pede adiar a <em>CBS</em>",
+   "stats": [
+    {
+     "text": "77%",
+     "label": "querem mais prazo"
+    },
+    {
+     "text": "71%",
+     "label": "veem risco às vendas"
+    }
+   ],
+   "note": "Governo mantém o início em 1º de janeiro",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Não espere: teste as notas com a CBS já.",
+   "whatsapp": "*Indústria pede adiar a CBS para junho* 🧾\n\nPesquisa da Nexus para a CNI com *203* indústrias: *77%* querem mais prazo e *71%* veem risco à produção e às vendas. A CNI pede cobrança só em *junho de 2027*, mas o governo mantém o início em *1º de janeiro*.\n\n👉 *Na prática:* não espere o adiamento. Teste a emissão de notas com os campos da CBS ainda em dezembro.\n\n_Boletim Matinal 42 ADM · 16/12_"
+  },
+  {
+   "id": "05-custo-soja",
+   "tag": "CAMPO",
+   "kicker": "Imea · soja 2027/28",
+   "headline": "Custo da soja em MT <em>sobe</em>",
+   "stats": [
+    {
+     "text": "5.751",
+     "label": "R$/ha de custo (COE)"
+    },
+    {
+     "text": "+3,76%",
+     "label": "defensivos"
+    }
+   ],
+   "note": "IBGE: safra de grãos de 2027 cai 2,0%",
+   "takeLabel": "PARA O PRODUTOR",
+   "take": "Cote e compre cedo os insumos da safra.",
+   "whatsapp": "*Custo da soja em MT sobe* 🌱\n\nO Imea estimou o custo operacional efetivo da soja 2027/28 em *R$ 5.750,75 por hectare*, alta de *0,44%* sobre a 1ª estimativa. Os defensivos subiram *3,76%*. O IBGE prevê *348,9 milhões* de t de grãos em 2027, queda de *2,0%*, com o milho em *-4,8%*.\n\n👉 *Para o produtor:* com defensivo mais caro, cote e compre cedo os insumos da próxima safra.\n\n_Boletim Matinal 42 ADM · 16/12_"
+  },
+  {
+   "id": "06-dica-pronampe",
+   "tag": "DICA DO DIA",
+   "kicker": "Pronampe 2027",
+   "headline": "Quanto você pode pegar no <em>Pronampe</em>",
+   "stats": [
+    {
+     "text": "30%",
+     "label": "do faturamento anual"
+    },
+    {
+     "text": "250mil",
+     "label": "R$ de teto por CNPJ"
+    }
+   ],
+   "note": "Faturou R$ 500 mil? O limite é R$ 150 mil",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Calcule seu limite antes de ir ao banco.",
+   "whatsapp": "*Quanto você pode pegar no Pronampe* 💡\n\nO Pronampe voltou à regra permanente: até *30%* do faturamento do ano anterior, com teto de *R$ 250 mil* por CNPJ e prazo de até *72 meses*. Com faturamento de *R$ 500 mil*, o limite é *R$ 150 mil*. O banco ainda faz a própria análise de crédito.\n\n👉 *Na prática:* calcule seu limite e organize os documentos antes de ir ao banco.\n\n_Boletim Matinal 42 ADM · 16/12_"
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "data_extenso": "Quarta-feira, 16 de dezembro de 2026",
+ "saudacao": "Bom dia e boa quarta! ☀️ A ata do Copom avisou que os juros ficam altos por mais tempo, a Bolsa caiu de novo e a escala 5x2 começa hoje. No campo, o IBGE prevê safra menor em 2027.",
+ "resumo": [
+  "Ibovespa caiu <b>0,66%</b> ontem (15/12), aos <b>162.466</b> pontos; dólar fechou a <b>R$ 5,77</b>.",
+  "Ata do Copom: Selic em <b>13,75%</b> por mais tempo; inflação de 2027 projetada em <b>5,1%</b>, acima do teto.",
+  "Escala 5x2 começa hoje: jornada cai de <b>44</b> para <b>42</b> horas por semana.",
+  "CNI pede adiar a cobrança da CBS para junho de 2027; o governo mantém janeiro.",
+  "IBGE prevê safra de grãos de <b>348,9 milhões</b> de t em 2027, queda de <b>2,0%</b>."
+ ],
+ "secoes": [
+  {
+   "tag": "ECONOMIA",
+   "titulo": "Copom: juros altos por mais tempo",
+   "cards": [
+    {
+     "rotulo": "Dólar (15/12)",
+     "valor": "R$ 5,77",
+     "sub": "-0,03% no dia",
+     "cor": "verde"
+    },
+    {
+     "rotulo": "Ibovespa (15/12)",
+     "valor": "162.466",
+     "sub": "-0,66% no dia",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "IPCA 2027 (Copom)",
+     "valor": "5,1%",
+     "sub": "antes, 4,7%",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "Juros básicos (Selic)",
+     "valor": "13,75%",
+     "sub": "sem sinal de corte",
+     "cor": "escuro"
+    }
+   ],
+   "texto": "A ata pede juros altos <b>por mais tempo</b>, porque as expectativas de inflação seguem acima da meta. O Copom subiu a projeção de 2027 de <b>4,7%</b> para <b>5,1%</b> e citou o fim da escala 6x1 como pressão no custo do trabalho.",
+   "pratica": "não conte com juro menor no começo de 2027. Planeje o caixa com a Selic em 13,75%."
+  },
+  {
+   "tag": "IMPOSTOS",
+   "titulo": "CNI pede adiar a CBS para junho",
+   "blocos": [
+    {
+     "titulo": "Indústria sem tempo",
+     "texto": "Pesquisa da Nexus para a CNI com <b>203</b> indústrias: <b>77%</b> querem mais prazo e <b>71%</b> veem risco à produção e às vendas. A CNI pede cobrança só em <b>junho de 2027</b> e seis meses sem multa."
+    },
+    {
+     "titulo": "Governo mantém janeiro",
+     "texto": "A CBS começa em <b>1º/1/2027</b>. A Receita prometeu orientação e proteção contra multa em algumas divergências, se a empresa seguir os critérios."
+    }
+   ],
+   "pratica": "não espere o adiamento. Teste a emissão de notas com os campos da CBS ainda em dezembro."
+  },
+  {
+   "tag": "EMPRESÁRIO",
+   "titulo": "Escala 5x2 começa hoje",
+   "blocos": [
+    {
+     "titulo": "Jornada menor",
+     "texto": "Pela Emenda Constitucional <b>141/2026</b>, a jornada cai de <b>44</b> para <b>42</b> horas por semana a partir de hoje, e para <b>40</b> horas em 16/12/2027. O valor da hora sobe cerca de <b>4,8%</b> na primeira etapa."
+    },
+    {
+     "titulo": "Pronampe 2027",
+     "texto": "O crédito volta à regra permanente: até <b>30%</b> do faturamento do ano anterior, teto de <b>R$ 250 mil</b> por CNPJ e prazo de até <b>72 meses</b>, com até 12 de carência."
+    }
+   ],
+   "pratica": "refaça a escala e o custo da folha de janeiro já com a jornada de 42 horas."
+  },
+  {
+   "tag": "CAMPO",
+   "titulo": "Custo da soja sobe e safra 2027 encolhe",
+   "texto": "Imea: o custo operacional efetivo da soja 2027/28 em MT foi a <b>R$ 5.750,75/ha</b>, alta de <b>0,44%</b> sobre a 1ª estimativa; defensivos subiram <b>3,76%</b>. O IBGE prevê <b>348,9 milhões</b> de t de grãos em 2027 (<b>-2,0%</b>), com milho em <b>-4,8%</b>.",
+   "tabela": {
+    "colunas": [
+     "Região · praça",
+     "",
+     "Preço (R$)",
+     "Data"
+    ],
+    "linhas": [
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Barra do Garças · soja",
+      "valores": [
+       "150,54 /sc",
+       "11/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Barra do Garças · boi",
+      "valores": [
+       "370,50 /@",
+       "14/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Média MT · soja",
+      "valores": [
+       "146,18 /sc",
+       "11/12"
+      ]
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Média MT · boi",
+      "valores": [
+       "376,09 /@",
+       "15/12"
+      ]
+     }
+    ],
+    "nota": "Saca de 60 kg; arroba de 15 kg. Fontes: FitoApp (Imea/Scot) e Safras & Mercado/Canal Rural (boi MT)."
+   },
+   "pratica_rotulo": "Para o produtor do Araguaia:",
+   "pratica": "com defensivo mais caro, cote e compre cedo os insumos da próxima safra."
+  }
+ ],
+ "prazos": [
+  {
+   "data": "16/12",
+   "texto": "Começa a escala 5x2"
+  },
+  {
+   "data": "17/12",
+   "texto": "Relatório do BC"
+  },
+  {
+   "data": "18/12",
+   "texto": "13º: 2ª parcela"
+  },
+  {
+   "data": "1º/1",
+   "texto": "CBS começa"
+  }
+ ],
+ "dica": "com faturamento de <b>R$ 500 mil</b> no ano, o limite do Pronampe (30%) é <b>R$ 150 mil</b>. O teto de <b>R$ 250 mil</b> pede cerca de <b>R$ 833 mil</b>.",
+ "promo": {
+  "titulo": "Folha e crédito em ordem",
+  "texto": "A 42 ADM recalcula a folha com a nova jornada, organiza o caixa para 2027 e prepara o pedido de crédito da sua empresa."
+ },
+ "chamada": "Empresário, a jornada mudou hoje: revise a folha antes do fechamento de janeiro.",
+ "rodape": "Conteúdo informativo, não é recomendação de investimento nem parecer contábil. Mercado: 15/12/2026. Agro: 11 a 15/12/2026.",
+ "fontes": [
+  {
+   "titulo": "O Repórter: fechamento 15/12",
+   "url": "https://oreporter.com/economia/dolar-fecha-r-5771-ibovespa-cai-066-15-dezembro-2026"
+  },
+  {
+   "titulo": "Safra: ata do Copom",
+   "url": "https://oespecialista.safra.com.br/ata-copom-dezembro-2026-selic-inflacao-2027/"
+  },
+  {
+   "titulo": "ND Mais: CNI e a CBS",
+   "url": "https://ndmais.com.br/politica/cni-defende-adiamento-de-etapa-da-reforma-tributaria/"
+  },
+  {
+   "titulo": "CompreRural: escala 5x2",
+   "url": "https://www.comprerural.com/fim-da-escala-6x1-pode-mudar-negociacao-do-boi-gordo-e-pressionar-pecuaristas-em-2027/"
+  },
+  {
+   "titulo": "Band: Pronampe 2027",
+   "url": "https://www.band.com.br/economia/pronampe-2027-o-que-muda-no-credito-para-micro-e-pequenas-empresas"
+  },
+  {
+   "titulo": "Só Notícias: custos Imea",
+   "url": "https://www.sonoticias.com.br/agronoticias/imea-aponta-alta-nos-custos-da-soja-e-recuo-nas-despesas-do-milho-e-algodao/"
+  },
+  {
+   "titulo": "IBGE: safra 2027",
+   "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49062-segundo-prognostico-indica-queda-de-2-na-safra-de-2027-totalizando-348-9-milhoes-de-toneladas"
+  },
+  {
+   "titulo": "FitoApp: soja",
+   "url": "https://fitoapp.com.br/cotacoes/soja/"
+  },
+  {
+   "titulo": "FitoApp: boi MT",
+   "url": "https://fitoapp.com.br/cotacoes/boi-gordo-mt/"
+  },
+  {
+   "titulo": "Canal Rural: boi 15/12",
+   "url": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-tem-mais-um-dia-de-baixa-diante-de-escalas-de-abate-confortaveis/"
+  }
+ ]
+}
