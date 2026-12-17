@@ -1,0 +1,80 @@
+{
+ "data_extenso": "Quinta-feira, 17 de dezembro de 2026",
+ "saudacao": "Bom dia e boa quinta! ☀️ A Bolsa voltou a subir depois de quatro quedas, a Receita detalhou como será o pagamento da CBS e do IBS em 2027 e o Simples tem regra nova para dezembro. No campo, o frete encareceu a soja de MT.",
+ "resumo": [
+  "Ibovespa subiu <b>0,70%</b> ontem (16/12), aos <b>163.610</b> pontos; dólar comercial fechou a <b>R$ 5,78</b>.",
+  "CBS e IBS: de janeiro a outubro de 2027, a empresa paga uma estimativa mensal e acerta a diferença depois.",
+  "Simples no regime de caixa: vendas ainda não recebidas até 31/12 entram na apuração de dezembro.",
+  "Frete de Sorriso a Santos subiu de <b>R$ 520</b> para <b>R$ 570</b> por tonelada, cerca de <b>R$ 3</b> por saca.",
+  "Imea: arroba em MT teve média de <b>R$ 336,05</b> de janeiro a novembro e deve seguir firme em 2027."
+ ],
+ "secoes": [
+  {
+   "tag": "ECONOMIA",
+   "titulo": "Bolsa sobe após quatro quedas",
+   "cards": [
+    {"rotulo": "Dólar (16/12)", "valor": "R$ 5,78", "sub": "+0,09% no dia", "cor": "vermelho"},
+    {"rotulo": "Ibovespa (16/12)", "valor": "163.610", "sub": "+0,70% no dia", "cor": "verde"},
+    {"rotulo": "Ibovespa em dezembro", "valor": "-8,26%", "sub": "até 16/12", "cor": "vermelho"},
+    {"rotulo": "Juros básicos (Selic)", "valor": "13,75%", "sub": "relatório do BC hoje", "cor": "escuro"}
+   ],
+   "texto": "Os bancos puxaram a alta: Bradesco subiu <b>2,37%</b> e Itaú, <b>0,96%</b>. Construção e siderurgia também ganharam. Mesmo com a alta, o Ibovespa ainda acumula queda de <b>8,26%</b> em dezembro.",
+   "pratica": "um dia de alta não muda o cenário. Mantenha o caixa reforçado para o começo de 2027."
+  },
+  {
+   "tag": "IMPOSTOS",
+   "titulo": "Como será o pagamento da CBS em 2027",
+   "blocos": [
+    {"titulo": "Estimativa e acerto", "texto": "Ato Conjunto RFB/CGIBS nº 15: de <b>janeiro a outubro de 2027</b>, a empresa paga por mês uma estimativa (imposto menos créditos já confirmados) até o último dia útil do mês seguinte, e acerta a diferença depois."},
+    {"titulo": "Boa-fé no começo", "texto": "A Receita disse que vai considerar a boa-fé das empresas na fase inicial e avisou que os sistemas podem ficar lentos em <b>janeiro e fevereiro</b>."}
+   ],
+   "pratica": "inclua a estimativa da CBS e do IBS no fluxo de caixa de fevereiro e guarde as notas de compra de janeiro."
+  },
+  {
+   "tag": "EMPRESÁRIO",
+   "titulo": "Simples: regra nova para dezembro",
+   "blocos": [
+    {"titulo": "Regime de caixa", "texto": "Pela Resolução CGSN <b>196/2026</b>, quem está no regime de caixa deve incluir na apuração de dezembro as vendas feitas até <b>31/12/2026</b> e ainda não recebidas, inclusive parcelas a vencer."},
+    {"titulo": "Quem entra em 2027", "texto": "Quem entra no Simples em 1º/1/2027 precisa conferir no PGDAS-D a receita e a folha de dez/2025 a nov/2026. A Defis vai de <b>1º/1 a 31/3/2027</b>."}
+   ],
+   "pratica": "levante hoje as vendas a prazo em aberto e passe a lista para a contabilidade antes do fechamento."
+  },
+  {
+   "tag": "CAMPO",
+   "titulo": "Frete mais caro pesa na soja de MT",
+   "texto": "O indicador Imea da soja caiu <b>0,33%</b>, a <b>R$ 137,66</b>, com queda nas seis praças de MT. O frete de Sorriso a Santos subiu <b>9,6%</b>, para <b>R$ 570</b>/t. A Conab cortou a exportação de 2027 de <b>117,97</b> para <b>114,89 milhões</b> de t. No boi, o Imea espera preço firme em 2027 com a retenção de fêmeas.",
+   "tabela": {
+    "colunas": ["Região · praça", "", "Preço (R$)", "Data"],
+    "linhas": [
+     {"regiao": "ARAGUAIA", "praca": "Barra do Garças · soja", "valores": ["148,98 /sc", "15/12"], "destaque": true},
+     {"regiao": "ARAGUAIA", "praca": "Barra do Garças · boi", "valores": ["370,00 /@", "16/12"], "destaque": true},
+     {"regiao": "MATO GROSSO", "praca": "Indicador Imea · soja", "valores": ["137,66 /sc", "15/12"]},
+     {"regiao": "MATO GROSSO", "praca": "Média MT · boi", "valores": ["371,22 /@", "16/12"]}
+    ],
+    "nota": "Saca de 60 kg; arroba de 15 kg. Fontes: FitoApp (Imea/Scot) e Notícia in Foco (Imea)."
+   },
+   "pratica_rotulo": "Para o produtor do Araguaia:",
+   "pratica": "inclua o frete atualizado na conta antes de fechar preço da soja nova."
+  }
+ ],
+ "prazos": [
+  {"data": "17/12", "texto": "Relatório do BC"},
+  {"data": "18/12", "texto": "13º: 2ª parcela"},
+  {"data": "31/12", "texto": "Vendas a prazo no Simples"},
+  {"data": "31/3", "texto": "Prazo da Defis"}
+ ],
+ "dica": "faça a conta do frete. Uma tonelada tem cerca de <b>16,7</b> sacas de 60 kg, então <b>R$ 50</b> a mais por tonelada dão <b>R$ 3</b> por saca. Em <b>10 mil</b> sacas, são <b>R$ 30 mil</b>.",
+ "promo": {"titulo": "Transição sem susto", "texto": "A 42 ADM ajusta o fluxo de caixa para a CBS e o IBS, organiza as vendas a prazo para o Simples e acompanha cada prazo com a sua contabilidade."},
+ "chamada": "Empresário, 2027 começa em duas semanas: o caixa precisa estar pronto para os novos impostos.",
+ "rodape": "Conteúdo informativo, não é recomendação de investimento nem parecer contábil. Mercado: 16/12/2026. Agro: 15 e 16/12/2026.",
+ "fontes": [
+  {"titulo": "Floresta Notícias: fechamento 16/12", "url": "https://www.florestanoticias.com/2026/12/16/ibovespa-fecha-em-alta-de-07-e-dolar-comercial-termina-a-r-57774/"},
+  {"titulo": "DGABC: Receita e a transição", "url": "https://www.dgabc.com.br/Noticia/4374801/receita-promete-apoiar-empresas-na-transicao-para-novo-sistema-tributario"},
+  {"titulo": "TV Sim: pagamento da CBS e do IBS", "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/16/o-que-muda-pagamento-cbs-ibs-janeiro"},
+  {"titulo": "Brasil 247/Sebrae: Simples em 2027", "url": "https://www.brasil247.com/sebrae/empresas-do-simples-devem-ajustar-declaracoes-para-regras-de-2027-diz-sebrae/"},
+  {"titulo": "Notícia in Foco: soja", "url": "https://noticiainfoco.com.br/agronegocio/soja-cai-ate-r-3-por-saca-no-brasil-e-busca-estabilidade-em-chicago/"},
+  {"titulo": "Folha Agrícola: boi em MT em 2027", "url": "https://folhaagricola.com.br/2026/12/16/preco-do-boi-gordo-devem-se-manter-sustentado-em-mato-grosso-em-2027/"},
+  {"titulo": "FitoApp: soja", "url": "https://fitoapp.com.br/cotacoes/soja/"},
+  {"titulo": "FitoApp: boi MT", "url": "https://fitoapp.com.br/cotacoes/boi-gordo-mt/"}
+ ]
+}

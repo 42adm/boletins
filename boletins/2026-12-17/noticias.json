@@ -1,0 +1,72 @@
+{
+ "date": "17 · 12 · 2026",
+ "data_curta": "17/12",
+ "noticias": [
+  {
+   "id": "01-bolsa-sobe",
+   "tag": "MERCADO",
+   "kicker": "Fechamento de quarta · 16/12",
+   "headline": "Bolsa sobe após <em>quatro\u00a0quedas</em>",
+   "stats": [{"text": "+0,70%", "label": "Ibovespa no dia"}, {"text": "R$\u00a05,78", "label": "dólar comercial"}],
+   "note": "Em dezembro, o Ibovespa ainda cai 8,26%",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Um dia de alta não muda o cenário.",
+   "whatsapp": "*Bolsa sobe após quatro quedas* 📈\n\nO Ibovespa subiu *0,70%* ontem (16/12), aos *163.610* pontos, puxado pelos bancos. O dólar comercial fechou a *R$ 5,78*. Mesmo com a alta, a Bolsa ainda acumula queda de *8,26%* em dezembro.\n\n👉 *Na prática:* um dia de alta não muda o cenário. Mantenha o caixa reforçado para o começo de 2027.\n\n_Boletim Matinal 42 ADM · 17/12_"
+  },
+  {
+   "id": "02-pagamento-cbs",
+   "tag": "IMPOSTOS",
+   "kicker": "Ato Conjunto RFB/CGIBS nº 15",
+   "headline": "CBS: estimativa por mês e <em>acerto\u00a0depois</em>",
+   "stats": [{"text": "jan–out", "label": "de 2027, regra provisória"}, {"text": "fev", "label": "1º pagamento estimado"}],
+   "note": "Receita promete considerar a boa-fé no início",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Coloque a CBS e o IBS no caixa de fevereiro.",
+   "whatsapp": "*CBS e IBS: estimativa por mês e acerto depois* 🧾\n\nPelo Ato Conjunto RFB/CGIBS nº 15, de *janeiro a outubro de 2027* a empresa paga por mês uma estimativa (imposto menos créditos já confirmados) até o último dia útil do mês seguinte, e acerta a diferença depois. A Receita disse que vai considerar a boa-fé no início e que os sistemas podem ficar lentos em janeiro e fevereiro.\n\n👉 *Na prática:* coloque a estimativa da CBS e do IBS no fluxo de caixa de fevereiro e guarde as notas de compra de janeiro.\n\n_Boletim Matinal 42 ADM · 17/12_"
+  },
+  {
+   "id": "03-simples-dezembro",
+   "tag": "ALERTA",
+   "kicker": "Resolução CGSN 196/2026",
+   "headline": "Simples: regra nova para <em>dezembro</em>",
+   "stats": [{"text": "31/12", "label": "vendas a prazo entram"}, {"text": "31/3", "label": "prazo da Defis"}],
+   "note": "Vale para quem está no regime de caixa",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Levante hoje as vendas a prazo em aberto.",
+   "whatsapp": "*Simples: regra nova para dezembro* ⚠️\n\nPela Resolução CGSN 196/2026, a empresa do Simples no regime de caixa deve incluir na apuração de dezembro as vendas feitas até *31/12/2026* e ainda não recebidas, inclusive parcelas a vencer. Quem entra no Simples em janeiro precisa conferir a receita e a folha no PGDAS-D. A Defis vai até *31/3/2027*.\n\n👉 *Na prática:* levante hoje as vendas a prazo em aberto e passe a lista para a contabilidade.\n\n_Boletim Matinal 42 ADM · 17/12_"
+  },
+  {
+   "id": "04-frete-soja",
+   "tag": "CAMPO",
+   "kicker": "Sorriso → Santos · Agrinvest",
+   "headline": "Frete mais caro pesa na <em>soja</em>",
+   "stats": [{"text": "570", "label": "R$/t de frete (era 520)"}, {"text": "R$\u00a03", "label": "a mais por saca"}],
+   "note": "Indicador Imea da soja caiu para R$ 137,66",
+   "takeLabel": "PARA O PRODUTOR",
+   "take": "Ponha o frete novo na conta antes de vender.",
+   "whatsapp": "*Frete mais caro pesa na soja de MT* 🚛\n\nO frete de Sorriso a Santos subiu de *R$ 520* para *R$ 570* por tonelada (*+9,6%*), cerca de *R$ 3* por saca. O indicador Imea da soja caiu *0,33%*, a *R$ 137,66*, com queda nas seis praças de MT. A Conab cortou a exportação de 2027 para *114,89 milhões* de t.\n\n👉 *Para o produtor:* inclua o frete atualizado na conta antes de fechar preço da soja nova.\n\n_Boletim Matinal 42 ADM · 17/12_"
+  },
+  {
+   "id": "05-boi-2027",
+   "tag": "PECUÁRIA",
+   "kicker": "Imea · perspectiva 2027",
+   "headline": "Boi em MT deve seguir <em>firme</em>",
+   "stats": [{"text": "336,05", "label": "R$/@ média jan–nov"}, {"text": "+10,25%", "label": "sobre 2025"}],
+   "note": "Abate de fêmeas caiu 8,56% no ano",
+   "takeLabel": "PARA O PRODUTOR",
+   "take": "Planeje a reposição: o bezerro segue caro.",
+   "whatsapp": "*Boi gordo em MT deve seguir firme em 2027* 🐂\n\nSegundo o Imea, a arroba em Mato Grosso teve média de *R$ 336,05* de janeiro a novembro, alta de *10,25%* sobre 2025. Com a retenção de fêmeas, o abate delas caiu *8,56%*, e a oferta curta deve manter o preço firme em 2027. O risco é o fim antecipado da cota de carne da China.\n\n👉 *Para o produtor:* a cria ganha, mas a reposição fica cara. Planeje a compra de bezerros com antecedência.\n\n_Boletim Matinal 42 ADM · 17/12_"
+  },
+  {
+   "id": "06-dica-frete",
+   "tag": "DICA DO DIA",
+   "kicker": "Conta simples",
+   "headline": "Quanto o frete tira da sua <em>saca</em>",
+   "stats": [{"text": "R$\u00a03", "label": "por saca (R$ 50/t)"}, {"text": "30mil", "label": "R$ em 10 mil sacas"}],
+   "note": "1 tonelada tem cerca de 16,7 sacas de 60 kg",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Faça essa conta antes de fechar o preço.",
+   "whatsapp": "*Quanto o frete tira da sua saca* 💡\n\nUma tonelada tem cerca de *16,7* sacas de 60 kg. Então *R$ 50* a mais de frete por tonelada dão *R$ 3* por saca. Em *10 mil* sacas, são *R$ 30 mil* a menos no bolso.\n\n👉 *Na prática:* faça essa conta com o seu volume antes de fechar o preço da soja.\n\n_Boletim Matinal 42 ADM · 17/12_"
+  }
+ ]
+}
