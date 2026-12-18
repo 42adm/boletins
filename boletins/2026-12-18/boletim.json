@@ -1,0 +1,194 @@
+{
+ "data_extenso": "Sexta-feira, 18 de dezembro de 2026",
+ "saudacao": "Bom dia e boa sexta! ☀️ O dólar caiu forte e a Bolsa voltou aos 165 mil pontos, mas o BC cortou pela metade o crescimento previsto para 2027. Hoje vence a 2ª parcela do 13º.",
+ "resumo": [
+  "Dólar caiu <b>1,72%</b> e fechou a <b>R$ 5,68</b> ontem (17/12); Ibovespa subiu <b>0,87%</b>, aos <b>165.026</b> pontos.",
+  "BC reduziu o PIB previsto para 2027 de <b>1,4%</b> para <b>0,7%</b> e projeta inflação de <b>5,1%</b>.",
+  "Hoje (18/12) é o último dia para pagar a 2ª parcela do 13º salário.",
+  "CMN: renegociação de dívidas rurais passa a incluir atrasos desde <b>2021</b>.",
+  "Imea estima a soja 2026/27 de MT em <b>50,14 milhões</b> de t, com <b>64,06</b> sc/ha."
+ ],
+ "secoes": [
+  {
+   "tag": "ECONOMIA",
+   "titulo": "BC corta pela metade o PIB de 2027",
+   "cards": [
+    {
+     "rotulo": "Dólar (17/12)",
+     "valor": "R$ 5,68",
+     "sub": "-1,72% no dia",
+     "cor": "verde"
+    },
+    {
+     "rotulo": "Ibovespa (17/12)",
+     "valor": "165.026",
+     "sub": "+0,87% no dia",
+     "cor": "verde"
+    },
+    {
+     "rotulo": "PIB 2027 (BC)",
+     "valor": "0,7%",
+     "sub": "antes, 1,4%",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "IPCA 2027 (BC)",
+     "valor": "5,1%",
+     "sub": "volta à meta só em 2028",
+     "cor": "vermelho"
+    }
+   ],
+   "texto": "No Relatório de Política Monetária, o BC também cortou o consumo das famílias de 2027 de <b>1,4%</b> para <b>0,7%</b> e o crédito de <b>8,8%</b> para <b>7,1%</b>. No mercado, o dólar caiu com o apetite por risco no exterior, e a Petrobras subiu com o petróleo.",
+   "pratica": "2027 deve ter consumo fraco e crédito mais curto. Planeje vendas com cautela e negocie o crédito antes de precisar."
+  },
+  {
+   "tag": "VAREJO",
+   "titulo": "Natal com vendas quase paradas",
+   "blocos": [
+    {
+     "titulo": "CNC prevê R$ 103,7 bi",
+     "texto": "As vendas de Natal devem somar <b>R$ 103,7 bilhões</b>, alta real de só <b>0,4%</b>. A cesta de presentes está <b>7,1%</b> mais cara, e a efetivação de temporários deve ser de <b>3,2%</b>, a menor em sete anos."
+    },
+    {
+     "titulo": "Empresas no escuro",
+     "texto": "Pesquisa da Serasa Experian com <b>801</b> empresas: <b>43,2%</b> não sabem avaliar o Natal deste ano e só <b>31,3%</b> esperam vender mais."
+    }
+   ],
+   "pratica": "não aposte no Natal para fechar o ano. Segure compras de estoque para janeiro até ver o resultado."
+  },
+  {
+   "tag": "EMPRESÁRIO",
+   "titulo": "13º: 2ª parcela vence hoje",
+   "blocos": [
+    {
+     "titulo": "Prazo antecipado",
+     "texto": "O prazo legal é 20/12, mas cai num domingo, então a 2ª parcela precisa ser paga até <b>hoje (18/12)</b>."
+    },
+    {
+     "titulo": "Descontos",
+     "texto": "Na 2ª parcela entram INSS e Imposto de Renda. Com salário de <b>R$ 3.000</b>, a 1ª parcela foi <b>R$ 1.500</b> e a 2ª fica em cerca de <b>R$ 1.251,40</b>, após <b>R$ 248,60</b> de INSS."
+    }
+   ],
+   "pratica": "confira hoje se todos os pagamentos saíram e guarde os comprovantes."
+  },
+  {
+   "tag": "CAMPO",
+   "titulo": "CMN amplia renegociação de dívidas rurais",
+   "texto": "O CMN incluiu dívidas em atraso desde <b>1º/1/2021</b> (que seguiam em atraso em 31/10/2026) e operações de capital de giro. Parcelas em dia em 8/12 podem ser prorrogadas por até <b>30 dias</b>. O Imea estima a soja 2026/27 de MT em <b>50,14 milhões</b> de t.",
+   "tabela": {
+    "colunas": [
+     "Região · praça",
+     "",
+     "Preço (R$)",
+     "Data"
+    ],
+    "linhas": [
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Barra do Garças · soja",
+      "valores": [
+       "149,23 /sc",
+       "17/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Barra do Garças · boi",
+      "valores": [
+       "370,00 /@",
+       "16/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Média MT · soja",
+      "valores": [
+       "144,87 /sc",
+       "17/12"
+      ]
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Média MT · boi",
+      "valores": [
+       "371,22 /@",
+       "16/12"
+      ]
+     }
+    ],
+    "nota": "Saca de 60 kg; arroba de 15 kg. Fonte: FitoApp (Imea/Scot)."
+   },
+   "pratica_rotulo": "Para o produtor do Araguaia:",
+   "pratica": "tem parcela atrasada desde 2021? Veja com o banco se entra na nova linha."
+  }
+ ],
+ "prazos": [
+  {
+   "data": "18/12",
+   "texto": "13º: 2ª parcela"
+  },
+  {
+   "data": "31/12",
+   "texto": "Vendas a prazo no Simples"
+  },
+  {
+   "data": "1º/1",
+   "texto": "CBS começa"
+  },
+  {
+   "data": "7/1",
+   "texto": "Fim das prorrogações rurais"
+  }
+ ],
+ "dica": "a 2ª parcela do 13º concentra os descontos: com salário de <b>R$ 3.000</b>, saem cerca de <b>R$ 248,60</b> de INSS. Reserve os encargos para janeiro.",
+ "promo": {
+  "titulo": "Fechamento do ano em ordem",
+  "texto": "A 42 ADM confere a folha e o 13º, organiza o caixa de janeiro e ajuda o produtor a levantar as dívidas que podem ser renegociadas."
+ },
+ "chamada": "Empresário, 2027 vai pedir caixa forte: comece a preparar hoje.",
+ "rodape": "Conteúdo informativo, não é recomendação de investimento nem parecer contábil. Mercado: 17/12/2026. Agro: 10 a 17/12/2026.",
+ "fontes": [
+  {
+   "titulo": "ACIA/UOL: fechamento 17/12",
+   "url": "https://aciara.com.br/dolar-recua-1-72-fecha-5-68-enquanto-ibovespa-avanca-0-87/"
+  },
+  {
+   "titulo": "Agência Brasil: PIB 2027",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-reduz-de-14-para-07-previsao-de-crescimento-do-pib-em-2027"
+  },
+  {
+   "titulo": "Economic News: relatório do BC",
+   "url": "https://economicnewsbrasil.com.br/2026/12/17/relatorio-de-politica-monetaria-dezembro-2026/"
+  },
+  {
+   "titulo": "E-Commerce Brasil: Natal CNC",
+   "url": "https://www.ecommercebrasil.com.br/noticias/vendas-natal-2026-varejo-cnc"
+  },
+  {
+   "titulo": "ACIA: Serasa e o Natal",
+   "url": "https://aciara.com.br/serasa-das-empresas-nao-preveem-vendas-de-natal/"
+  },
+  {
+   "titulo": "SpaceMoney: 13º salário",
+   "url": "https://www.spacemoney.com.br/economia/segunda-parcela-13-salario-18-dezembro/"
+  },
+  {
+   "titulo": "CNN Brasil: dívidas rurais",
+   "url": "https://www.cnnbrasil.com.br/agro/renegociacao-de-dividas-rurais-passa-a-incluir-debitos-desde-2021/"
+  },
+  {
+   "titulo": "Só Notícias: soja MT",
+   "url": "https://www.sonoticias.com.br/agronoticias/imea-eleva-estimativa-de-produtividade-da-soja-em-mato-grosso-para-64-sacas-por-hectare/"
+  },
+  {
+   "titulo": "FitoApp: soja",
+   "url": "https://fitoapp.com.br/cotacoes/soja/"
+  },
+  {
+   "titulo": "FitoApp: boi MT",
+   "url": "https://fitoapp.com.br/cotacoes/boi-gordo-mt/"
+  }
+ ]
+}

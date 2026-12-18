@@ -1,0 +1,126 @@
+{
+ "date": "18 · 12 · 2026",
+ "data_curta": "18/12",
+ "noticias": [
+  {
+   "id": "01-dolar-cai",
+   "tag": "MERCADO",
+   "kicker": "Fechamento de quinta · 17/12",
+   "headline": "Dólar cai forte e Bolsa <em>sobe</em>",
+   "stats": [
+    {
+     "text": "R$ 5,68",
+     "label": "dólar (-1,72%)"
+    },
+    {
+     "text": "+0,87%",
+     "label": "Ibovespa no dia"
+    }
+   ],
+   "note": "Ibovespa voltou aos 165.026 pontos",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Dólar mais baixo ajuda quem importa: cote já.",
+   "whatsapp": "*Dólar cai forte e Bolsa sobe* 📈\n\nO dólar caiu *1,72%* ontem (17/12) e fechou a *R$ 5,68*, com apetite por risco no exterior. O Ibovespa subiu *0,87%*, aos *165.026* pontos, com a Petrobras puxada pelo petróleo.\n\n👉 *Na prática:* dólar mais baixo ajuda quem importa ou compra insumo cotado em dólar. Aproveite para cotar.\n\n_Boletim Matinal 42 ADM · 18/12_"
+  },
+  {
+   "id": "02-pib-2027",
+   "tag": "ALERTA",
+   "kicker": "Relatório do Banco Central",
+   "headline": "BC corta o PIB de 2027 <em>pela metade</em>",
+   "stats": [
+    {
+     "text": "0,7%",
+     "label": "PIB 2027 (era 1,4%)"
+    },
+    {
+     "text": "5,1%",
+     "label": "inflação 2027"
+    }
+   ],
+   "note": "Crédito em 2027: alta prevista caiu para 7,1%",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Negocie o crédito de 2027 antes de precisar.",
+   "whatsapp": "*BC corta o PIB de 2027 pela metade* ⚠️\n\nNo Relatório de Política Monetária, o Banco Central reduziu o crescimento previsto para 2027 de *1,4%* para *0,7%* e projeta inflação de *5,1%*. O consumo das famílias deve crescer só *0,7%*, e o crédito, *7,1%*.\n\n👉 *Na prática:* 2027 deve ter consumo fraco e crédito mais curto. Planeje vendas com cautela e negocie o crédito antes de precisar.\n\n_Boletim Matinal 42 ADM · 18/12_"
+  },
+  {
+   "id": "03-natal-fraco",
+   "tag": "VAREJO",
+   "kicker": "CNC e Serasa Experian",
+   "headline": "Natal com vendas quase <em>paradas</em>",
+   "stats": [
+    {
+     "text": "+0,4%",
+     "label": "vendas reais (CNC)"
+    },
+    {
+     "text": "43,2%",
+     "label": "empresas sem previsão"
+    }
+   ],
+   "note": "CNC projeta R$ 103,7 bilhões em vendas",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Segure o estoque de janeiro até ver o resultado.",
+   "whatsapp": "*Natal com vendas quase paradas* 🛍️\n\nA CNC prevê *R$ 103,7 bilhões* em vendas de Natal, alta real de só *0,4%*. Em pesquisa da Serasa Experian com *801* empresas, *43,2%* não sabem avaliar o Natal deste ano e só *31,3%* esperam vender mais.\n\n👉 *Na prática:* não aposte no Natal para fechar o ano. Segure compras de estoque para janeiro até ver o resultado.\n\n_Boletim Matinal 42 ADM · 18/12_"
+  },
+  {
+   "id": "04-dividas-rurais",
+   "tag": "CAMPO",
+   "kicker": "CMN · 17/12",
+   "headline": "Renegociação rural inclui <em>atrasos de 2021</em>",
+   "stats": [
+    {
+     "text": "2021",
+     "label": "atrasos desde 1º/1"
+    },
+    {
+     "text": "30 dias",
+     "label": "de prorrogação"
+    }
+   ],
+   "note": "Capital de giro também entra na linha",
+   "takeLabel": "PARA O PRODUTOR",
+   "take": "Leve a lista de parcelas atrasadas ao banco.",
+   "whatsapp": "*Renegociação de dívidas rurais inclui atrasos desde 2021* 🚜\n\nO CMN ampliou ontem (17/12) a linha de renegociação: entram dívidas em atraso desde *1º/1/2021* (que seguiam em atraso em 31/10/2026) e operações de capital de giro. Parcelas que estavam em dia em 8/12 podem ser prorrogadas por até *30 dias*.\n\n👉 *Para o produtor:* tem parcela atrasada desde 2021? Leve a lista ao banco e veja se ela entra na nova linha.\n\n_Boletim Matinal 42 ADM · 18/12_"
+  },
+  {
+   "id": "05-soja-mt",
+   "tag": "CAMPO",
+   "kicker": "Imea · soja 2026/27",
+   "headline": "Imea prevê soja de MT em <em>50 mi de t</em>",
+   "stats": [
+    {
+     "text": "50,14",
+     "label": "milhões de t"
+    },
+    {
+     "text": "64,06",
+     "label": "sacas por hectare"
+    }
+   ],
+   "note": "Área de 13,05 milhões de hectares",
+   "takeLabel": "PARA O PRODUTOR",
+   "take": "Acompanhe a chuva na floração e no enchimento.",
+   "whatsapp": "*Soja de MT deve chegar a 50 milhões de t* 🌱\n\nO Imea elevou a produtividade estimada da soja 2026/27 em Mato Grosso de *62,44* para *64,06* sacas por hectare. Com *13,05 milhões* de hectares, a produção prevista é de *50,14 milhões* de t. O instituto alerta para a chuva na floração e no enchimento de grãos, com influência do El Niño.\n\n👉 *Para o produtor:* acompanhe a lavoura de perto nessa fase e só trave mais vendas com a produtividade confirmada.\n\n_Boletim Matinal 42 ADM · 18/12_"
+  },
+  {
+   "id": "06-dica-13",
+   "tag": "DICA DO DIA",
+   "kicker": "13º salário · vence hoje",
+   "headline": "Por que a 2ª parcela do 13º é <em>menor</em>",
+   "stats": [
+    {
+     "text": "1.251",
+     "label": "R$ na 2ª parcela"
+    },
+    {
+     "text": "248,60",
+     "label": "R$ de INSS"
+    }
+   ],
+   "note": "Exemplo com salário de R$ 3.000",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Pague hoje e reserve os encargos.",
+   "whatsapp": "*Por que a 2ª parcela do 13º é menor* 💡\n\nO prazo da 2ª parcela termina *hoje (18/12)*, porque 20/12 cai num domingo. É nela que entram INSS e Imposto de Renda. Com salário de *R$ 3.000*, a 1ª parcela foi *R$ 1.500* e a 2ª fica em cerca de *R$ 1.251,40*, após *R$ 248,60* de INSS.\n\n👉 *Na prática:* confira hoje se todos os pagamentos saíram e reserve os encargos para janeiro.\n\n_Boletim Matinal 42 ADM · 18/12_"
+  }
+ ]
+}
