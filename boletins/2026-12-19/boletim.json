@@ -1,0 +1,186 @@
+{
+ "data_extenso": "Sábado, 19 de dezembro de 2026",
+ "saudacao": "Bom dia e bom sábado! ☀️ Resumo da semana: o dólar caiu 1,6%, o BC cortou pela metade o crescimento previsto para 2027, a Receita definiu o pagamento da CBS e o CMN ampliou a renegociação rural. Os números de mercado são do fechamento de sexta (18/12).",
+ "resumo": [
+  "Na semana, o dólar caiu <b>1,58%</b> e fechou a <b>R$ 5,66</b> na sexta; o Ibovespa ficou estável (<b>-0,07%</b>), aos <b>165.061</b> pontos.",
+  "BC reduziu o PIB previsto para 2027 de <b>1,4%</b> para <b>0,7%</b>; inflação de 2027 projetada em <b>5,1%</b>.",
+  "CBS e IBS: de janeiro a outubro de 2027, a empresa paga uma estimativa por mês e acerta a diferença depois.",
+  "CMN: renegociação de dívidas rurais passa a incluir atrasos desde <b>2021</b>.",
+  "Congresso aprovou o Orçamento de 2027, com meta de resultado primário de <b>R$ 73,2 bilhões</b>."
+ ],
+ "secoes": [
+  {
+   "tag": "ECONOMIA",
+   "titulo": "Dólar cai na semana; PIB de 2027 encolhe",
+   "cards": [
+    {
+     "rotulo": "Dólar (sexta 18/12)",
+     "valor": "R$ 5,66",
+     "sub": "-1,58% na semana",
+     "cor": "verde"
+    },
+    {
+     "rotulo": "Ibovespa (sexta 18/12)",
+     "valor": "165.061",
+     "sub": "-0,07% na semana",
+     "cor": "escuro"
+    },
+    {
+     "rotulo": "Juros básicos (Selic)",
+     "valor": "13,75%",
+     "sub": "ao ano · mantida",
+     "cor": "escuro"
+    },
+    {
+     "rotulo": "PIB 2027 (BC)",
+     "valor": "0,7%",
+     "sub": "antes, 1,4%",
+     "cor": "vermelho"
+    }
+   ],
+   "texto": "O BC projeta inflação de <b>5,1%</b> no fim de 2027 e volta à meta só no 1º trimestre de 2028. O petróleo Brent subiu <b>6,19%</b> na semana, com ataques a navios no Golfo Pérsico e no Mar Negro.",
+   "pratica": "2027 deve ter economia fraca e inflação alta. Proteja o caixa e revise preços com cuidado."
+  },
+  {
+   "tag": "IMPOSTOS",
+   "titulo": "Como será o pagamento da CBS",
+   "blocos": [
+    {
+     "titulo": "Estimativa e acerto",
+     "texto": "Pelo Ato Conjunto RFB/CGIBS nº 15, de <b>janeiro a outubro de 2027</b> a empresa paga uma estimativa até o último dia útil do mês seguinte e acerta a diferença depois."
+    },
+    {
+     "titulo": "Prazos do acerto",
+     "texto": "O acerto vai até o fim do 2º mês seguinte (janeiro a maio) ou até o dia <b>15</b> do 2º mês seguinte (junho a outubro). A regra não muda alíquotas."
+    }
+   ],
+   "pratica": "inclua a estimativa da CBS e do IBS no fluxo de caixa a partir de fevereiro."
+  },
+  {
+   "tag": "EMPRESÁRIO",
+   "titulo": "Orçamento de 2027 aprovado",
+   "blocos": [
+    {
+     "titulo": "Contas do governo",
+     "texto": "O Congresso aprovou o Orçamento de 2027, que vai à sanção. A meta de resultado primário é de <b>R$ 73,2 bilhões</b>, e as emendas parlamentares somam <b>R$ 68,7 bilhões</b>."
+    },
+    {
+     "titulo": "Crédito e renegociação",
+     "texto": "O texto reserva <b>R$ 5 bilhões</b> para o Desenrola Brasil 3.0 e <b>R$ 1,25 bilhão</b> para o Pix MEI."
+    }
+   ],
+   "pratica": "acompanhe as regras do Desenrola 3.0: pode ser uma saída para renegociar dívidas da empresa em 2027."
+  },
+  {
+   "tag": "CAMPO",
+   "titulo": "Renegociação rural ampliada",
+   "texto": "O CMN incluiu dívidas em atraso desde <b>1º/1/2021</b> e operações de capital de giro na linha de renegociação. Parcelas em dia em 8/12 podem ser prorrogadas por até <b>30 dias</b>. No boi, a receita diária com exportação de carne subiu <b>25,8%</b> no início de dezembro.",
+   "tabela": {
+    "colunas": [
+     "Região · praça",
+     "",
+     "Preço (R$)",
+     "Data"
+    ],
+    "linhas": [
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Barra do Garças · soja",
+      "valores": [
+       "149,23 /sc",
+       "17/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Barra do Garças · boi",
+      "valores": [
+       "369,60 /@",
+       "17/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Média MT · soja",
+      "valores": [
+       "144,87 /sc",
+       "17/12"
+      ]
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Cuiabá · boi (a prazo)",
+      "valores": [
+       "380,00 /@",
+       "17/12"
+      ]
+     }
+    ],
+    "nota": "Saca de 60 kg; arroba de 15 kg. Fontes: FitoApp (Imea/Scot) e Safras & Mercado (Cuiabá)."
+   },
+   "pratica_rotulo": "Para o produtor do Araguaia:",
+   "pratica": "leve ao banco as parcelas atrasadas desde 2021 e veja se entram na nova linha."
+  }
+ ],
+ "prazos": [
+  {
+   "data": "1º/1",
+   "texto": "CBS começa"
+  },
+  {
+   "data": "7/1",
+   "texto": "Fim das prorrogações"
+  },
+  {
+   "data": "10/1",
+   "texto": "Preços do PGPAF"
+  },
+  {
+   "data": "fev",
+   "texto": "1º pagamento da CBS"
+  }
+ ],
+ "dica": "com o petróleo <b>6,19%</b> mais caro na semana, o diesel pode subir: cote já o frete de janeiro.",
+ "promo": {
+  "titulo": "2027 começa no caixa",
+  "texto": "A 42 ADM projeta o fluxo de caixa de 2027 com a CBS e o IBS, renegocia dívidas e organiza o financeiro da empresa e da fazenda."
+ },
+ "chamada": "Empresário, ano fraco pede caixa forte: planeje 2027 agora.",
+ "rodape": "Conteúdo informativo, não é recomendação de investimento nem parecer contábil. Mercado: 18/12/2026. Agro: 17/12/2026.",
+ "fontes": [
+  {
+   "titulo": "Agência Brasil: fechamento da semana",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-031-e-fecha-semana-cotado-r-565"
+  },
+  {
+   "titulo": "Agência Brasil: PIB 2027",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-reduz-de-14-para-07-previsao-de-crescimento-do-pib-em-2027"
+  },
+  {
+   "titulo": "TV Sim: pagamento da CBS e do IBS",
+   "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/16/o-que-muda-pagamento-cbs-ibs-janeiro"
+  },
+  {
+   "titulo": "DGABC: Orçamento 2027",
+   "url": "https://www.dgabc.com.br/Noticia/4375126/congresso-aprova-orcamento-para-2027-com-rs-69-bi-em-emendas-texto-vai-a-sancao"
+  },
+  {
+   "titulo": "CNN Brasil: dívidas rurais",
+   "url": "https://www.cnnbrasil.com.br/agro/renegociacao-de-dividas-rurais-passa-a-incluir-debitos-desde-2021/"
+  },
+  {
+   "titulo": "Minuto MT: boi gordo",
+   "url": "https://minutomt.com.br/agro/boi-gordo-perde-forca-e-arroba-recua-em-importantes-pracas-apesar-da-alta-de-258-na-receita-diaria-das-exportacoes/"
+  },
+  {
+   "titulo": "FitoApp: soja",
+   "url": "https://fitoapp.com.br/cotacoes/soja/"
+  },
+  {
+   "titulo": "FitoApp: boi MT",
+   "url": "https://fitoapp.com.br/cotacoes/boi-gordo-mt/"
+  }
+ ]
+}

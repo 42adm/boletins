@@ -1,0 +1,72 @@
+{
+ "date": "19 · 12 · 2026",
+ "data_curta": "19/12",
+ "noticias": [
+  {
+   "id": "01-semana-mercado",
+   "tag": "MERCADO",
+   "kicker": "Fechamento de sexta · 18/12",
+   "headline": "Dólar cai <em>1,58%</em> na semana",
+   "stats": [{"text": "R$\u00a05,66", "label": "dólar na sexta"}, {"text": "-0,07%", "label": "Ibovespa na semana"}],
+   "note": "Ibovespa fechou a semana aos 165.061 pontos",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Dólar mais baixo: bom momento para cotar importados.",
+   "whatsapp": "*Dólar cai 1,58% na semana* 📉\n\nO dólar fechou a sexta (18/12) a *R$ 5,66* e caiu *1,58%* na semana. O Ibovespa ficou praticamente estável (*-0,07%*), aos *165.061* pontos, segurado pela Petrobras com o petróleo em alta.\n\n👉 *Na prática:* dólar mais baixo é bom momento para cotar insumos e produtos importados.\n\n_Boletim Matinal 42 ADM · 19/12_"
+  },
+  {
+   "id": "02-pib-2027",
+   "tag": "ALERTA",
+   "kicker": "Relatório do Banco Central",
+   "headline": "BC corta o PIB de 2027 <em>pela\u00a0metade</em>",
+   "stats": [{"text": "0,7%", "label": "PIB 2027 (era 1,4%)"}, {"text": "5,1%", "label": "inflação 2027"}],
+   "note": "Inflação volta à meta só no início de 2028",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Proteja o caixa e revise preços com cuidado.",
+   "whatsapp": "*BC corta o PIB de 2027 pela metade* ⚠️\n\nO Banco Central reduziu o crescimento previsto para 2027 de *1,4%* para *0,7%* e projeta inflação de *5,1%* no fim do ano. A volta à meta só deve vir no 1º trimestre de 2028.\n\n👉 *Na prática:* 2027 deve ter economia fraca e inflação alta. Proteja o caixa e revise preços com cuidado.\n\n_Boletim Matinal 42 ADM · 19/12_"
+  },
+  {
+   "id": "03-pagamento-cbs",
+   "tag": "IMPOSTOS",
+   "kicker": "Ato Conjunto RFB/CGIBS nº 15",
+   "headline": "CBS: estimativa por mês e <em>acerto\u00a0depois</em>",
+   "stats": [{"text": "jan–out", "label": "de 2027, regra provisória"}, {"text": "fev", "label": "1º pagamento estimado"}],
+   "note": "A regra não muda as alíquotas",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Coloque a CBS e o IBS no caixa de fevereiro.",
+   "whatsapp": "*CBS e IBS: estimativa por mês e acerto depois* 🧾\n\nPelo Ato Conjunto RFB/CGIBS nº 15, de *janeiro a outubro de 2027* a empresa paga uma estimativa até o último dia útil do mês seguinte e acerta a diferença depois. A regra muda só o prazo, não as alíquotas.\n\n👉 *Na prática:* inclua a estimativa da CBS e do IBS no fluxo de caixa a partir de fevereiro.\n\n_Boletim Matinal 42 ADM · 19/12_"
+  },
+  {
+   "id": "04-orcamento-2027",
+   "tag": "GOVERNO",
+   "kicker": "Congresso · Orçamento 2027",
+   "headline": "Orçamento de 2027 <em>aprovado</em>",
+   "stats": [{"text": "73,2bi", "label": "R$ de meta primária"}, {"text": "5bi", "label": "R$ para o Desenrola 3.0"}],
+   "note": "Emendas parlamentares somam R$ 68,7 bilhões",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Acompanhe as regras do Desenrola 3.0.",
+   "whatsapp": "*Orçamento de 2027 aprovado* 🏛️\n\nO Congresso aprovou o Orçamento de 2027, que vai à sanção. A meta de resultado primário é de *R$ 73,2 bilhões*, e as emendas parlamentares somam *R$ 68,7 bilhões*. O texto reserva *R$ 5 bilhões* para o Desenrola Brasil 3.0.\n\n👉 *Na prática:* acompanhe as regras do Desenrola 3.0. Pode ser uma saída para renegociar dívidas da empresa em 2027.\n\n_Boletim Matinal 42 ADM · 19/12_"
+  },
+  {
+   "id": "05-dividas-rurais",
+   "tag": "CAMPO",
+   "kicker": "CMN · 17/12",
+   "headline": "Renegociação rural inclui <em>atrasos\u00a0de\u00a02021</em>",
+   "stats": [{"text": "2021", "label": "atrasos desde 1º/1"}, {"text": "30 dias", "label": "de prorrogação"}],
+   "note": "Capital de giro também entra na linha",
+   "takeLabel": "PARA O PRODUTOR",
+   "take": "Leve a lista de parcelas atrasadas ao banco.",
+   "whatsapp": "*Renegociação de dívidas rurais inclui atrasos desde 2021* 🚜\n\nO CMN ampliou a linha de renegociação: entram dívidas em atraso desde *1º/1/2021* (que seguiam em atraso em 31/10/2026) e operações de capital de giro. Parcelas em dia em 8/12 podem ser prorrogadas por até *30 dias*, com vencimentos até 7/1/2027.\n\n👉 *Para o produtor:* leve ao banco a lista de parcelas atrasadas desde 2021 e veja se entram na nova linha.\n\n_Boletim Matinal 42 ADM · 19/12_"
+  },
+  {
+   "id": "06-dica-frete",
+   "tag": "DICA DO DIA",
+   "kicker": "Petróleo · Brent",
+   "headline": "Petróleo sobe e o frete pode <em>subir</em>",
+   "stats": [{"text": "+6,19%", "label": "Brent na semana"}, {"text": "US$\u00a090", "label": "por barril"}],
+   "note": "Ataques a navios no Golfo Pérsico e no Mar Negro",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Cote já o frete de janeiro.",
+   "whatsapp": "*Petróleo sobe e o frete pode subir* 💡\n\nO petróleo Brent subiu *6,19%* na semana e fechou a sexta a *US$ 90,02*, com ataques a navios no Golfo Pérsico e no Mar Negro. Petróleo mais caro costuma pressionar o diesel e o frete.\n\n👉 *Na prática:* peça hoje a cotação do frete de janeiro e, se der, feche o preço antes de um reajuste.\n\n_Boletim Matinal 42 ADM · 19/12_"
+  }
+ ]
+}
