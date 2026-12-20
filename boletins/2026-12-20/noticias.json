@@ -1,0 +1,106 @@
+{
+ "date": "20 · 12 · 2026",
+ "data_curta": "20/12",
+ "noticias": [
+  {
+   "id": "01-agenda-ipca15",
+   "tag": "ECONOMIA",
+   "kicker": "Agenda da semana",
+   "headline": "Prévia da inflação sai na <em>quarta</em>",
+   "stats": [
+    {
+     "text": "23/12",
+     "label": "IPCA-15 às 9h"
+    },
+    {
+     "text": "21/12",
+     "label": "Focus às 8h25"
+    }
+   ],
+   "note": "Semana curta: Natal na sexta (25/12)",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Vai reajustar preços em janeiro? Olhe o IPCA-15.",
+   "whatsapp": "*Prévia da inflação sai na quarta (23/12)* 📊\n\nNa segunda (21/12), às 8h25, o Banco Central divulga o Boletim Focus com as projeções do mercado. Na quarta (23/12), às 9h, o IBGE publica o IPCA-15 de dezembro, a prévia da inflação do mês.\n\n👉 *Na prática:* se você vai reajustar preços ou contratos em janeiro, use o IPCA-15 como referência.\n\n_Boletim Matinal 42 ADM · 20/12_"
+  },
+  {
+   "id": "02-b3-natal",
+   "tag": "ALERTA",
+   "kicker": "B3 · fim de ano",
+   "headline": "Bolsa fecha no <em>Natal e Ano Novo</em>",
+   "stats": [
+    {
+     "text": "4",
+     "label": "dias sem pregão"
+    },
+    {
+     "text": "4/1",
+     "label": "volta dos negócios"
+    }
+   ],
+   "note": "Sem pregão em 24, 25 e 31/12 e 1º/1",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Vai resgatar ou aplicar? Faça até 30/12.",
+   "whatsapp": "*Bolsa fecha no Natal e no Ano Novo* 🔔\n\nA B3 não terá pregão nos dias *24, 25 e 31/12* e *1º/1*. Os negócios voltam no dia *4 de janeiro de 2027*.\n\n👉 *Na prática:* se precisa resgatar ou aplicar recursos antes da virada do ano, programe tudo até 30/12.\n\n_Boletim Matinal 42 ADM · 20/12_"
+  },
+  {
+   "id": "03-pagamentos-feriado",
+   "tag": "EMPRESÁRIO",
+   "kicker": "Bancos no fim de ano",
+   "headline": "30/12 é o último dia <em>normal</em> nos bancos",
+   "stats": [
+    {
+     "text": "24h",
+     "label": "Pix funciona"
+    },
+    {
+     "text": "30/12",
+     "label": "último dia normal"
+    }
+   ],
+   "note": "TED e boletos só andam em dia útil",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Conta de consumo no feriado? Pague no dia útil seguinte.",
+   "whatsapp": "*30/12 é o último dia normal nos bancos* 🏦\n\nNo Natal e no Ano Novo, o Pix funciona 24h normalmente. Já TED e boletos só são processados em dias úteis. Contas de consumo que vencem em feriado podem ser pagas no dia útil seguinte, sem multa.\n\n👉 *Na prática:* agende os pagamentos da empresa para dias úteis e evite deixar tudo para 30/12.\n\n_Boletim Matinal 42 ADM · 20/12_"
+  },
+  {
+   "id": "04-campo-araguaia",
+   "tag": "CAMPO",
+   "kicker": "Barra do Garças · 17/12",
+   "headline": "Soja a <em>R$ 149,40</em> e boi a R$ 368,80",
+   "stats": [
+    {
+     "text": "149,40",
+     "label": "R$ saca de soja"
+    },
+    {
+     "text": "368,80",
+     "label": "R$ arroba do boi"
+    }
+   ],
+   "note": "Média de MT: soja R$ 145,04 · boi R$ 370,13",
+   "takeLabel": "PARA O PRODUTOR",
+   "take": "Soja da região acima da média do estado.",
+   "whatsapp": "*Soja a R$ 149,40 e boi a R$ 368,80 em Barra do Garças* 🌱🐂\n\nNa cotação de 17/12 (FitoApp), a saca de soja estava em *R$ 149,40* e a arroba do boi gordo em *R$ 368,80* em Barra do Garças. A média de Mato Grosso era *R$ 145,04* na soja e *R$ 370,13* no boi.\n\n👉 *Para o produtor:* a soja da região está acima da média do estado. Bom momento para avaliar vendas.\n\n_Boletim Matinal 42 ADM · 20/12_"
+  },
+  {
+   "id": "05-dica-pagamentos",
+   "tag": "DICA DO DIA",
+   "kicker": "Fim de ano",
+   "headline": "Liste os pagamentos <em>até 4/1</em>",
+   "stats": [
+    {
+     "text": "30/12",
+     "label": "último dia normal"
+    },
+    {
+     "text": "4/1",
+     "label": "retorno da B3"
+    }
+   ],
+   "note": "Pix 24h · TED e boleto só em dia útil",
+   "takeLabel": "DICA",
+   "take": "Agende TED e boletos para dias úteis.",
+   "whatsapp": "*Dica do dia: liste os pagamentos até 4/1* ✅\n\nCom feriados em 25/12 e 1º/1, o fim de ano tem poucos dias úteis. TED e boletos só andam em dia útil, e o último dia normal nos bancos é 30/12.\n\n👉 *Dica:* hoje mesmo, liste tudo que a empresa paga até 4/1 e agende TED e boletos para dias úteis.\n\n_Boletim Matinal 42 ADM · 20/12_"
+  }
+ ]
+}

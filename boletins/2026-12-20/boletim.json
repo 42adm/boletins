@@ -1,0 +1,69 @@
+{
+ "data_extenso": "Domingo, 20 de dezembro de 2026",
+ "saudacao": "Bom dia e bom domingo! ☀️ Edição leve com a semana do Natal: prévia da inflação na quarta, Bolsa e bancos com horário de feriado e pagamentos que mudam de data. Os dados de mercado são do fechamento de sexta (18/12).",
+ "resumo": [
+  "Segunda (21/12), 8h25: Boletim Focus. Quarta (23/12), 9h: <b>IPCA-15</b> de dezembro, a prévia da inflação.",
+  "A B3 não abre em <b>24, 25 e 31/12</b> nem em <b>1º/1</b>; o pregão volta em <b>4/1/2027</b>.",
+  "Contas de consumo que vencem em feriado podem ser pagas sem multa no dia útil seguinte; o Pix funciona normalmente.",
+  "Dólar fechou a sexta a <b>R$ 5,66</b>, com queda de <b>1,58%</b> na semana.",
+  "Campo: soja a <b>R$ 149,40</b> e boi a <b>R$ 368,80</b> em Barra do Garças (17/12)."
+ ],
+ "secoes": [
+  {
+   "tag": "ECONOMIA",
+   "titulo": "Semana da prévia da inflação",
+   "cards": [
+    {"rotulo": "Dólar (sexta 18/12)", "valor": "R$ 5,66", "sub": "-1,58% na semana", "cor": "verde"},
+    {"rotulo": "Ibovespa (sexta 18/12)", "valor": "165.061", "sub": "-0,07% na semana", "cor": "escuro"},
+    {"rotulo": "Boletim Focus", "valor": "21/12", "sub": "segunda · 8h25", "cor": "escuro"},
+    {"rotulo": "IPCA-15 dezembro", "valor": "23/12", "sub": "quarta · 9h · IBGE", "cor": "escuro"}
+   ],
+   "texto": "Na quarta (23/12), o IBGE divulga o IPCA-15 de dezembro, prévia da inflação do mês. No mesmo dia saem o PIB do 3º trimestre e a inflação PCE dos EUA. Na quinta, o mercado americano fecha mais cedo, e na sexta (25/12) é feriado de Natal.",
+   "pratica": "semana curta: antecipe para segunda e terça os pagamentos e transferências que dependem de banco."
+  },
+  {
+   "tag": "EMPRESÁRIO",
+   "titulo": "Bancos e Bolsa no Natal",
+   "blocos": [
+    {"titulo": "Bolsa e bancos", "texto": "A B3 não tem pregão em <b>24, 25 e 31/12</b> nem em <b>1º/1</b>. As agências abrem em horário reduzido em 24/12 e fecham em 25/12; <b>30/12</b> é o último dia de atendimento normal do ano."},
+    {"titulo": "Pagamentos", "texto": "O Pix funciona 24 horas, inclusive nos feriados. TED e compensação de boletos só andam em dia útil. Contas de consumo que vencem em feriado podem ser pagas sem multa no dia útil seguinte."}
+   ],
+   "pratica": "monte a lista de pagamentos até 4/1 e programe tudo até 23/12 ou 30/12, sem deixar para a véspera."
+  },
+  {
+   "tag": "CAMPO",
+   "titulo": "Agenda do agro na semana",
+   "texto": "Terça (22/12): a Conab divulga a projeção da safra de cana e o Deral traz os dados das lavouras do Paraná. Na quinta (24/12) saem as vendas semanais de grãos dos EUA e os relatórios da safra argentina.",
+   "tabela": {
+    "colunas": ["Região · praça", "", "Preço (R$)", "Data"],
+    "linhas": [
+     {"regiao": "ARAGUAIA", "praca": "Barra do Garças · soja", "valores": ["149,40 /sc", "17/12"], "destaque": true},
+     {"regiao": "ARAGUAIA", "praca": "Barra do Garças · boi", "valores": ["368,80 /@", "17/12"], "destaque": true},
+     {"regiao": "MATO GROSSO", "praca": "Média MT · soja", "valores": ["145,04 /sc", "17/12"]},
+     {"regiao": "MATO GROSSO", "praca": "Média MT · boi", "valores": ["370,13 /@", "17/12"]}
+    ],
+    "nota": "Saca de 60 kg; arroba de 15 kg. Fonte: FitoApp (Imea/Scot)."
+   },
+   "pratica_rotulo": "Para o produtor do Araguaia:",
+   "pratica": "com a Bolsa e os bancos parados nos feriados, combine antes os pagamentos de venda de grãos e gado da semana."
+  }
+ ],
+ "prazos": [
+  {"data": "21/12", "texto": "Boletim Focus"},
+  {"data": "23/12", "texto": "IPCA-15 dezembro"},
+  {"data": "24 e 25/12", "texto": "B3 fechada"},
+  {"data": "30/12", "texto": "Último dia normal nos bancos"}
+ ],
+ "dica": "faça uma lista com todos os pagamentos até <b>4/1</b>. O que for por TED ou boleto, agende para dia útil; o que puder ir por Pix, pode sair até no feriado.",
+ "promo": {"titulo": "Fim de ano sem atraso", "texto": "A 42 ADM organiza a agenda de pagamentos de dezembro e janeiro, concilia os bancos e deixa o caixa pronto para 2027."},
+ "chamada": "Empresário, semana curta pede pagamentos agendados.",
+ "rodape": "Conteúdo informativo, não é recomendação de investimento nem parecer contábil. Mercado: 18/12/2026. Agro: 17/12/2026.",
+ "fontes": [
+  {"titulo": "Safras & Mercado: agenda de 21 a 25/12", "url": "https://safras.com.br/de-21-a-25-de-dezembro-confira-a-agenda-de-indicadores-do-agro"},
+  {"titulo": "Monitor Mercantil: B3 no Natal", "url": "https://monitormercantil.com.br/b3-nao-tera-sessao-nos-dias-24-25-e-31-de-dezembro-e-1o-de-janeiro/"},
+  {"titulo": "Acerto de Contas: bancos no fim de ano", "url": "https://acertodecontas.blog.br/bancos-natal-ano-novo-2026-horarios-pagamentos/"},
+  {"titulo": "Agência Brasil: fechamento da semana", "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-031-e-fecha-semana-cotado-r-565"},
+  {"titulo": "FitoApp: soja", "url": "https://fitoapp.com.br/cotacoes/soja/"},
+  {"titulo": "FitoApp: boi MT", "url": "https://fitoapp.com.br/cotacoes/boi-gordo-mt/"}
+ ]
+}
