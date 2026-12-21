@@ -1,0 +1,106 @@
+{
+ "date": "21 · 12 · 2026",
+ "data_curta": "21/12",
+ "noticias": [
+  {
+   "id": "01-reforma-marco",
+   "tag": "IMPOSTOS",
+   "kicker": "Reforma tributária",
+   "headline": "Acordo adia CBS e IBS para <em>março</em>",
+   "stats": [
+    {
+     "text": "1º/3",
+     "label": "cobrança plena"
+    },
+    {
+     "text": "28/2",
+     "label": "PIS e Cofins até"
+    }
+   ],
+   "note": "Depende do STF; sem aval, vale 1º/1",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Não pare a preparação para janeiro.",
+   "whatsapp": "*Acordo adia CBS e IBS para março* 🧾\n\nFazenda, AGU e Comitê Gestor do IBS aceitaram propor ao STF que janeiro e fevereiro de 2027 sejam só de testes. A cobrança plena de CBS, IBS e Imposto Seletivo começaria em *1º/3/2027*, e PIS, Cofins, IPI e IOF-Seguros seguem até *28/2*.\n\n⚠️ O acordo ainda depende de homologação do STF, que está em recesso. Sem ela, vale o calendário de *1º/1/2027*.\n\n👉 *Na prática:* não pare a preparação. Mantenha sistema de notas, cadastros e preços prontos para janeiro.\n\n_Boletim Matinal 42 ADM · 21/12_"
+  },
+  {
+   "id": "02-inadimplencia-recorde",
+   "tag": "COBRANÇA",
+   "kicker": "Serasa · outubro",
+   "headline": "Inadimplência de empresas bate <em>recorde</em>",
+   "stats": [
+    {
+     "text": "9,5 mi",
+     "label": "empresas inadimplentes"
+    },
+    {
+     "text": "254 bi",
+     "label": "R$ em dívidas"
+    }
+   ],
+   "note": "95,2% são micro e pequenas empresas",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Consulte o CNPJ antes de vender a prazo.",
+   "whatsapp": "*Inadimplência das empresas bate recorde* 📉\n\nSegundo a Serasa Experian, *9,5 milhões* de empresas estavam inadimplentes em outubro, alta de 1,0% sobre setembro. As dívidas somam *R$ 254,2 bilhões*, e *95,2%* das inadimplentes são micro e pequenas. A dívida média é de *R$ 26,8 mil* por empresa.\n\n👉 *Na prática:* antes de vender a prazo para cliente novo, consulte o CNPJ e peça entrada.\n\n_Boletim Matinal 42 ADM · 21/12_"
+  },
+  {
+   "id": "03-semana-natal",
+   "tag": "ECONOMIA",
+   "kicker": "Agenda da semana",
+   "headline": "Focus hoje e prévia da inflação na <em>quarta</em>",
+   "stats": [
+    {
+     "text": "5,66",
+     "label": "R$ dólar na sexta"
+    },
+    {
+     "text": "23/12",
+     "label": "IPCA-15 às 9h"
+    }
+   ],
+   "note": "B3 fechada em 24 e 25/12",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Antecipe para hoje e amanhã o que depende de banco.",
+   "whatsapp": "*Focus hoje e IPCA-15 na quarta* 📊\n\nO Banco Central divulga o Boletim Focus hoje (21/12), às 8h25. Na quarta (23/12), às 9h, o IBGE publica o IPCA-15 de dezembro. O dólar fechou a sexta (18/12) a *R$ 5,66*, com queda de *1,58%* na semana. A B3 não abre em 24 e 25/12.\n\n👉 *Na prática:* antecipe para hoje e amanhã os pagamentos e transferências que dependem de banco.\n\n_Boletim Matinal 42 ADM · 21/12_"
+  },
+  {
+   "id": "04-boi-fim-de-ano",
+   "tag": "CAMPO",
+   "kicker": "Boi gordo · fim de ano",
+   "headline": "Boi perde força na <em>reta final</em>",
+   "stats": [
+    {
+     "text": "368,80",
+     "label": "R$/@ Barra do Garças"
+    },
+    {
+     "text": "370,13",
+     "label": "R$/@ média de MT"
+    }
+   ],
+   "note": "Cotações de 17/12 · FitoApp (Imea/Scot)",
+   "takeLabel": "PARA O PRODUTOR",
+   "take": "Oferta curta: sem pressa para vender barato.",
+   "whatsapp": "*Boi perde força na reta final do ano* 🐂\n\nOs frigoríficos estão com escalas de abate de *5 a 10 dias úteis* e tentam comprar mais barato, mas a oferta de boi terminado é curta. Em Barra do Garças, a arroba estava a *R$ 368,80* em 17/12, contra *R$ 370,13* na média de MT (FitoApp). As exportações de carne bovina em dezembro já somam *US$ 879,6 milhões*.\n\n👉 *Para o produtor:* com oferta curta, não tenha pressa de vender abaixo da média do estado.\n\n_Boletim Matinal 42 ADM · 21/12_"
+  },
+  {
+   "id": "05-dica-reforma",
+   "tag": "DICA DO DIA",
+   "kicker": "Reforma tributária",
+   "headline": "Janeiro ou março? <em>Prepare-se</em> para os dois",
+   "stats": [
+    {
+     "text": "1º/1",
+     "label": "vale se o STF negar"
+    },
+    {
+     "text": "1º/3",
+     "label": "se o STF homologar"
+    }
+   ],
+   "note": "STF em recesso, sem data para decidir",
+   "takeLabel": "DICA",
+   "take": "Peça à contabilidade os dois cenários.",
+   "whatsapp": "*Dica do dia: janeiro ou março? Prepare-se para os dois* ✅\n\nO acordo que adia a CBS e o IBS para *1º/3/2027* ainda precisa do aval do STF, que está em recesso. Até lá, vale *1º/1/2027*.\n\n👉 *Dica:* peça à contabilidade uma lista do que muda em janeiro e do que muda só em março, caso o acordo seja homologado.\n\n_Boletim Matinal 42 ADM · 21/12_"
+  }
+ ]
+}

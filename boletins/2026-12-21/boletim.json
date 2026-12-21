@@ -1,0 +1,207 @@
+{
+ "data_extenso": "Segunda-feira, 21 de dezembro de 2026",
+ "saudacao": "Bom dia e boa segunda! ☀️ Governo e empresas fecharam acordo para adiar a cobrança da CBS e do IBS para março, mas ainda falta o aval do STF. A inadimplência das empresas bateu recorde e o boi perdeu força na reta final do ano.",
+ "resumo": [
+  "Reforma tributária: acordo leva a cobrança da CBS e do IBS para <b>1º/3/2027</b>, se o STF homologar. Até lá, vale <b>1º/1</b>.",
+  "Serasa: <b>9,5 milhões</b> de empresas inadimplentes em outubro, recorde, com <b>R$ 254,2 bilhões</b> em dívidas.",
+  "Hoje (21/12), às 8h25, sai o Boletim Focus; na quarta (23/12), o IPCA-15 de dezembro.",
+  "Dólar fechou a sexta (18/12) a <b>R$ 5,66</b>; Ibovespa, <b>165.061</b> pontos.",
+  "Boi: frigoríficos com escalas de <b>5 a 10 dias úteis</b> pressionam a arroba; em Barra do Garças, <b>R$ 368,80</b> (17/12)."
+ ],
+ "secoes": [
+  {
+   "tag": "IMPOSTOS",
+   "titulo": "Acordo adia CBS e IBS para março",
+   "blocos": [
+    {
+     "titulo": "O que foi acordado",
+     "texto": "Fazenda, AGU e Comitê Gestor do IBS aceitaram propor ao STF que janeiro e fevereiro sejam só de testes e que a cobrança plena de CBS, IBS e Imposto Seletivo comece em <b>1º/3/2027</b>. PIS, Cofins, IPI e IOF-Seguros seguem até <b>28/2</b>."
+    },
+    {
+     "titulo": "Ainda não é definitivo",
+     "texto": "O acordo depende de homologação do STF, que está em recesso e não tem data para decidir. Sem homologação, vale o calendário de <b>1º/1/2027</b>. Na sexta (18/12), o plenário havia negado o adiamento pedido pelas confederações."
+    }
+   ],
+   "pratica": "não pare a preparação: mantenha sistema de notas, cadastro e preços prontos para janeiro."
+  },
+  {
+   "tag": "COBRANÇA",
+   "titulo": "Inadimplência das empresas bate recorde",
+   "cards": [
+    {
+     "rotulo": "Empresas inadimplentes",
+     "valor": "9,5 mi",
+     "sub": "outubro · +1,0% no mês",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "Dívidas negativadas",
+     "valor": "R$ 254,2 bi",
+     "sub": "70,2 milhões de contas",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "Micro e pequenas",
+     "valor": "95,2%",
+     "sub": "das inadimplentes",
+     "cor": "escuro"
+    },
+    {
+     "rotulo": "Dívida média",
+     "valor": "R$ 26,8 mil",
+     "sub": "por empresa",
+     "cor": "escuro"
+    }
+   ],
+   "texto": "Segundo a Serasa Experian, serviços respondem por <b>56,2%</b> das empresas inadimplentes e o comércio por <b>31,8%</b>. Cada CNPJ negativado tem em média <b>7,4</b> dívidas em aberto.",
+   "pratica": "antes de vender a prazo para cliente novo, consulte o CNPJ e peça entrada."
+  },
+  {
+   "tag": "ECONOMIA",
+   "titulo": "Semana curta de Natal",
+   "cards": [
+    {
+     "rotulo": "Dólar (sexta 18/12)",
+     "valor": "R$ 5,66",
+     "sub": "-1,58% na semana",
+     "cor": "verde"
+    },
+    {
+     "rotulo": "Ibovespa (sexta 18/12)",
+     "valor": "165.061",
+     "sub": "-0,07% na semana",
+     "cor": "escuro"
+    },
+    {
+     "rotulo": "Boletim Focus",
+     "valor": "hoje",
+     "sub": "8h25 · Banco Central",
+     "cor": "escuro"
+    },
+    {
+     "rotulo": "IPCA-15 dezembro",
+     "valor": "23/12",
+     "sub": "quarta · 9h · IBGE",
+     "cor": "escuro"
+    }
+   ],
+   "texto": "A B3 não abre em <b>24 e 25/12</b>. O IPCA-15 de quarta mostra a prévia da inflação de dezembro e serve de base para reajustes de janeiro.",
+   "pratica": "antecipe para hoje e amanhã pagamentos e transferências que dependem de banco."
+  },
+  {
+   "tag": "CAMPO",
+   "titulo": "Boi perde força no fim do ano",
+   "texto": "Os frigoríficos estão com escalas de abate de <b>5 a 10 dias úteis</b> e tentam comprar mais barato, mas a oferta de boi terminado é curta e há retenção de fêmeas. As exportações de carne bovina somam <b>US$ 879,6 milhões</b> em dezembro (9 dias úteis), com média diária <b>25,8%</b> acima de dezembro de 2025.",
+   "tabela": {
+    "colunas": [
+     "Região · praça",
+     "",
+     "Preço (R$)",
+     "Data"
+    ],
+    "linhas": [
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Barra do Garças · boi",
+      "valores": [
+       "368,80 /@",
+       "17/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Barra do Garças · soja",
+      "valores": [
+       "149,40 /sc",
+       "17/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Média MT · boi",
+      "valores": [
+       "370,13 /@",
+       "17/12"
+      ]
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Média MT · soja",
+      "valores": [
+       "145,04 /sc",
+       "17/12"
+      ]
+     }
+    ],
+    "nota": "Saca de 60 kg; arroba de 15 kg. Fonte: FitoApp (Imea/Scot)."
+   },
+   "pratica_rotulo": "Para o produtor do Araguaia:",
+   "pratica": "com oferta curta, não tenha pressa de vender boi abaixo da média do estado."
+  }
+ ],
+ "prazos": [
+  {
+   "data": "21/12",
+   "texto": "Boletim Focus, 8h25"
+  },
+  {
+   "data": "23/12",
+   "texto": "IPCA-15 dezembro"
+  },
+  {
+   "data": "24 e 25/12",
+   "texto": "B3 fechada"
+  },
+  {
+   "data": "30/12",
+   "texto": "Último dia normal nos bancos"
+  }
+ ],
+ "dica": "peça à contabilidade uma lista do que muda em janeiro e do que muda só em março, caso o STF homologue o acordo.",
+ "promo": {
+  "titulo": "Cobrança em dia",
+  "texto": "A 42 ADM acompanha os recebíveis, cobra os atrasados e mantém o caixa da sua empresa organizado."
+ },
+ "chamada": "Empresário, prepare-se para janeiro mesmo com o acordo.",
+ "rodape": "Conteúdo informativo, não é recomendação de investimento nem parecer contábil. Mercado: 18/12/2026. Agro: 17/12/2026.",
+ "fontes": [
+  {
+   "titulo": "CGIBS: acordo para adiamento",
+   "url": "https://cgibs.gov.br/mni"
+  },
+  {
+   "titulo": "Tribuna do Sertão (O Globo): STF e o acordo",
+   "url": "https://www.tribunadosertao.com.br/financas/2026/12/21/1049879-stf-deve-analisar-proposta-de-adiar-reforma-tributaria-apos-acordo-com-confederacoes-empresariais"
+  },
+  {
+   "titulo": "ABC do ABC: inadimplência recorde (Serasa)",
+   "url": "https://abcdoabc.com.br/inadimplencia-empresas-recorde-9-milhoes-cnpjs/"
+  },
+  {
+   "titulo": "Agência Brasil: fechamento da semana",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-031-e-fecha-semana-cotado-r-565"
+  },
+  {
+   "titulo": "Safras & Mercado: agenda de 21 a 25/12",
+   "url": "https://safras.com.br/de-21-a-25-de-dezembro-confira-a-agenda-de-indicadores-do-agro"
+  },
+  {
+   "titulo": "Monitor Mercantil: B3 no Natal",
+   "url": "https://monitormercantil.com.br/b3-nao-tera-sessao-nos-dias-24-25-e-31-de-dezembro-e-1o-de-janeiro/"
+  },
+  {
+   "titulo": "Floresta Notícias (Canal Rural): boi gordo",
+   "url": "https://www.florestanoticias.com/2026/12/21/boi-gordo-perde-forca-nos-negocios-na-reta-final-do-ano-veja-os-precos-pelo-brasil/"
+  },
+  {
+   "titulo": "FitoApp: soja",
+   "url": "https://fitoapp.com.br/cotacoes/soja/"
+  },
+  {
+   "titulo": "FitoApp: boi MT",
+   "url": "https://fitoapp.com.br/cotacoes/boi-gordo-mt/"
+  }
+ ]
+}
