@@ -1,0 +1,106 @@
+{
+ "date": "22 · 12 · 2026",
+ "data_curta": "22/12",
+ "noticias": [
+  {
+   "id": "01-cbs-marco",
+   "tag": "IMPOSTOS",
+   "kicker": "STF · reforma tributária",
+   "headline": "STF confirma CBS e IBS em <em>março</em>",
+   "stats": [
+    {
+     "text": "1º/3",
+     "label": "início da cobrança"
+    },
+    {
+     "text": "28/2",
+     "label": "regras atuais até"
+    }
+   ],
+   "note": "Decisão vale já; plenário ainda referenda",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Use os 2 meses extras para ajustar as notas.",
+   "whatsapp": "*STF confirma CBS e IBS em março* 🧾\n\nO ministro Dias Toffoli homologou ontem (21/12) o acordo entre governo e confederações. A cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo começa em *1º/3/2027*, sem nova prorrogação. Até *28/2*, PIS, Cofins, IPI, IOF-Seguros, ICMS e ISS seguem como hoje. A decisão já vale e ainda vai a referendo do plenário.\n\n👉 *Na prática:* use os dois meses extras para ajustar sistema de notas, cadastros e preços com a contabilidade.\n\n_Boletim Matinal 42 ADM · 22/12_"
+  },
+  {
+   "id": "02-focus-2027",
+   "tag": "JUROS",
+   "kicker": "Boletim Focus · 21/12",
+   "headline": "Mercado vê mais inflação e juros menores em <em>2027</em>",
+   "stats": [
+    {
+     "text": "5,38%",
+     "label": "IPCA 2027"
+    },
+    {
+     "text": "12,75%",
+     "label": "Selic fim de 2027"
+    }
+   ],
+   "note": "Antes: IPCA 5,32% e Selic 13%",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Evite alongar dívida cara agora.",
+   "whatsapp": "*Mercado vê mais inflação e juros menores em 2027* 📊\n\nNo Boletim Focus de ontem (21/12), a projeção de inflação para 2027 subiu de *5,32%* para *5,38%*. A Selic esperada para o fim de 2027 caiu de *13%* para *12,75%*, e o PIB de 2027 foi de *0,7%* para *0,6%*. Hoje a Selic está em *13,75%*.\n\n👉 *Na prática:* com juro previsto em queda, evite alongar dívida cara agora e prefira negociar prazos curtos.\n\n_Boletim Matinal 42 ADM · 22/12_"
+  },
+  {
+   "id": "03-bolsa-sobe",
+   "tag": "ECONOMIA",
+   "kicker": "Mercado · 21/12",
+   "headline": "Bolsa sobe 1,41% e dólar <em>recua</em>",
+   "stats": [
+    {
+     "text": "167.388",
+     "label": "pontos no Ibovespa"
+    },
+    {
+     "text": "5,65",
+     "label": "R$ dólar"
+    }
+   ],
+   "note": "IPCA-15 de dezembro sai amanhã (23/12), às 9h",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Semana curta: resolva já o que depende de banco.",
+   "whatsapp": "*Bolsa sobe 1,41% e dólar recua* 📈\n\nO Ibovespa fechou ontem (21/12) em alta de *1,41%*, aos *167.388* pontos, com 67 das 76 ações em alta. O dólar fechou a *R$ 5,65*. Amanhã (23/12), às 9h, sai o IPCA-15 de dezembro, e a B3 não abre em 24 e 25/12.\n\n👉 *Na prática:* semana curta. Resolva hoje e amanhã o que depende de banco.\n\n_Boletim Matinal 42 ADM · 22/12_"
+  },
+  {
+   "id": "04-soja-chicago",
+   "tag": "CAMPO",
+   "kicker": "Soja · 21/12",
+   "headline": "Soja sobe em Chicago, mas físico segue <em>pressionado</em>",
+   "stats": [
+    {
+     "text": "13,02",
+     "label": "US$/bushel jul/27"
+    },
+    {
+     "text": "136,25",
+     "label": "R$/sc média MT"
+    }
+   ],
+   "note": "Média Imea de sexta (18/12) · safra de 183,4 mi t",
+   "takeLabel": "PARA O PRODUTOR",
+   "take": "Alta lá fora pouco chega ao físico: venda em lotes.",
+   "whatsapp": "*Soja sobe em Chicago, mas físico segue pressionado* 🌱\n\nOntem (21/12), os contratos de soja em Chicago subiram de 20 a 24,5 centavos, com julho a *US$ 13,02* por bushel. No Brasil, dólar mais baixo, prêmios menores e safra recorde (*183,4 milhões* de t, AgRural) seguram o preço. Em MT, a média Imea foi de *R$ 136,25* por saca na sexta (18/12).\n\n👉 *Para o produtor:* a alta lá fora pouco chega ao físico. Venda em lotes.\n\n_Boletim Matinal 42 ADM · 22/12_"
+  },
+  {
+   "id": "05-dica-notas",
+   "tag": "DICA DO DIA",
+   "kicker": "Reforma tributária",
+   "headline": "Revise o sistema de notas em <em>fevereiro</em>",
+   "stats": [
+    {
+     "text": "43%",
+     "label": "ainda sem CBS nas notas"
+    },
+    {
+     "text": "1º/3",
+     "label": "início da cobrança"
+    }
+   ],
+   "note": "Empresas fora do Simples, até 17/12",
+   "takeLabel": "DICA",
+   "take": "Marque já a revisão com a contabilidade.",
+   "whatsapp": "*Dica do dia: revise o sistema de notas em fevereiro* ✅\n\nAté 17/12, *43%* das empresas fora do Simples ainda não destacavam a CBS em todas as notas fiscais. Com a cobrança em *1º/3/2027*, janeiro e fevereiro viram período de testes.\n\n👉 *Dica:* marque já com a contabilidade uma revisão do sistema de notas em fevereiro, antes de a cobrança começar.\n\n_Boletim Matinal 42 ADM · 22/12_"
+  }
+ ]
+}

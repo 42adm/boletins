@@ -1,0 +1,206 @@
+{
+ "data_extenso": "Terça-feira, 22 de dezembro de 2026",
+ "saudacao": "Bom dia e boa terça! ☀️ O STF confirmou: a cobrança da CBS e do IBS começa em 1º de março. A Bolsa subiu forte, o mercado vê mais inflação em 2027 e a soja ganhou fôlego em Chicago.",
+ "resumo": [
+  "Toffoli homologou o acordo: CBS, IBS e Imposto Seletivo passam a ser cobrados em <b>1º/3/2027</b>; PIS, Cofins, IPI, ICMS e ISS seguem como hoje até <b>28/2</b>.",
+  "Ibovespa subiu <b>1,41%</b> ontem (21/12), aos <b>167.388</b> pontos; dólar fechou a <b>R$ 5,65</b>.",
+  "Focus: inflação de 2027 sobe para <b>5,38%</b> e Selic no fim de 2027 cai para <b>12,75%</b>.",
+  "Amanhã (23/12), às 9h, sai o IPCA-15 de dezembro.",
+  "Soja em Chicago perto de <b>US$ 13</b> por bushel; em MT, média Imea de <b>R$ 136,25</b> na sexta (18/12)."
+ ],
+ "secoes": [
+  {
+   "tag": "IMPOSTOS",
+   "titulo": "STF confirma CBS e IBS em março",
+   "blocos": [
+    {
+     "titulo": "O que foi decidido",
+     "texto": "O ministro Dias Toffoli homologou ontem (21/12) o acordo entre governo e confederações. A cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo começa em <b>1º/3/2027</b>, sem nova prorrogação. Até <b>28/2</b>, PIS, Cofins, IPI, IOF-Seguros, ICMS e ISS seguem como em 31/12/2026."
+    },
+    {
+     "titulo": "O que ainda falta",
+     "texto": "A decisão já vale, mas vai a referendo do plenário em sessão virtual extraordinária. Janeiro e fevereiro viram extensão do período de testes. Até 17/12, <b>43%</b> das empresas fora do Simples ainda não destacavam a CBS em todas as notas."
+    }
+   ],
+   "pratica": "use os dois meses extras para ajustar sistema de notas, cadastros e preços com a contabilidade."
+  },
+  {
+   "tag": "JUROS",
+   "titulo": "Focus vê mais inflação e juros menores em 2027",
+   "cards": [
+    {
+     "rotulo": "IPCA 2027",
+     "valor": "5,38%",
+     "sub": "antes 5,32%",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "Selic fim de 2027",
+     "valor": "12,75%",
+     "sub": "antes 13%",
+     "cor": "verde"
+    },
+    {
+     "rotulo": "PIB 2027",
+     "valor": "0,6%",
+     "sub": "antes 0,7%",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "Dólar fim de 2026",
+     "valor": "R$ 5,68",
+     "sub": "antes R$ 5,60",
+     "cor": "escuro"
+    }
+   ],
+   "texto": "No penúltimo Focus do ano, a inflação de 2026 ficou em <b>5,20%</b>. A Selic está em <b>13,75%</b>, e o próximo Copom é em <b>26 e 27 de janeiro</b>.",
+   "pratica": "com juro previsto em queda em 2027, evite alongar dívida cara agora; negocie prazos curtos."
+  },
+  {
+   "tag": "ECONOMIA",
+   "titulo": "Bolsa sobe 1,41% e dólar recua",
+   "cards": [
+    {
+     "rotulo": "Ibovespa (21/12)",
+     "valor": "167.388",
+     "sub": "+1,41% no dia",
+     "cor": "verde"
+    },
+    {
+     "rotulo": "Dólar (21/12)",
+     "valor": "R$ 5,65",
+     "sub": "-0,07% no dia",
+     "cor": "verde"
+    },
+    {
+     "rotulo": "IPCA-15 dezembro",
+     "valor": "amanhã",
+     "sub": "quarta 23/12 · 9h",
+     "cor": "escuro"
+    },
+    {
+     "rotulo": "B3 fechada",
+     "valor": "24 e 25/12",
+     "sub": "Natal",
+     "cor": "escuro"
+    }
+   ],
+   "texto": "Das 76 ações do índice, <b>67</b> subiram. CSN liderou, com alta de <b>10,47%</b>; Assaí teve a maior queda, de <b>5,73%</b>.",
+   "pratica": "semana curta: resolva hoje e amanhã o que depende de banco."
+  },
+  {
+   "tag": "CAMPO",
+   "titulo": "Soja sobe em Chicago, mas físico segue pressionado",
+   "texto": "Em Chicago, os contratos de soja subiram de <b>20 a 24,5 centavos</b> ontem, com o vencimento de julho a <b>US$ 13,02</b> por bushel. No Brasil, dólar mais baixo, prêmios menores e safra recorde seguram o preço: a AgRural estima <b>183,4 milhões</b> de toneladas. Em MT, a média Imea foi de <b>R$ 136,25</b> na sexta (18/12).",
+   "tabela": {
+    "colunas": [
+     "Região · praça",
+     "",
+     "Preço (R$)",
+     "Data"
+    ],
+    "linhas": [
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Barra do Garças · boi",
+      "valores": [
+       "368,80 /@",
+       "17/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Média MT · boi",
+      "valores": [
+       "370,13 /@",
+       "17/12"
+      ]
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Imea · soja (média MT)",
+      "valores": [
+       "136,25 /sc",
+       "18/12"
+      ]
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Sorriso · soja",
+      "valores": [
+       "135,25 /sc",
+       "18/12"
+      ]
+     }
+    ],
+    "nota": "Saca de 60 kg; arroba de 15 kg. Fontes: FitoApp (Imea/Scot) e NX1 (Imea)."
+   },
+   "pratica_rotulo": "Para o produtor do Araguaia:",
+   "pratica": "alta em Chicago com dólar em queda pouco chega ao físico; venda em lotes."
+  }
+ ],
+ "prazos": [
+  {
+   "data": "23/12",
+   "texto": "IPCA-15 dezembro, 9h"
+  },
+  {
+   "data": "24 e 25/12",
+   "texto": "B3 fechada"
+  },
+  {
+   "data": "30/12",
+   "texto": "Último dia normal nos bancos"
+  },
+  {
+   "data": "1º/3/2027",
+   "texto": "Início da CBS e do IBS"
+  }
+ ],
+ "dica": "marque com a contabilidade uma revisão do sistema de notas em fevereiro, antes da cobrança da CBS em março.",
+ "promo": {
+  "titulo": "Reforma sem susto",
+  "texto": "A 42 ADM acompanha as mudanças da reforma tributária com a sua contabilidade e ajusta o financeiro da empresa."
+ },
+ "chamada": "Empresário, março chega rápido: comece a ajustar agora.",
+ "rodape": "Conteúdo informativo, não é recomendação de investimento nem parecer contábil. Mercado: 21/12/2026. Agro: 17 e 18/12/2026.",
+ "fontes": [
+  {
+   "titulo": "Migalhas: Toffoli homologa acordo",
+   "url": "https://www.migalhas.com.br/quentes/471035/toffoli-homologa-acordo-e-adia-reforma-tributaria-para-marco-de-2027"
+  },
+  {
+   "titulo": "InfoMoney: CBS e IBS para março",
+   "url": "https://www.infomoney.com.br/politica/toffoli-valida-acordo-e-adia-cobranca-cbs-e-ibs-da-reforma-tributaria-para-marco/"
+  },
+  {
+   "titulo": "A Crítica: Boletim Focus 21/12",
+   "url": "https://acritica.net/economia/focus-inflacao-2027-5-38-selic-12-75-pib-0-6/"
+  },
+  {
+   "titulo": "SpaceMoney: fechamento do Ibovespa",
+   "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-21-12-2026/"
+  },
+  {
+   "titulo": "Agrolink: dólar em 21/12",
+   "url": "https://www.agrolink.com.br/noticias/dolar-fecha-em-leve-queda-e-ibovespa-sobe-1-50-_522686.html"
+  },
+  {
+   "titulo": "Safras & Mercado: agenda de 21 a 25/12",
+   "url": "https://safras.com.br/de-21-a-25-de-dezembro-confira-a-agenda-de-indicadores-do-agro"
+  },
+  {
+   "titulo": "Monitor Mercantil: B3 no Natal",
+   "url": "https://monitormercantil.com.br/b3-nao-tera-sessao-nos-dias-24-25-e-31-de-dezembro-e-1o-de-janeiro/"
+  },
+  {
+   "titulo": "NX1: soja em Chicago",
+   "url": "https://nx1.com.br/2026/12/21/soja-dispara-em-chicago-e-supera-us-13-por-bushel-mas-dolar-e-safra-recorde-pressionam-precos-no-brasil/"
+  },
+  {
+   "titulo": "FitoApp: boi MT",
+   "url": "https://fitoapp.com.br/cotacoes/boi-gordo-mt/"
+  }
+ ]
+}
