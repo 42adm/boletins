@@ -1,0 +1,106 @@
+{
+ "date": "23 · 12 · 2026",
+ "data_curta": "23/12",
+ "noticias": [
+  {
+   "id": "01-ipca15-hoje",
+   "tag": "ECONOMIA",
+   "kicker": "Agenda · hoje 9h",
+   "headline": "Prévia da inflação sai <em>hoje</em>",
+   "stats": [
+    {
+     "text": "9h",
+     "label": "IPCA-15 no IBGE"
+    },
+    {
+     "text": "24/12",
+     "label": "B3 fechada"
+    }
+   ],
+   "note": "B3 também fecha na sexta (25/12)",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Use o IPCA-15 nos reajustes de janeiro.",
+   "whatsapp": "*Prévia da inflação sai hoje* 📊\n\nHoje (23/12), às 9h, o IBGE divulga o IPCA-15 de dezembro, a prévia da inflação do mês. Amanhã (24/12) e na sexta (25/12), a B3 não abre.\n\n👉 *Na prática:* se você vai reajustar preços ou contratos em janeiro, use o IPCA-15 como referência.\n\n_Boletim Matinal 42 ADM · 23/12_"
+  },
+  {
+   "id": "02-bolsa-recua",
+   "tag": "MERCADO",
+   "kicker": "Fechamento · 22/12",
+   "headline": "Bolsa recua 0,86% com Vale e <em>bancos</em>",
+   "stats": [
+    {
+     "text": "165.945",
+     "label": "pontos no Ibovespa"
+    },
+    {
+     "text": "5,65",
+     "label": "R$ dólar"
+    }
+   ],
+   "note": "Brent acima de US$ 91 ajudou a Petrobras",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Petróleo em alta: revise o custo de frete.",
+   "whatsapp": "*Bolsa recua 0,86% com Vale e bancos* 📉\n\nO Ibovespa caiu *0,86%* ontem (22/12), aos *165.945* pontos. A Vale recuou *1,45%* com o minério de ferro, e os grandes bancos também caíram. O dólar fechou a *R$ 5,65*. A Petrobras subiu *0,69%* com o Brent acima de *US$ 91*.\n\n👉 *Na prática:* petróleo em alta pode pesar no frete e no diesel. Revise o custo de entregas para janeiro.\n\n_Boletim Matinal 42 ADM · 23/12_"
+  },
+  {
+   "id": "03-receita-acordos",
+   "tag": "IMPOSTOS",
+   "kicker": "Transação tributária",
+   "headline": "Receita fecha acordos de <em>R$ 30 bi</em>",
+   "stats": [
+    {
+     "text": "22,4 bi",
+     "label": "R$ Raízen"
+    },
+    {
+     "text": "7,48 bi",
+     "label": "R$ Americanas"
+    }
+   ],
+   "note": "Desconto em multa e juros, não no principal",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Débito parado? Veja se cabe uma transação.",
+   "whatsapp": "*Receita fecha acordos de R$ 30 bilhões* 🧾\n\nA Receita Federal fechou transações tributárias de cerca de *R$ 30 bilhões* com a Raízen (cerca de *R$ 22,4 bilhões*) e a Americanas (cerca de *R$ 7,48 bilhões*). Os descontos valeram para multas, juros e encargos, sem reduzir o valor principal dos tributos.\n\n👉 *Na prática:* tem débito tributário parado? Peça à contabilidade para checar se cabe uma transação com desconto em multa e juros.\n\n_Boletim Matinal 42 ADM · 23/12_"
+  },
+  {
+   "id": "04-boi-janeiro",
+   "tag": "CAMPO",
+   "kicker": "Boi gordo · MT",
+   "headline": "Boi de lado à espera de <em>janeiro</em>",
+   "stats": [
+    {
+     "text": "374,86",
+     "label": "R$/@ média de MT"
+    },
+    {
+     "text": "5 a 9",
+     "label": "dias de escala"
+    }
+   ],
+   "note": "Compras devem crescer na volta em janeiro",
+   "takeLabel": "PARA O PRODUTOR",
+   "take": "Se puder, espere a volta das compras.",
+   "whatsapp": "*Boi de lado à espera de janeiro* 🐂\n\nA arroba do boi gordo teve média de *R$ 374,86* em Mato Grosso no início da semana, segundo a Safras & Mercado. Os frigoríficos estão com escalas de *5 a 9 dias úteis*, e a necessidade de compra deve crescer quando os negócios voltarem em janeiro.\n\n👉 *Para o produtor:* se puder esperar, a volta das compras em janeiro tende a ajudar o preço.\n\n_Boletim Matinal 42 ADM · 23/12_"
+  },
+  {
+   "id": "05-dica-cobranca",
+   "tag": "DICA DO DIA",
+   "kicker": "Antes do Natal",
+   "headline": "Cobre os atrasados <em>hoje</em>",
+   "stats": [
+    {
+     "text": "24/12",
+     "label": "bancos em meio expediente"
+    },
+    {
+     "text": "30/12",
+     "label": "último dia normal"
+    }
+   ],
+   "note": "Pix funciona 24h, inclusive no feriado",
+   "takeLabel": "DICA",
+   "take": "Mande hoje o lembrete com a chave Pix.",
+   "whatsapp": "*Dica do dia: cobre os atrasados hoje* ✅\n\nAmanhã (24/12) os bancos têm horário reduzido, fecham no Natal, e o último dia normal do ano é 30/12. O Pix funciona 24 horas, inclusive nos feriados.\n\n👉 *Dica:* confira hoje quais clientes ainda devem e mande o lembrete de cobrança com a chave Pix da empresa.\n\n_Boletim Matinal 42 ADM · 23/12_"
+  }
+ ]
+}

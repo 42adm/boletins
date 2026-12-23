@@ -1,0 +1,170 @@
+{
+ "data_extenso": "Quarta-feira, 23 de dezembro de 2026",
+ "saudacao": "Bom dia e boa quarta! ☀️ Hoje sai a prévia da inflação de dezembro, a Bolsa devolveu parte da alta e a Receita fechou acordos de R$ 30 bilhões com grandes empresas. No campo, o boi segue de lado à espera de janeiro.",
+ "resumo": [
+  "Hoje (23/12), às 9h, o IBGE divulga o IPCA-15 de dezembro. A B3 fecha amanhã (24/12) e na sexta (25/12).",
+  "Ibovespa caiu <b>0,86%</b> ontem (22/12), aos <b>165.945</b> pontos; dólar fechou a <b>R$ 5,65</b>.",
+  "Receita fechou acordos de cerca de <b>R$ 30 bilhões</b> em dívidas tributárias com Americanas e Raízen.",
+  "Boi gordo: média de <b>R$ 374,86</b> em MT, com escalas de abate de <b>5 a 9 dias úteis</b>.",
+  "Soja: média Imea de <b>R$ 136,25</b> por saca em MT."
+ ],
+ "secoes": [
+  {
+   "tag": "ECONOMIA",
+   "titulo": "Bolsa recua e prévia da inflação sai hoje",
+   "cards": [
+    {
+     "rotulo": "Ibovespa (22/12)",
+     "valor": "165.945",
+     "sub": "-0,86% no dia",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "Dólar (22/12)",
+     "valor": "R$ 5,65",
+     "sub": "-0,02% no dia",
+     "cor": "verde"
+    },
+    {
+     "rotulo": "Petróleo Brent (22/12)",
+     "valor": "> US$ 91",
+     "sub": "por barril",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "IPCA-15 dezembro",
+     "valor": "hoje",
+     "sub": "9h · IBGE",
+     "cor": "escuro"
+    }
+   ],
+   "texto": "Vale caiu <b>1,45%</b> com o minério de ferro e os grandes bancos também recuaram. O adiamento da reforma para março trouxe dúvidas fiscais. A Petrobras subiu <b>0,69%</b> com o Brent acima de <b>US$ 91</b>.",
+   "pratica": "petróleo em alta pode pesar no frete e no diesel: revise o custo de entregas para janeiro."
+  },
+  {
+   "tag": "IMPOSTOS",
+   "titulo": "Receita fecha acordos de R$ 30 bilhões",
+   "blocos": [
+    {
+     "titulo": "Os acordos",
+     "texto": "A Receita Federal fechou transações tributárias de cerca de <b>R$ 30 bilhões</b>. A Raízen negociou um passivo de cerca de <b>R$ 22,4 bilhões</b>, com pagamento imediato de cerca de <b>R$ 2,5 bilhões</b>; a Americanas, cerca de <b>R$ 7,48 bilhões</b> em 1.254 processos."
+    },
+    {
+     "titulo": "Como funciona",
+     "texto": "Os descontos valeram para multas, juros e encargos, sem reduzir o valor principal dos tributos. A Receita trata esses acordos como solução negociada para encerrar disputas."
+    }
+   ],
+   "pratica": "tem débito tributário parado? Peça à contabilidade para checar se cabe uma transação com desconto em multa e juros."
+  },
+  {
+   "tag": "CAMPO",
+   "titulo": "Boi de lado à espera de janeiro",
+   "texto": "Os frigoríficos estão com escalas de abate de <b>5 a 9 dias úteis</b>. Com o fim de ano mais lento, as escalas podem encurtar e a necessidade de compra deve crescer quando os negócios voltarem em janeiro. O consumo interno segue fraco, mas a exportação está forte.",
+   "tabela": {
+    "colunas": [
+     "Região · praça",
+     "",
+     "Preço (R$)",
+     "Data"
+    ],
+    "linhas": [
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Barra do Garças · boi",
+      "valores": [
+       "368,80 /@",
+       "17/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Média MT · boi",
+      "valores": [
+       "374,86 /@",
+       "sem. 21/12"
+      ]
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Scot · boi Sudoeste MT",
+      "valores": [
+       "372,20 /@",
+       "18/12"
+      ]
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Imea · soja (média MT)",
+      "valores": [
+       "136,25 /sc",
+       "21/12"
+      ]
+     }
+    ],
+    "nota": "Saca de 60 kg; arroba de 15 kg. Fontes: FitoApp (Imea/Scot), Folha Agrícola (Safras) e Canal Diário (Imea/Scot)."
+   },
+   "pratica_rotulo": "Para o produtor do Araguaia:",
+   "pratica": "se puder esperar, a volta das compras em janeiro tende a ajudar o preço do boi."
+  }
+ ],
+ "prazos": [
+  {
+   "data": "23/12",
+   "texto": "IPCA-15 dezembro, 9h"
+  },
+  {
+   "data": "24 e 25/12",
+   "texto": "B3 fechada"
+  },
+  {
+   "data": "30/12",
+   "texto": "Último dia normal nos bancos"
+  },
+  {
+   "data": "1º/3/2027",
+   "texto": "Início da CBS e do IBS"
+  }
+ ],
+ "dica": "antes do Natal, confira quais clientes ainda devem e mande o lembrete de cobrança hoje, enquanto os bancos funcionam normalmente.",
+ "promo": {
+  "titulo": "Débitos sob controle",
+  "texto": "A 42 ADM organiza as dívidas da empresa, inclusive tributárias, e ajuda a negociar com a contabilidade."
+ },
+ "chamada": "Empresário, feche o ano com as contas em dia.",
+ "rodape": "Conteúdo informativo, não é recomendação de investimento nem parecer contábil. Mercado: 22/12/2026. Agro: 17 a 22/12/2026.",
+ "fontes": [
+  {
+   "titulo": "Gazeta Mercantil: fechamento de 22/12",
+   "url": "https://gazetamercantil.com/ibovespa-fechamento-22-dezembro-2026"
+  },
+  {
+   "titulo": "O Pantaneiro: Receita recupera R$ 30 bi",
+   "url": "https://www.opantaneiro.com.br/geral/2026/12/20/receita-recupera-r-30-bilhoes-em-negociacoes-tributarias.html"
+  },
+  {
+   "titulo": "Monitor Mercantil: B3 no Natal",
+   "url": "https://monitormercantil.com.br/b3-nao-tera-sessao-nos-dias-24-25-e-31-de-dezembro-e-1o-de-janeiro/"
+  },
+  {
+   "titulo": "A Crítica: agenda e Focus",
+   "url": "https://acritica.net/economia/focus-inflacao-2027-5-38-selic-12-75-pib-0-6/"
+  },
+  {
+   "titulo": "Folha Agrícola: arroba do boi",
+   "url": "https://folhaagricola.com.br/2026/12/23/arroba-do-boi-gordo-segue-em-leve-queda-a-espera-de-novas-altas-em-janeiro/"
+  },
+  {
+   "titulo": "Canal Diário: cotações do agro 22/12",
+   "url": "https://canaldiario.com.br/noticia/cotacao-do-agro-22-de-dezembro-boi-soja-milho-e-dolar"
+  },
+  {
+   "titulo": "FitoApp: boi MT",
+   "url": "https://fitoapp.com.br/cotacoes/boi-gordo-mt/"
+  },
+  {
+   "titulo": "Acerto de Contas: bancos no fim de ano",
+   "url": "https://acertodecontas.blog.br/bancos-natal-ano-novo-2026-horarios-pagamentos/"
+  }
+ ]
+}
