@@ -1,0 +1,183 @@
+{
+ "data_extenso": "Quinta-feira, 24 de dezembro de 2026",
+ "saudacao": "Bom dia e feliz véspera de Natal! 🎄 A prévia da inflação acelerou e fechou o ano acima do teto da meta, a Bolsa subiu antes do feriado e a soja caminha para exportação recorde.",
+ "resumo": [
+  "IPCA-15 de dezembro subiu <b>0,67%</b> (novembro: 0,22%) e fechou 2026 em <b>5,08%</b>, acima do teto de 4,5%.",
+  "Alimentos subiram <b>1,34%</b>: tomate <b>+16,52%</b>, cebola <b>+15,76%</b>, carnes <b>+2,47%</b>.",
+  "Ibovespa subiu <b>0,63%</b> ontem (23/12), aos <b>166.987</b> pontos; dólar fechou a <b>R$ 5,645</b>.",
+  "Anec projeta exportação recorde de <b>113,79 milhões</b> de t de soja em 2026, alta de <b>4,7%</b>.",
+  "A B3 não abre hoje (24/12) nem amanhã (25/12)."
+ ],
+ "secoes": [
+  {
+   "tag": "INFLAÇÃO",
+   "titulo": "Prévia da inflação fecha 2026 acima do teto",
+   "cards": [
+    {
+     "rotulo": "IPCA-15 dezembro",
+     "valor": "0,67%",
+     "sub": "novembro: 0,22%",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "Acumulado 2026",
+     "valor": "5,08%",
+     "sub": "teto da meta: 4,5%",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "Alimentação",
+     "valor": "1,34%",
+     "sub": "no mês",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "Transportes",
+     "valor": "0,78%",
+     "sub": "no mês",
+     "cor": "vermelho"
+    }
+   ],
+   "texto": "Tomate (<b>+16,52%</b>), cebola (<b>+15,76%</b>) e batata (<b>+11,81%</b>) puxaram os alimentos. Passagens aéreas subiram <b>12,47%</b> e a energia elétrica, <b>1,39%</b>. A alimentação fora de casa foi de 0,28% para <b>1,10%</b>.",
+   "pratica": "use 5,08% como referência mínima ao reajustar preços e contratos em janeiro."
+  },
+  {
+   "tag": "ECONOMIA",
+   "titulo": "Bolsa sobe antes do Natal",
+   "cards": [
+    {
+     "rotulo": "Ibovespa (23/12)",
+     "valor": "166.987",
+     "sub": "+0,63% no dia",
+     "cor": "verde"
+    },
+    {
+     "rotulo": "Dólar (23/12)",
+     "valor": "R$ 5,645",
+     "sub": "à vista",
+     "cor": "escuro"
+    },
+    {
+     "rotulo": "Ações em alta",
+     "valor": "57 de 76",
+     "sub": "no índice",
+     "cor": "verde"
+    },
+    {
+     "rotulo": "B3",
+     "valor": "fechada",
+     "sub": "24 e 25/12",
+     "cor": "escuro"
+    }
+   ],
+   "texto": "Bancos e Vale sustentaram a alta. Klabin (<b>+3,84%</b>) e Embraer (<b>+3,42%</b>) estiveram entre os destaques; Copasa caiu <b>4,39%</b>. A Bolsa volta a operar na segunda (28/12).",
+   "pratica": "com a Bolsa e os bancos parados, use o Pix para pagamentos urgentes no feriado."
+  },
+  {
+   "tag": "CAMPO",
+   "titulo": "Soja caminha para exportação recorde",
+   "texto": "A Anec projeta exportação de <b>113,79 milhões</b> de t de soja em 2026, ante <b>108,68 milhões</b> em 2025. O farelo deve somar <b>25,79 milhões</b> de t (+11,8%), e o milho, <b>39,91 milhões</b> de t (-4%). No boi, a Scot cotou o Sudoeste de MT a <b>R$ 371,50</b> à vista em 22/12.",
+   "tabela": {
+    "colunas": [
+     "Região · praça",
+     "",
+     "Preço (R$)",
+     "Data"
+    ],
+    "linhas": [
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Barra do Garças · boi",
+      "valores": [
+       "368,80 /@",
+       "17/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Scot · boi Sudoeste MT",
+      "valores": [
+       "371,50 /@",
+       "22/12"
+      ]
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Imea · soja (média MT)",
+      "valores": [
+       "136,25 /sc",
+       "18/12"
+      ]
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Milho MT",
+      "valores": [
+       "45 a 49 /sc",
+       "semana"
+      ]
+     }
+    ],
+    "nota": "Saca de 60 kg; arroba de 15 kg. Fontes: FitoApp (Imea/Scot) e Canal Diário (Scot, Imea, TF Agroeconômica)."
+   },
+   "pratica_rotulo": "Para o produtor do Araguaia:",
+   "pratica": "demanda externa firme sustenta a soja: planeje as vendas de 2027 em etapas."
+  }
+ ],
+ "prazos": [
+  {
+   "data": "24 e 25/12",
+   "texto": "B3 fechada"
+  },
+  {
+   "data": "28/12",
+   "texto": "Volta do pregão"
+  },
+  {
+   "data": "30/12",
+   "texto": "Último dia normal nos bancos"
+  },
+  {
+   "data": "1º/3/2027",
+   "texto": "Início da CBS e do IBS"
+  }
+ ],
+ "dica": "revise hoje a tabela de preços para janeiro: com inflação de 5,08% no ano, manter o preço é perder margem.",
+ "promo": {
+  "titulo": "Preço certo em 2027",
+  "texto": "A 42 ADM calcula custos e margens da sua empresa para você reajustar preços com segurança."
+ },
+ "chamada": "Empresário, um feliz Natal e um 2027 com caixa forte!",
+ "rodape": "Conteúdo informativo, não é recomendação de investimento nem parecer contábil. Mercado: 23/12/2026. Agro: 17 a 23/12/2026.",
+ "fontes": [
+  {
+   "titulo": "InfoMoney: IPCA-15 de dezembro",
+   "url": "https://www.infomoney.com.br/economia/ipca-15-previa-inflacao-ibge-dezembro-ano-2026/"
+  },
+  {
+   "titulo": "Seu Crédito Digital: grupos do IPCA-15",
+   "url": "https://seucreditodigital.com.br/alimentos-mais-caros-ipca-15-2026-em-508/"
+  },
+  {
+   "titulo": "SpaceMoney: fechamento de 23/12",
+   "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-23-12-2026"
+  },
+  {
+   "titulo": "Monitor Mercantil: B3 no Natal",
+   "url": "https://monitormercantil.com.br/b3-nao-tera-sessao-nos-dias-24-25-e-31-de-dezembro-e-1o-de-janeiro/"
+  },
+  {
+   "titulo": "NX1: exportações (Anec)",
+   "url": "https://nx1.com.br/2026/12/23/exportacoes-de-soja-podem-bater-recorde-de-11379-milhoes-de-toneladas-em-2026-projeta-anec/"
+  },
+  {
+   "titulo": "Canal Diário: cotações do agro 23/12",
+   "url": "https://canaldiario.com.br/noticia/cotacao-do-agro-23-de-dezembro-boi-soja-milho-e-dolar"
+  },
+  {
+   "titulo": "FitoApp: boi MT",
+   "url": "https://fitoapp.com.br/cotacoes/boi-gordo-mt/"
+  }
+ ]
+}
