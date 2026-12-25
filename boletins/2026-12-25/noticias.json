@@ -1,0 +1,106 @@
+{
+ "date": "25 · 12 · 2026",
+ "data_curta": "25/12",
+ "noticias": [
+  {
+   "id": "01-vendas-natal",
+   "tag": "EMPRESÁRIO",
+   "kicker": "CNC · Natal 2026",
+   "headline": "Vendas de Natal ficam de <em>lado</em>",
+   "stats": [
+    {
+     "text": "103,7 bi",
+     "label": "R$ em vendas"
+    },
+    {
+     "text": "0,4%",
+     "label": "alta real"
+    }
+   ],
+   "note": "Crédito caro e famílias endividadas",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Ajuste o estoque de janeiro às vendas reais.",
+   "whatsapp": "*Vendas de Natal ficam de lado* 🎁\n\nA CNC projetou vendas de *R$ 103,7 bilhões* no Natal de 2026, alta real de só *0,4%* sobre 2025. Crédito caro e famílias endividadas seguraram as compras, e a cesta de presentes ficou *7,1%* mais cara.\n\n👉 *Na prática:* compare as vendas de dezembro com as de 2025 e ajuste as compras de estoque de janeiro.\n\n_Boletim Matinal 42 ADM · 25/12_"
+  },
+  {
+   "id": "02-pib-2027",
+   "tag": "ECONOMIA",
+   "kicker": "Banco Central",
+   "headline": "BC corta previsão do PIB de 2027 para <em>0,7%</em>",
+   "stats": [
+    {
+     "text": "0,7%",
+     "label": "PIB 2027"
+    },
+    {
+     "text": "1,4%",
+     "label": "previsão anterior"
+    }
+   ],
+   "note": "Juros altos por mais tempo",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Planeje 2027 com caixa reforçado.",
+   "whatsapp": "*BC corta previsão do PIB de 2027 para 0,7%* 📉\n\nNo Relatório de Política Monetária, o Banco Central reduziu a previsão de crescimento de 2027 de *1,4%* para *0,7%*, e a de 2026 de 1,8% para *1,7%*. A expectativa é de juros altos por mais tempo e crédito mais caro.\n\n👉 *Na prática:* planeje 2027 com vendas mais fracas e caixa reforçado.\n\n_Boletim Matinal 42 ADM · 25/12_"
+  },
+  {
+   "id": "03-agenda-semana",
+   "tag": "ALERTA",
+   "kicker": "Última semana do ano",
+   "headline": "B3 volta na segunda e fecha de novo em <em>31/12</em>",
+   "stats": [
+    {
+     "text": "28/12",
+     "label": "volta do pregão"
+    },
+    {
+     "text": "30/12",
+     "label": "último dia normal nos bancos"
+    }
+   ],
+   "note": "IGP-M e desemprego (29/12) · Caged (30/12)",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Concentre os pagamentos até 30/12.",
+   "whatsapp": "*B3 volta na segunda e fecha de novo em 31/12* 📅\n\nA Bolsa reabre na segunda (28/12), com o Boletim Focus. Na terça (29/12) saem o IGP-M e o desemprego, e na quarta (30/12), o Caged. A B3 fecha em 31/12 e 1º/1, e 30/12 é o último dia normal nos bancos.\n\n👉 *Na prática:* concentre pagamentos e transferências até 30/12.\n\n_Boletim Matinal 42 ADM · 25/12_"
+  },
+  {
+   "id": "04-boi-natal",
+   "tag": "CAMPO",
+   "kicker": "Boi gordo · MT",
+   "headline": "Boi estável antes do <em>Natal</em>",
+   "stats": [
+    {
+     "text": "378",
+     "label": "R$/@ Cuiabá"
+    },
+    {
+     "text": "113,79",
+     "label": "mi t soja exportada"
+    }
+   ],
+   "note": "Exportação de soja recorde em 2026 (Anec)",
+   "takeLabel": "PARA O PRODUTOR",
+   "take": "Feche os números de 2026 no feriado.",
+   "whatsapp": "*Boi estável antes do Natal* 🐂\n\nO boi gordo ficou estável antes do feriado, com Cuiabá a *R$ 378* por arroba (Canal Rural). Na soja, a Anec projeta exportação recorde de *113,79 milhões* de toneladas em 2026.\n\n👉 *Para o produtor:* aproveite o feriado para fechar os números da safra e do rebanho de 2026.\n\n_Boletim Matinal 42 ADM · 25/12_"
+  },
+  {
+   "id": "05-dica-fechamento",
+   "tag": "DICA DO DIA",
+   "kicker": "Entre o Natal e o Ano Novo",
+   "headline": "Feche o caixa de <em>2026</em>",
+   "stats": [
+    {
+     "text": "30/12",
+     "label": "último dia normal"
+    },
+    {
+     "text": "1º/1",
+     "label": "feriado"
+    }
+   ],
+   "note": "Concilie os bancos antes da virada",
+   "takeLabel": "DICA",
+   "take": "Liste o que fica para janeiro.",
+   "whatsapp": "*Dica do dia: feche o caixa de 2026* ✅\n\nA semana entre o Natal e o Ano Novo é boa para organizar o financeiro, e o último dia normal nos bancos é 30/12.\n\n👉 *Dica:* concilie as contas bancárias e liste tudo que fica a pagar e a receber em janeiro.\n\n🎄 Feliz Natal da 42 ADM!\n\n_Boletim Matinal 42 ADM · 25/12_"
+  }
+ ]
+}

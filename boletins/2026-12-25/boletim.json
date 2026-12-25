@@ -1,0 +1,191 @@
+{
+ "data_extenso": "Sexta-feira, 25 de dezembro de 2026",
+ "saudacao": "Feliz Natal! 🎄 Edição leve neste feriado: como foram as vendas de fim de ano, o que esperar da economia em 2027 e a agenda da última semana do ano. Os dados de mercado são do fechamento de quarta (23/12), último pregão antes do Natal.",
+ "resumo": [
+  "CNC projetou vendas de Natal de <b>R$ 103,7 bilhões</b>, alta real de só <b>0,4%</b> sobre 2025.",
+  "O Banco Central cortou a previsão de crescimento do PIB de 2027 de <b>1,4%</b> para <b>0,7%</b>.",
+  "Ibovespa fechou quarta (23/12) aos <b>166.987</b> pontos (<b>+0,63%</b>); dólar a <b>R$ 5,645</b>. A B3 volta na segunda (28/12).",
+  "Semana que vem: IGP-M e desemprego na terça (29/12) e Caged na quarta (30/12).",
+  "Boi gordo estável antes do Natal; Cuiabá a <b>R$ 378</b> por arroba."
+ ],
+ "secoes": [
+  {
+   "tag": "EMPRESÁRIO",
+   "titulo": "Natal com vendas de lado",
+   "cards": [
+    {
+     "rotulo": "Vendas de Natal",
+     "valor": "R$ 103,7 bi",
+     "sub": "projeção CNC",
+     "cor": "escuro"
+    },
+    {
+     "rotulo": "Crescimento real",
+     "valor": "0,4%",
+     "sub": "sobre 2025",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "Cesta de presentes",
+     "valor": "+7,1%",
+     "sub": "mais cara em 1 ano",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "Vagas temporárias",
+     "valor": "103,3 mil",
+     "sub": "104,8 mil em 2025",
+     "cor": "escuro"
+    }
+   ],
+   "texto": "Segundo a CNC, crédito caro e famílias endividadas seguraram as compras. Vestuário (<b>R$ 36,34 bi</b>) e supermercados (<b>R$ 32,38 bi</b>) concentram a maior parte das vendas. A efetivação de temporários deve ficar em <b>3,2%</b>, a menor em sete anos.",
+   "pratica": "compare as vendas de dezembro com as de 2025 e ajuste as compras de estoque de janeiro."
+  },
+  {
+   "tag": "ECONOMIA",
+   "titulo": "BC vê crescimento menor em 2027",
+   "cards": [
+    {
+     "rotulo": "PIB 2027 (BC)",
+     "valor": "0,7%",
+     "sub": "antes 1,4%",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "PIB 2026 (BC)",
+     "valor": "1,7%",
+     "sub": "antes 1,8%",
+     "cor": "escuro"
+    },
+    {
+     "rotulo": "Ibovespa (23/12)",
+     "valor": "166.987",
+     "sub": "+0,63% no dia",
+     "cor": "verde"
+    },
+    {
+     "rotulo": "Dólar (23/12)",
+     "valor": "R$ 5,645",
+     "sub": "à vista",
+     "cor": "escuro"
+    }
+   ],
+   "texto": "No Relatório de Política Monetária, o Banco Central atribuiu a revisão à demanda interna mais fraca. A expectativa é de juros altos por mais tempo, com crédito mais caro e restrito.",
+   "pratica": "planeje 2027 com vendas mais fracas e caixa reforçado; evite dívida nova de curto prazo."
+  },
+  {
+   "tag": "CAMPO",
+   "titulo": "Boi estável e soja com exportação recorde",
+   "texto": "O boi gordo ficou estável antes do Natal, com Cuiabá a <b>R$ 378</b> por arroba no painel do Canal Rural. A Anec projeta exportação recorde de <b>113,79 milhões</b> de t de soja em 2026. Na semana que vem, o USDA divulga inspeções na segunda (28/12) e vendas semanais na quinta (31/12).",
+   "tabela": {
+    "colunas": [
+     "Região · praça",
+     "",
+     "Preço (R$)",
+     "Data"
+    ],
+    "linhas": [
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Barra do Garças · boi",
+      "valores": [
+       "368,80 /@",
+       "17/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Cuiabá · boi",
+      "valores": [
+       "378,00 /@",
+       "23/12"
+      ]
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Scot · boi Sudoeste MT",
+      "valores": [
+       "371,50 /@",
+       "22/12"
+      ]
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Imea · soja (média MT)",
+      "valores": [
+       "136,25 /sc",
+       "18/12"
+      ]
+     }
+    ],
+    "nota": "Saca de 60 kg; arroba de 15 kg. Fontes: FitoApp (Imea/Scot), Canal Rural e Canal Diário (Scot, Imea)."
+   },
+   "pratica_rotulo": "Para o produtor do Araguaia:",
+   "pratica": "aproveite o feriado para fechar os números da safra e do rebanho de 2026."
+  }
+ ],
+ "prazos": [
+  {
+   "data": "28/12",
+   "texto": "B3 reabre · Focus"
+  },
+  {
+   "data": "29/12",
+   "texto": "IGP-M e desemprego (PNAD)"
+  },
+  {
+   "data": "30/12",
+   "texto": "Caged · último dia normal nos bancos"
+  },
+  {
+   "data": "31/12 e 1º/1",
+   "texto": "B3 fechada"
+  }
+ ],
+ "dica": "use a semana entre o Natal e o Ano Novo para fechar o caixa de 2026: concilie os bancos e liste o que fica a pagar e a receber em janeiro.",
+ "promo": {
+  "titulo": "2027 começa organizado",
+  "texto": "A 42 ADM fecha o financeiro do ano, concilia os bancos e monta o fluxo de caixa de janeiro."
+ },
+ "chamada": "Feliz Natal, empresário! Que 2027 venha com caixa forte.",
+ "rodape": "Conteúdo informativo, não é recomendação de investimento nem parecer contábil. Mercado: 23/12/2026. Agro: 17 a 23/12/2026.",
+ "fontes": [
+  {
+   "titulo": "E-Commerce Brasil: vendas de Natal (CNC)",
+   "url": "https://www.ecommercebrasil.com.br/noticias/vendas-natal-2026-varejo-cnc"
+  },
+  {
+   "titulo": "TV Sim Brasil: Natal em ritmo lento",
+   "url": "https://tvsimbrasil.com.br/brasil/negocios/noticia/2026/12/25/natal-deve-movimentar-103-7-bi-comercio-ritmo-lento"
+  },
+  {
+   "titulo": "Minuto MT: BC reduz PIB de 2027",
+   "url": "https://minutomt.com.br/agro/juros-devem-permanecer-elevados-por-mais-tempo-e-banco-central-reduz-previsao-de-crescimento-do-pib-de-2027-para-07/"
+  },
+  {
+   "titulo": "SpaceMoney: fechamento de 23/12",
+   "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-23-12-2026"
+  },
+  {
+   "titulo": "Safras & Mercado: agenda de 28/12 a 1º/1",
+   "url": "https://safras.com.br/confira-os-principais-eventos-do-agronegocio-de-28-de-dezembro-a-1o-de-janeiro"
+  },
+  {
+   "titulo": "Canal Rural: boi antes do Natal",
+   "url": "https://www.canalrural.com.br/pecuaria/boi-gordo-tem-estabilidade-antes-do-natal-mas-femeas-caem-no-triangulo-mineiro/"
+  },
+  {
+   "titulo": "NX1: exportações (Anec)",
+   "url": "https://nx1.com.br/2026/12/23/exportacoes-de-soja-podem-bater-recorde-de-11379-milhoes-de-toneladas-em-2026-projeta-anec/"
+  },
+  {
+   "titulo": "Canal Diário: cotações 23/12",
+   "url": "https://canaldiario.com.br/noticia/cotacao-do-agro-23-de-dezembro-boi-soja-milho-e-dolar"
+  },
+  {
+   "titulo": "FitoApp: boi MT",
+   "url": "https://fitoapp.com.br/cotacoes/boi-gordo-mt/"
+  }
+ ]
+}
