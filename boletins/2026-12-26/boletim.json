@@ -1,0 +1,189 @@
+{
+ "data_extenso": "Sábado, 26 de dezembro de 2026",
+ "saudacao": "Bom dia e bom sábado! ☀️ Resumo da semana do Natal: o STF adiou a cobrança da CBS e do IBS para março, Trabuco montou a equipe da Fazenda, a prévia da inflação fechou 2026 acima do teto e a bolsa subiu. Os números de mercado são do fechamento de quarta (23/12), último pregão da semana.",
+ "resumo": [
+  "Toffoli homologou o acordo: CBS, IBS e Imposto Seletivo passam a ser cobrados em <b>1º/3/2027</b>.",
+  "Na semana, o Ibovespa subiu <b>1,17%</b> e fechou a quarta (23/12) aos <b>166.987</b> pontos; o dólar caiu <b>0,2%</b>, a <b>R$ 5,65</b>.",
+  "Trabuco anunciou a equipe da Fazenda, com Felipe Salto no Tesouro; a posse está marcada para <b>5/1</b>.",
+  "IPCA-15 de dezembro subiu <b>0,67%</b> e fechou 2026 em <b>5,08%</b>, acima do teto da meta.",
+  "Focus: inflação de 2027 sobe para <b>5,38%</b> e PIB de 2027 cai para <b>0,60%</b>."
+ ],
+ "secoes": [
+  {
+   "tag": "ECONOMIA",
+   "titulo": "Bolsa sobe na semana; inflação acima do teto",
+   "cards": [
+    {
+     "rotulo": "Ibovespa (quarta 23/12)",
+     "valor": "166.987",
+     "sub": "+1,17% na semana",
+     "cor": "verde"
+    },
+    {
+     "rotulo": "Dólar (quarta 23/12)",
+     "valor": "R$ 5,65",
+     "sub": "-0,2% na semana",
+     "cor": "verde"
+    },
+    {
+     "rotulo": "IPCA-15 dezembro",
+     "valor": "0,67%",
+     "sub": "5,08% em 2026",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "Juros básicos (Selic)",
+     "valor": "13,75%",
+     "sub": "ao ano",
+     "cor": "escuro"
+    }
+   ],
+   "texto": "No Boletim Focus, o mercado elevou a inflação de 2027 de <b>5,32%</b> para <b>5,38%</b> e cortou o PIB de 2027 de <b>0,70%</b> para <b>0,60%</b>. A Selic no fim de 2027 caiu para <b>12,75%</b>. Na prévia da inflação, os alimentos subiram <b>1,34%</b> em dezembro.",
+   "pratica": "inflação alta e economia fraca em 2027: revise preços e custos já em janeiro."
+  },
+  {
+   "tag": "IMPOSTOS",
+   "titulo": "CBS e IBS ficam para março",
+   "blocos": [
+    {
+     "titulo": "O que mudou",
+     "texto": "O ministro Dias Toffoli, do STF, homologou o acordo que adia para <b>1º/3/2027</b> a cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo."
+    },
+    {
+     "titulo": "Até lá",
+     "texto": "Em janeiro e fevereiro, PIS, Cofins, IPI, ICMS e ISS seguem como hoje, até <b>28/2</b>."
+    }
+   ],
+   "pratica": "use janeiro e fevereiro para ajustar sistema, notas fiscais e preços antes de março."
+  },
+  {
+   "tag": "EMPRESÁRIO",
+   "titulo": "Trabuco monta a equipe da Fazenda",
+   "blocos": [
+    {
+     "titulo": "Quem entra",
+     "texto": "Luiz Carlos Trabuco, executivo do Bradesco, anunciou George Santoro na Secretaria-Executiva, Felipe Salto no Tesouro, Samuel Pessôa na Política Econômica e Laura Carvalho nas Reformas Econômicas."
+    },
+    {
+     "titulo": "Quem fica",
+     "texto": "Robinson Barreirinhas segue na Receita Federal e Anelize Almeida na PGFN. A posse de Trabuco está marcada para <b>5/1/2027</b>."
+    }
+   ],
+   "pratica": "a Receita mantém o comando: as regras de cobrança e negociação de dívidas devem seguir as mesmas."
+  },
+  {
+   "tag": "CAMPO",
+   "titulo": "Soja rumo a exportação recorde",
+   "texto": "A Anec projeta exportação de <b>113,79 milhões</b> de t de soja em 2026, recorde. O boi gordo ficou estável na semana do Natal, com Cuiabá a <b>R$ 378</b> por arroba no painel do Canal Rural. Os frigoríficos devem voltar a comprar com mais força em janeiro.",
+   "tabela": {
+    "colunas": [
+     "Região · praça",
+     "",
+     "Preço (R$)",
+     "Data"
+    ],
+    "linhas": [
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Barra do Garças · boi",
+      "valores": [
+       "368,80 /@",
+       "17/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Cuiabá · boi",
+      "valores": [
+       "378,00 /@",
+       "23/12"
+      ]
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Scot · boi Sudoeste MT",
+      "valores": [
+       "371,50 /@",
+       "22/12"
+      ]
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Imea · soja (média MT)",
+      "valores": [
+       "136,25 /sc",
+       "18/12"
+      ]
+     }
+    ],
+    "nota": "Saca de 60 kg; arroba de 15 kg. Últimas cotações publicadas antes do feriado. Fontes: FitoApp (Imea/Scot), Canal Rural e Canal Diário (Scot, Imea)."
+   },
+   "pratica_rotulo": "Para o produtor do Araguaia:",
+   "pratica": "com escalas curtas no fim do ano, programe a venda do boi para a volta dos frigoríficos em janeiro."
+  }
+ ],
+ "prazos": [
+  {
+   "data": "28/12",
+   "texto": "B3 reabre"
+  },
+  {
+   "data": "30/12",
+   "texto": "Último dia normal nos bancos"
+  },
+  {
+   "data": "5/1",
+   "texto": "Posse de Trabuco"
+  },
+  {
+   "data": "1º/3",
+   "texto": "CBS e IBS começam"
+  }
+ ],
+ "dica": "a CBS ficou para <b>1º/3</b>: aproveite os dois meses extras para testar a emissão de notas no novo padrão.",
+ "promo": {
+  "titulo": "Março chega rápido",
+  "texto": "A 42 ADM prepara o financeiro da empresa e da fazenda para a CBS e o IBS e projeta o fluxo de caixa de 2027."
+ },
+ "chamada": "Empresário, a reforma ganhou dois meses: use esse tempo a seu favor.",
+ "rodape": "Conteúdo informativo, não é recomendação de investimento nem parecer contábil. Mercado: 23/12/2026. Agro: 17/12 a 23/12/2026.",
+ "fontes": [
+  {
+   "titulo": "Suno: fechamento da semana",
+   "url": "https://www.suno.com.br/noticias/ibovespa-alta-natal-equipe-economica-trabuco/amp/"
+  },
+  {
+   "titulo": "InfoMoney: CBS e IBS em março",
+   "url": "https://www.infomoney.com.br/politica/toffoli-valida-acordo-e-adia-cobranca-cbs-e-ibs-da-reforma-tributaria-para-marco/"
+  },
+  {
+   "titulo": "Exame: equipe de Trabuco",
+   "url": "https://exame.com/brasil/trabuco-anuncia-equipe-da-fazenda-com-santoro-salto-laura-carvalho-e-pessoa/"
+  },
+  {
+   "titulo": "Correio Braziliense: Focus",
+   "url": "https://www.correiobraziliense.com.br/economia/2026/12/7557626-mercado-eleva-projecao-da-inflacao-de-2027-e-reduz-pib-pela-10-semana-seguida.html"
+  },
+  {
+   "titulo": "Jovem Pan: IPCA-15",
+   "url": "https://jovempan.com.br/economia/ipca-15-registra-alta-de-067-em-dezembro-afirma-ibge/"
+  },
+  {
+   "titulo": "CNN Brasil: alimentos no IPCA-15",
+   "url": "https://www.cnnbrasil.com.br/agro/alimentos-sobem-134-no-ipca-15-de-dezembro-e-pressionam-a-inflacao"
+  },
+  {
+   "titulo": "Compre Rural: exportação de soja",
+   "url": "https://comprerural.com/brasil-podera-encerrar-2026-com-exportacao-recorde-de-quase-114-milhoes-de-toneladas-de-soja/"
+  },
+  {
+   "titulo": "Canal Rural: boi gordo",
+   "url": "https://www.canalrural.com.br/pecuaria/boi-gordo-perde-forca-nos-negocios-na-reta-final-do-ano-veja-os-precos-pelo-brasil/"
+  },
+  {
+   "titulo": "FitoApp: boi MT",
+   "url": "https://fitoapp.com.br/cotacoes/boi-gordo-mt/"
+  }
+ ]
+}
