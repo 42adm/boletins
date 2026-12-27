@@ -1,0 +1,86 @@
+{
+ "date": "27 · 12 · 2026",
+ "data_curta": "27/12",
+ "noticias": [
+  {
+   "id": "01-agenda-semana",
+   "tag": "AGENDA",
+   "kicker": "Última semana do ano",
+   "headline": "Semana de IGP-M, <em>desemprego e Caged</em>",
+   "stats": [
+    {
+     "text": "29/12",
+     "label": "IGP-M e desemprego"
+    },
+    {
+     "text": "30/12",
+     "label": "Caged e ata do Fed"
+    }
+   ],
+   "note": "Segunda (28/12) tem Boletim Focus às 8h25",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Aluguel pelo IGP-M? Confira o índice na terça.",
+   "whatsapp": "*Semana de IGP-M, desemprego e Caged* 📅\n\nNa última semana do ano, o Boletim Focus sai na segunda (28/12). Na terça (29/12), a FGV divulga o IGP-M de dezembro e o IBGE, o desemprego de novembro. Na quarta (30/12), sai o Caged de novembro e a ata do Fed, o banco central dos EUA.\n\n👉 *Na prática:* se o seu aluguel é corrigido pelo IGP-M, confira o índice de terça antes de pagar a parcela de janeiro.\n\n_Boletim Matinal 42 ADM · 27/12_"
+  },
+  {
+   "id": "02-bancos-virada",
+   "tag": "ALERTA",
+   "kicker": "Bancos e B3 na virada",
+   "headline": "Bancos fecham em <em>31/12 e 1º/1</em>",
+   "stats": [
+    {
+     "text": "30/12",
+     "label": "último pregão da B3"
+    },
+    {
+     "text": "24h",
+     "label": "Pix no feriado"
+    }
+   ],
+   "note": "Sem compensação, como TED, em 31/12 e 1º/1",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Pague impostos e TEDs até quarta (30/12).",
+   "whatsapp": "*Bancos fecham em 31/12 e 1º/1* 🏦\n\nNa quinta (31/12) e na sexta (1º/1), não há atendimento nas agências nem compensação, como TED. O Pix funciona 24 horas. A B3 abre de segunda a quarta, e o último pregão do ano é na quarta (*30/12*).\n\n👉 *Na prática:* contas de água, luz e telefone podem ser pagas no próximo dia útil, mas impostos devem ser pagos antes. Resolva tudo até quarta (30/12).\n\n_Boletim Matinal 42 ADM · 27/12_"
+  },
+  {
+   "id": "03-boi-janeiro",
+   "tag": "CAMPO",
+   "kicker": "Safras & Mercado · CNA",
+   "headline": "Boi gordo <em>espera janeiro</em>",
+   "stats": [
+    {
+     "text": "5 a 9",
+     "label": "dias úteis de escala"
+    },
+    {
+     "text": "404,10",
+     "label": "R$/@ futuro janeiro"
+    }
+   ],
+   "note": "Arroba em SP a R$ 394,37 em 22/12",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Se puder, segure o boi pronto para janeiro.",
+   "whatsapp": "*Boi espera a volta de janeiro* 🐂\n\nOs frigoríficos estão com escalas de abate de *5 a 9 dias úteis*. Em São Paulo, a arroba fechou a *R$ 394,37* em 22/12 (Safras & Mercado), e o contrato futuro de janeiro ficou em *R$ 404,10*. A CNA espera que os negócios voltem a partir da 2ª semana de janeiro.\n\n👉 *Para o produtor:* se puder segurar o boi pronto, a volta das compras em janeiro tende a ajudar o preço.\n\n_Boletim Matinal 42 ADM · 27/12_"
+  },
+  {
+   "id": "04-dica-caixa",
+   "tag": "DICA DO DIA",
+   "kicker": "Fechamento de 2026",
+   "headline": "Feche o caixa <em>até quarta</em>",
+   "stats": [
+    {
+     "text": "30/12",
+     "label": "último dia normal"
+    },
+    {
+     "text": "1º/1",
+     "label": "feriado"
+    }
+   ],
+   "note": "Impostos que vencem no feriado: pague antes",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Deixe para janeiro só o que pode esperar.",
+   "whatsapp": "*Dica do dia: feche o caixa até quarta* 💡\n\nA quarta (*30/12*) é o último dia normal nos bancos em 2026. Impostos que vencem no feriado devem ser pagos antes, para evitar juros e multa.\n\n👉 *Na prática:* faça hoje a lista do que precisa sair até quarta (impostos, TEDs, fornecedores) e deixe para janeiro só o que pode esperar.\n\n🎆 Boa última semana do ano!\n\n_Boletim Matinal 42 ADM · 27/12_"
+  }
+ ]
+}

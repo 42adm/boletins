@@ -1,0 +1,170 @@
+{
+ "data_extenso": "Domingo, 27 de dezembro de 2026",
+ "saudacao": "Bom dia e bom domingo! ☀️ Edição leve com a última semana do ano: Focus, IGP-M, desemprego e Caged, último pregão da B3 na quarta (30/12) e bancos fechados na quinta (31/12) e na sexta (1º/1). Os dados de mercado são do fechamento de quarta (23/12), último pregão antes do Natal.",
+ "resumo": [
+  "A B3 abre de segunda a quarta; o último pregão do ano é na quarta (<b>30/12</b>).",
+  "Bancos sem atendimento e sem compensação em <b>31/12</b> e <b>1º/1</b>; o Pix funciona normalmente.",
+  "Agenda: Focus na segunda (28/12), IGP-M e desemprego na terça (29/12) e Caged na quarta (30/12).",
+  "Ibovespa fechou a quarta (23/12) aos <b>166.987</b> pontos, alta de <b>1,17%</b> na semana; dólar a <b>R$ 5,65</b>.",
+  "Boi: escalas de abate de <b>5 a 9 dias úteis</b>; a CNA espera retomada dos negócios na 2ª semana de janeiro."
+ ],
+ "secoes": [
+  {
+   "tag": "ECONOMIA",
+   "titulo": "Agenda da última semana do ano",
+   "cards": [
+    {
+     "rotulo": "Ibovespa (quarta 23/12)",
+     "valor": "166.987",
+     "sub": "+1,17% na semana",
+     "cor": "verde"
+    },
+    {
+     "rotulo": "Dólar (quarta 23/12)",
+     "valor": "R$ 5,65",
+     "sub": "-0,2% na semana",
+     "cor": "verde"
+    },
+    {
+     "rotulo": "Juros básicos (Selic)",
+     "valor": "13,75%",
+     "sub": "ao ano",
+     "cor": "escuro"
+    },
+    {
+     "rotulo": "Inflação 2027 (Focus)",
+     "valor": "5,38%",
+     "sub": "antes, 5,32%",
+     "cor": "vermelho"
+    }
+   ],
+   "texto": "Segunda (28/12) tem Boletim Focus. Terça (29/12), a FGV divulga o IGP-M de dezembro, que corrige muitos aluguéis, e o IBGE traz o desemprego de novembro. Quarta (30/12) tem o Caged e a ata do Fed.",
+   "pratica": "se o seu aluguel é corrigido pelo IGP-M, confira o índice de terça antes de pagar a parcela de janeiro."
+  },
+  {
+   "tag": "EMPRESÁRIO",
+   "titulo": "Bancos e Bolsa na virada do ano",
+   "blocos": [
+    {
+     "titulo": "Bancos",
+     "texto": "Em <b>31/12</b> e <b>1º/1</b> não há atendimento nas agências nem compensação, como TED. O Pix funciona 24 horas, inclusive no feriado."
+    },
+    {
+     "titulo": "Contas e impostos",
+     "texto": "Contas de água, luz e telefone que vencem nesses dias podem ser pagas no próximo dia útil sem acréscimo. Tributos devem ser pagos <b>antes</b>, para evitar juros e multa."
+    }
+   ],
+   "pratica": "pague impostos e TEDs até quarta (30/12), último dia normal nos bancos."
+  },
+  {
+   "tag": "CAMPO",
+   "titulo": "Boi espera janeiro",
+   "texto": "Os frigoríficos estão com escalas de abate de <b>5 a 9 dias úteis</b>, e o contrato futuro de janeiro ficou em <b>R$ 404,10</b>. A CNA espera que os negócios voltem a partir da 2ª semana de janeiro.",
+   "tabela": {
+    "colunas": [
+     "Região · praça",
+     "",
+     "Preço (R$)",
+     "Data"
+    ],
+    "linhas": [
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Barra do Garças · boi",
+      "valores": [
+       "368,80 /@",
+       "17/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Cuiabá · boi",
+      "valores": [
+       "378,00 /@",
+       "23/12"
+      ]
+     },
+     {
+      "regiao": "SÃO PAULO",
+      "praca": "Safras · boi SP",
+      "valores": [
+       "394,37 /@",
+       "22/12"
+      ]
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Imea · soja (média MT)",
+      "valores": [
+       "136,25 /sc",
+       "18/12"
+      ]
+     }
+    ],
+    "nota": "Saca de 60 kg; arroba de 15 kg. Últimas cotações publicadas antes do feriado. Fontes: FitoApp (Imea/Scot), Canal Rural e Compre Rural (Safras & Mercado)."
+   },
+   "pratica_rotulo": "Para o produtor do Araguaia:",
+   "pratica": "se puder segurar o boi pronto, a volta das compras em janeiro tende a ajudar o preço."
+  }
+ ],
+ "prazos": [
+  {
+   "data": "29/12",
+   "texto": "IGP-M e desemprego"
+  },
+  {
+   "data": "30/12",
+   "texto": "Último pregão"
+  },
+  {
+   "data": "31/12",
+   "texto": "Bancos sem compensação"
+  },
+  {
+   "data": "1º/1",
+   "texto": "Feriado"
+  }
+ ],
+ "dica": "feche o caixa de 2026 até <b>30/12</b>: pague impostos e TEDs e deixe para janeiro só o que pode esperar.",
+ "promo": {
+  "titulo": "2027 começa organizado",
+  "texto": "A 42 ADM fecha o caixa de 2026 e projeta o fluxo de caixa de 2027 da sua empresa e da sua fazenda."
+ },
+ "chamada": "Empresário, feche 2026 com o caixa em dia e comece 2027 com plano.",
+ "rodape": "Conteúdo informativo, não é recomendação de investimento nem parecer contábil. Mercado: 23/12/2026. Agro: 17/12 a 23/12/2026.",
+ "fontes": [
+  {
+   "titulo": "Safras: agenda do agro da semana",
+   "url": "https://safras.com.br/confira-os-principais-eventos-do-agronegocio-de-28-de-dezembro-a-1o-de-janeiro/"
+  },
+  {
+   "titulo": "IstoÉ Dinheiro: B3 no fim de ano",
+   "url": "https://istoedinheiro.com.br/b3-natal-ano-novo-2026-2027-calendario-pregao"
+  },
+  {
+   "titulo": "O Povo: bancos no fim de ano",
+   "url": "https://www.opovo.com.br/noticias/brasil/2026/12/22/amp/bancos-terao-horarios-especiais-de-funcionamento-no-fim-do-ano.html"
+  },
+  {
+   "titulo": "Suno: fechamento de 23/12",
+   "url": "https://www.suno.com.br/noticias/ibovespa-alta-natal-equipe-economica-trabuco/amp/"
+  },
+  {
+   "titulo": "Correio Braziliense: Focus",
+   "url": "https://www.correiobraziliense.com.br/economia/2026/12/7557626-mercado-eleva-projecao-da-inflacao-de-2027-e-reduz-pib-pela-10-semana-seguida.html"
+  },
+  {
+   "titulo": "Compre Rural: boi gordo",
+   "url": "https://comprerural.com/boi-gordo-recua-na-semana-do-natal-mas-frigorificos-podem-voltar-a-pagar-mais-pela-arroba-em-janeiro/"
+  },
+  {
+   "titulo": "Canal Rural: boi gordo",
+   "url": "https://www.canalrural.com.br/pecuaria/boi-gordo-perde-forca-nos-negocios-na-reta-final-do-ano-veja-os-precos-pelo-brasil/"
+  },
+  {
+   "titulo": "FitoApp: boi MT",
+   "url": "https://fitoapp.com.br/cotacoes/boi-gordo-mt/"
+  }
+ ]
+}
