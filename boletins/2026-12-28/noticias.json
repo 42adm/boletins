@@ -1,0 +1,106 @@
+{
+ "date": "28 · 12 · 2026",
+ "data_curta": "28/12",
+ "noticias": [
+  {
+   "id": "01-credito-caro",
+   "tag": "ALERTA",
+   "kicker": "Crédito para empresas",
+   "headline": "Capital de giro perto de <em>24% ao ano</em>",
+   "stats": [
+    {
+     "text": "25,1%",
+     "label": "crédito livre empresas"
+    },
+    {
+     "text": ">56%",
+     "label": "conta garantida ao ano"
+    }
+   ],
+   "note": "Crédito cresce no ritmo mais lento desde 2024",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Negocie já o capital de giro de 2027.",
+   "whatsapp": "*Capital de giro perto de 24% ao ano* ⚠️\n\nO crédito livre para empresas custa em média *25,1% ao ano*, e o capital de giro de curto prazo ficou perto de *24%* em novembro. A conta garantida passou de *56%*. O estoque de crédito cresce *7,8%* em 12 meses, o ritmo mais lento desde o início de 2024.\n\n👉 *Na prática:* fuja da conta garantida e do cheque especial. Negocie agora uma linha de capital de giro para o começo de 2027.\n\n_Boletim Matinal 42 ADM · 28/12_"
+  },
+  {
+   "id": "02-b3-volta",
+   "tag": "MERCADO",
+   "kicker": "Últimos pregões do ano",
+   "headline": "B3 volta hoje <em>até quarta</em>",
+   "stats": [
+    {
+     "text": "166.987",
+     "label": "Ibovespa em 23/12"
+    },
+    {
+     "text": "R$ 5,65",
+     "label": "dólar em 23/12"
+    }
+   ],
+   "note": "Focus sai hoje às 8h25",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Pague tudo até quarta (30/12).",
+   "whatsapp": "*B3 volta hoje para os últimos pregões* 📈\n\nA Bolsa reabre hoje (28/12) e tem pregão até quarta (*30/12*). No último pregão, quarta (23/12), o Ibovespa subiu *0,63%*, aos *166.987* pontos, e o dólar fechou a *R$ 5,65*. O Boletim Focus sai hoje às 8h25.\n\n👉 *Na prática:* em 31/12 e 1º/1 não há compensação bancária. Concentre pagamentos e TEDs até quarta.\n\n_Boletim Matinal 42 ADM · 28/12_"
+  },
+  {
+   "id": "03-aluguel-igpm",
+   "tag": "EMPRESÁRIO",
+   "kicker": "FGV · IGP-M de dezembro",
+   "headline": "IGP-M sai amanhã e <em>corrige aluguéis</em>",
+   "stats": [
+    {
+     "text": "6,26%",
+     "label": "IGP-M 12 meses (nov)"
+    },
+    {
+     "text": "29/12",
+     "label": "IGP-M de dezembro"
+    }
+   ],
+   "note": "IGP-10 de dezembro: 6,27% em 12 meses",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Negocie o reajuste do aluguel de janeiro.",
+   "whatsapp": "*IGP-M sai amanhã e corrige aluguéis* 🏢\n\nA FGV divulga amanhã (29/12) o IGP-M de dezembro, índice usado em muitos contratos de aluguel. Em 12 meses até novembro, ele subiu *6,26%*. O IGP-10 de dezembro, outro índice da FGV, acumulou *6,27%*.\n\n👉 *Na prática:* se o aluguel do seu ponto vence em janeiro, confira o índice e tente negociar o reajuste, ou a troca pelo IPCA.\n\n_Boletim Matinal 42 ADM · 28/12_"
+  },
+  {
+   "id": "04-calor-mt",
+   "tag": "CAMPO",
+   "kicker": "CPTEC/INPE · até 2/1",
+   "headline": "Calor forte e <em>chuva irregular</em> em MT",
+   "stats": [
+    {
+     "text": "+2 a 5°C",
+     "label": "acima da média em MT"
+    },
+    {
+     "text": "38°C",
+     "label": "máximas em MT"
+    }
+   ],
+   "note": "Chuva deve voltar em MT de 10 a 16/1",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Acompanhe a umidade do solo na lavoura.",
+   "whatsapp": "*Calor forte e chuva irregular em MT* 🌡️\n\nO CPTEC/INPE projeta temperaturas de *2 a 5°C* acima da média em Mato Grosso até 2/1, com máximas de *33 a 38°C*. A chuva deve ser mais fraca no sul e no leste do estado e voltar de forma mais ampla de *10 a 16/1*. Em Sapezal, a colheita antecipada rende cerca de *60 sacas/ha*, mas áreas secas podem cair para *30 a 35*.\n\n👉 *Para o produtor:* acompanhe a umidade do solo e reveja a data das aplicações.\n\n_Boletim Matinal 42 ADM · 28/12_"
+  },
+  {
+   "id": "05-dica-cheque",
+   "tag": "DICA DO DIA",
+   "kicker": "Fim de ano no caixa",
+   "headline": "Fuja do <em>cheque especial</em>",
+   "stats": [
+    {
+     "text": "30/12",
+     "label": "último dia normal"
+    },
+    {
+     "text": "24%",
+     "label": "capital de giro ao ano"
+    }
+   ],
+   "note": "Cheque especial empresarial passa de 350% ao ano",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Monte hoje o caixa dos próximos 15 dias.",
+   "whatsapp": "*Dica do dia: fuja do cheque especial* 💡\n\nO cheque especial empresarial passa de *350% ao ano*, contra cerca de *24%* do capital de giro. Com bancos sem compensação em 31/12 e 1º/1, qualquer descasamento no caixa pode cair no limite.\n\n👉 *Na prática:* monte hoje o caixa dos próximos 15 dias, com entradas e saídas, e deixe saldo para cobrir tudo que vence até 4/1.\n\n_Boletim Matinal 42 ADM · 28/12_"
+  }
+ ]
+}

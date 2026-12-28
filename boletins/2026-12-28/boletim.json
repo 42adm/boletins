@@ -1,0 +1,174 @@
+{
+ "data_extenso": "Segunda-feira, 28 de dezembro de 2026",
+ "saudacao": "Bom dia! ☀️ A B3 volta hoje para os três últimos pregões do ano, com o Boletim Focus às 8h25. No radar: crédito caro para as empresas em 2027, o IGP-M de amanhã, que corrige aluguéis, e calor forte com chuva irregular em Mato Grosso.",
+ "resumo": [
+  "A B3 reabre hoje (28/12) e tem pregão até quarta (30/12). Às 8h25, sai o Boletim Focus.",
+  "Crédito caro: capital de giro perto de <b>24% ao ano</b> em novembro; crédito livre para empresas a <b>25,1%</b>.",
+  "Amanhã (29/12), a FGV divulga o IGP-M de dezembro; em 12 meses até novembro, o índice subiu <b>6,26%</b>.",
+  "MT: temperaturas de <b>2 a 5°C</b> acima da média e chuva irregular no sul e no leste até <b>2/1</b>.",
+  "Petróleo Brent fechou a quinta (24/12) a <b>US$ 88,22</b> (<b>-0,26%</b>), com menos tensão entre EUA e Irã."
+ ],
+ "secoes": [
+  {
+   "tag": "ECONOMIA",
+   "titulo": "B3 volta para os últimos pregões",
+   "cards": [
+    {
+     "rotulo": "Ibovespa (quarta 23/12)",
+     "valor": "166.987",
+     "sub": "+0,63% no dia",
+     "cor": "verde"
+    },
+    {
+     "rotulo": "Dólar (quarta 23/12)",
+     "valor": "R$ 5,65",
+     "sub": "-0,13% no dia",
+     "cor": "verde"
+    },
+    {
+     "rotulo": "Brent (quinta 24/12)",
+     "valor": "US$ 88,22",
+     "sub": "-0,26%",
+     "cor": "escuro"
+    },
+    {
+     "rotulo": "Juros básicos (Selic)",
+     "valor": "13,75%",
+     "sub": "ao ano",
+     "cor": "escuro"
+    }
+   ],
+   "texto": "O petróleo caiu na véspera do Natal depois que Donald Trump disse não ter planos imediatos de novas ações militares contra o Irã. Na semana, saem IGP-M e desemprego na terça e Caged na quarta.",
+   "pratica": "concentre pagamentos e TEDs até quarta (30/12): 31/12 e 1º/1 não têm compensação bancária."
+  },
+  {
+   "tag": "EMPRESÁRIO",
+   "titulo": "Crédito caro e demanda fraca em 2027",
+   "blocos": [
+    {
+     "titulo": "Juros para empresas",
+     "texto": "O crédito livre para empresas custa em média <b>25,1% ao ano</b>, e o capital de giro de curto prazo ficou perto de <b>24%</b> em novembro. A conta garantida passou de <b>56%</b>."
+    },
+    {
+     "titulo": "Crédito desacelera",
+     "texto": "O estoque de crédito cresce <b>7,8%</b> em 12 meses, o ritmo mais lento desde o início de 2024. A inadimplência do sistema ficou em <b>5,1%</b>."
+    }
+   ],
+   "pratica": "evite conta garantida e cheque especial: negocie agora uma linha de capital de giro para o início de 2027."
+  },
+  {
+   "tag": "CAMPO",
+   "titulo": "Calor forte e chuva irregular em MT",
+   "texto": "O CPTEC/INPE projeta temperaturas de <b>2 a 5°C</b> acima da média em MT até <b>2/1</b> e chuva mais fraca no sul e no leste. A chuva deve voltar de <b>10 a 16/1</b>. Em Sapezal, a colheita rende cerca de <b>60 sacas/ha</b>; áreas secas podem cair para <b>30 a 35</b>.",
+   "tabela": {
+    "colunas": [
+     "Região · praça",
+     "",
+     "Preço (R$)",
+     "Data"
+    ],
+    "linhas": [
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Barra do Garças · boi",
+      "valores": [
+       "368,80 /@",
+       "17/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Cuiabá · boi",
+      "valores": [
+       "378,00 /@",
+       "23/12"
+      ]
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Sorriso · soja",
+      "valores": [
+       "135,00 /sc",
+       "23/12"
+      ]
+     },
+     {
+      "regiao": "PARANÁ",
+      "praca": "Paranaguá · soja",
+      "valores": [
+       "166,00 /sc",
+       "23/12"
+      ]
+     }
+    ],
+    "nota": "Saca de 60 kg; arroba de 15 kg. Últimas cotações publicadas antes do feriado. Fontes: FitoApp (Imea/Scot) e Canal Rural."
+   },
+   "pratica_rotulo": "Para o produtor do Araguaia:",
+   "pratica": "o leste de MT deve ter menos chuva até 2/1: acompanhe a umidade do solo e reveja a data de aplicações."
+  }
+ ],
+ "prazos": [
+  {
+   "data": "Hoje",
+   "texto": "Focus e B3 reabre"
+  },
+  {
+   "data": "29/12",
+   "texto": "IGP-M e desemprego"
+  },
+  {
+   "data": "30/12",
+   "texto": "Caged e último pregão"
+  },
+  {
+   "data": "31/12",
+   "texto": "Bancos sem compensação"
+  }
+ ],
+ "dica": "se o aluguel do seu ponto comercial é corrigido pelo IGP-M, confira o índice de amanhã e tente negociar o reajuste de janeiro.",
+ "promo": {
+  "titulo": "Capital de giro sem susto",
+  "texto": "A 42 ADM projeta o caixa de 2027 e ajuda a negociar crédito mais barato para a empresa e a fazenda."
+ },
+ "chamada": "Empresário, crédito caro pede caixa planejado.",
+ "rodape": "Conteúdo informativo, não é recomendação de investimento nem parecer contábil. Mercado: 23/12/2026 (B3) e 24/12/2026 (petróleo). Agro: 17/12 a 23/12/2026.",
+ "fontes": [
+  {
+   "titulo": "SpaceMoney: empresas em 2027",
+   "url": "https://www.spacemoney.com.br/economia/macroeconomia/empresas-2027-demanda-fraca-credito-caro-custos/"
+  },
+  {
+   "titulo": "Safras: agenda da semana",
+   "url": "https://safras.com.br/confira-os-principais-eventos-do-agronegocio-de-28-de-dezembro-a-1o-de-janeiro/"
+  },
+  {
+   "titulo": "Forbes: IGP-M e aluguel",
+   "url": "https://forbes.com.br/forbes-money/2026/12/o-aluguel-vai-subir-saiba-quanto-pode-custar-viver-de-aluguel-em-2027/"
+  },
+  {
+   "titulo": "Times Brasil: petróleo",
+   "url": "https://timesbrasil.com.br/mundo/petroleo/petroleo-recua-com-alivio-nas-tensoes-entre-eua-e-ira-e-pregao-reduzido-no-natal/"
+  },
+  {
+   "titulo": "Suno: fechamento de 23/12",
+   "url": "https://www.suno.com.br/noticias/ibovespa-alta-natal-equipe-economica-trabuco/amp/"
+  },
+  {
+   "titulo": "Notícias Agrícolas: clima",
+   "url": "https://www.noticiasagricolas.com.br/noticias/tempo-e-clima/433520-soja-enfrenta-extremos-seca-e-calor-ameacam-centro-oeste-e-matopiba-enquanto-excesso-de-chuva-preocupa-no-sul.html"
+  },
+  {
+   "titulo": "Canal Rural: colheita em MT",
+   "url": "https://www.canalrural.com.br/agricultura/soja/colheita-antecipada-da-soja-em-mt-esbarra-em-falta-de-chuva-e-credito-caro/"
+  },
+  {
+   "titulo": "Canal Rural: boi gordo",
+   "url": "https://www.canalrural.com.br/pecuaria/boi-gordo-perde-forca-nos-negocios-na-reta-final-do-ano-veja-os-precos-pelo-brasil/"
+  },
+  {
+   "titulo": "FitoApp: boi MT",
+   "url": "https://fitoapp.com.br/cotacoes/boi-gordo-mt/"
+  }
+ ]
+}
