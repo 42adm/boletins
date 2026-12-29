@@ -1,0 +1,186 @@
+{
+ "data_extenso": "Terça-feira, 29 de dezembro de 2026",
+ "saudacao": "Bom dia! ☀️ Hoje saem o IGP-M de dezembro, que corrige aluguéis, e o desemprego de novembro. O ataque dos EUA a Cuba subiu o dólar ontem, o Focus manteve inflação alta para 2027 e o boi abriu a semana em alta em São Paulo.",
+ "resumo": [
+  "Ibovespa ficou estável ontem (28/12), aos <b>166.997</b> pontos (<b>+0,01%</b>); dólar subiu <b>0,65%</b>, a <b>R$ 5,68</b>.",
+  "Trump anunciou um ataque militar a Havana; o petróleo Brent fechou em queda de <b>0,7%</b>, a <b>US$ 90,15</b>.",
+  "Focus: inflação de 2026 sobe para <b>5,21%</b>; para 2027, segue em <b>5,38%</b>, com PIB de <b>0,60%</b>.",
+  "Hoje (29/12), às 8h, a FGV divulga o IGP-M de dezembro; às 9h, o IBGE traz o desemprego de novembro.",
+  "Boi: escalas de abate de <b>5 a 7 dias úteis</b>; em SP, negócios a prazo chegaram a <b>R$ 405</b>."
+ ],
+ "secoes": [
+  {
+   "tag": "ECONOMIA",
+   "titulo": "Focus mantém inflação alta para 2027",
+   "cards": [
+    {
+     "rotulo": "Ibovespa (28/12)",
+     "valor": "166.997",
+     "sub": "+0,01%",
+     "cor": "escuro"
+    },
+    {
+     "rotulo": "Dólar (28/12)",
+     "valor": "R$ 5,68",
+     "sub": "+0,65%",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "Inflação 2026 (Focus)",
+     "valor": "5,21%",
+     "sub": "antes, 5,20%",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "Juros básicos (Selic)",
+     "valor": "13,75%",
+     "sub": "ao ano",
+     "cor": "escuro"
+    }
+   ],
+   "texto": "No último Focus do ano, o mercado cortou o PIB de 2026 de <b>1,69%</b> para <b>1,67%</b> e manteve 2027 em <b>0,60%</b>. A Selic deve terminar 2027 em <b>12,75%</b>, e o dólar, em <b>R$ 5,55</b>. Na Bolsa, Magazine Luiza subiu <b>12,39%</b>.",
+   "pratica": "inflação acima de 5% nos dois anos: reajuste preços com base nos seus custos, não só no índice oficial."
+  },
+  {
+   "tag": "MUNDO",
+   "titulo": "EUA atacam Cuba; petróleo não reage",
+   "blocos": [
+    {
+     "titulo": "O que houve",
+     "texto": "Donald Trump anunciou um ataque militar a Havana e disse ter destruído instalações de drones e mísseis. Ele ameaçou uma ofensiva maior se houver reação. A extensão dos danos não foi confirmada."
+    },
+    {
+     "titulo": "Mercados",
+     "texto": "O petróleo teve alta rápida, mas o Brent fechou em queda de <b>0,7%</b>, a <b>US$ 90,15</b>: Cuba não é fornecedora de petróleo. O dólar subiu <b>0,65%</b> no Brasil."
+    }
+   ],
+   "pratica": "com o dólar voltando a R$ 5,68, feche agora o câmbio de compras importadas de janeiro, se já tiver o valor."
+  },
+  {
+   "tag": "EMPRESÁRIO",
+   "titulo": "Última semana com agenda cheia",
+   "blocos": [
+    {
+     "titulo": "Hoje e amanhã",
+     "texto": "Hoje saem o IGP-M de dezembro, que corrige muitos aluguéis, e o desemprego de novembro. Amanhã (30/12) tem o Caged e o último pregão da B3 no ano."
+    },
+    {
+     "titulo": "Bancos",
+     "texto": "Em <b>31/12</b> e <b>1º/1</b> não há atendimento nem compensação, como TED. Impostos que vencem nesses dias devem ser pagos antes."
+    }
+   ],
+   "pratica": "pague impostos e TEDs até amanhã (30/12), último dia normal nos bancos."
+  },
+  {
+   "tag": "CAMPO",
+   "titulo": "Boi abre a semana em alta em SP",
+   "texto": "As escalas de abate estão em <b>5 a 7 dias úteis</b>, com oferta curta de boi terminado e retenção de fêmeas. Em SP, negócios a prazo chegaram a <b>R$ 405</b>; em Cuiabá, a arroba seguiu estável. Exportações para China e EUA sustentam a demanda.",
+   "tabela": {
+    "colunas": [
+     "Região · praça",
+     "",
+     "Preço (R$)",
+     "Data"
+    ],
+    "linhas": [
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Alto Araguaia · soja",
+      "valores": [
+       "142,00 /sc",
+       "21/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Canarana · soja",
+      "valores": [
+       "134,10 /sc",
+       "21/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Cuiabá · boi",
+      "valores": [
+       "378,00 /@",
+       "28/12"
+      ]
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Safras · boi média MT",
+      "valores": [
+       "374,58 /@",
+       "28/12"
+      ]
+     }
+    ],
+    "nota": "Saca de 60 kg; arroba de 15 kg. Fontes: Notícias Agrícolas (Imea) e Canal Rural (Safras & Mercado)."
+   },
+   "pratica_rotulo": "Para o produtor do Araguaia:",
+   "pratica": "com escalas curtas e alta em outras praças, negocie o boi pronto sem pressa e compare propostas."
+  }
+ ],
+ "prazos": [
+  {
+   "data": "Hoje",
+   "texto": "IGP-M e desemprego"
+  },
+  {
+   "data": "30/12",
+   "texto": "Caged e último pregão"
+  },
+  {
+   "data": "31/12",
+   "texto": "Bancos sem compensação"
+  },
+  {
+   "data": "5/1",
+   "texto": "Posse de Trabuco"
+  }
+ ],
+ "dica": "confira o IGP-M de hoje antes de assinar a renovação de aluguel de janeiro: se o índice vier alto, proponha a troca pelo IPCA.",
+ "promo": {
+  "titulo": "Feche 2026 sem pendências",
+  "texto": "A 42 ADM organiza os pagamentos de fim de ano e projeta o caixa de 2027 da sua empresa e da sua fazenda."
+ },
+ "chamada": "Empresário, comece 2027 com o caixa organizado.",
+ "rodape": "Conteúdo informativo, não é recomendação de investimento nem parecer contábil. Mercado: 28/12/2026. Agro: 21/12 a 28/12/2026.",
+ "fontes": [
+  {
+   "titulo": "SpaceMoney: fechamento de 28/12",
+   "url": "https://www.spacemoney.com.br/investimentos/acoes/ibovespa-hoje-fechamento-28-12-2026"
+  },
+  {
+   "titulo": "Mercado & Consumo: Focus",
+   "url": "https://mercadoeconsumo.com.br/28/12/2026/noticias/focus-mercado-eleva-projecao-de-inflacao-e-reduz-previsao-do-pib-de-2026/"
+  },
+  {
+   "titulo": "Exame: ataque a Cuba",
+   "url": "https://exame.com/invest/mercados/ibovespa-hoje-28-12-2026/"
+  },
+  {
+   "titulo": "Agora SP: petróleo",
+   "url": "https://agorasp.com/precos-do-petroleo-fecham-em-baixa-ignorando-ataque-dos-eua-a-cuba"
+  },
+  {
+   "titulo": "Safras: agenda da semana",
+   "url": "https://safras.com.br/confira-os-principais-eventos-do-agronegocio-de-28-de-dezembro-a-1o-de-janeiro/"
+  },
+  {
+   "titulo": "O Povo: bancos no fim de ano",
+   "url": "https://www.opovo.com.br/noticias/brasil/2026/12/22/amp/bancos-terao-horarios-especiais-de-funcionamento-no-fim-do-ano.html"
+  },
+  {
+   "titulo": "Canal Rural: boi gordo",
+   "url": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-inicia-a-semana-em-movimento-de-alta-veja-cotacoes/"
+  },
+  {
+   "titulo": "Notícias Agrícolas: soja Imea",
+   "url": "https://www.noticiasagricolas.com.br/cotacoes/soja/soja-disponivel-imea"
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "date": "29 · 12 · 2026",
+ "data_curta": "29/12",
+ "noticias": [
+  {
+   "id": "01-cuba-dolar",
+   "tag": "ALERTA",
+   "kicker": "EUA atacam Havana",
+   "headline": "Ataque a Cuba <em>sobe o dólar</em>",
+   "stats": [
+    {
+     "text": "R$ 5,68",
+     "label": "dólar (+0,65%)"
+    },
+    {
+     "text": "-0,7%",
+     "label": "petróleo Brent"
+    }
+   ],
+   "note": "Ibovespa estável aos 166.997 pontos",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Feche o câmbio de janeiro, se já puder.",
+   "whatsapp": "*Ataque a Cuba sobe o dólar* ⚠️\n\nDonald Trump anunciou um ataque militar a Havana. O dólar subiu *0,65%* ontem (28/12), a *R$ 5,68*, e o Ibovespa ficou estável, aos *166.997* pontos. O petróleo Brent caiu *0,7%*, a *US$ 90,15*: Cuba não é fornecedora de petróleo.\n\n👉 *Na prática:* se você tem compras em dólar em janeiro, avalie fechar o câmbio agora.\n\n_Boletim Matinal 42 ADM · 29/12_"
+  },
+  {
+   "id": "02-focus-2027",
+   "tag": "ECONOMIA",
+   "kicker": "Último Focus de 2026",
+   "headline": "Inflação segue acima de <em>5% em 2027</em>",
+   "stats": [
+    {
+     "text": "5,38%",
+     "label": "inflação 2027"
+    },
+    {
+     "text": "0,60%",
+     "label": "PIB 2027"
+    }
+   ],
+   "note": "Inflação de 2026 sobe para 5,21%",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Reajuste preços pelos seus custos.",
+   "whatsapp": "*Inflação segue acima de 5% em 2027* 📊\n\nNo último Boletim Focus do ano, o mercado elevou a inflação de 2026 para *5,21%* e manteve a de 2027 em *5,38%*. O PIB de 2027 segue em *0,60%*, e a Selic deve terminar 2027 em *12,75%*.\n\n👉 *Na prática:* com inflação acima de 5% e economia fraca, reajuste preços com base nos seus custos, não só no índice oficial.\n\n_Boletim Matinal 42 ADM · 29/12_"
+  },
+  {
+   "id": "03-igpm-hoje",
+   "tag": "EMPRESÁRIO",
+   "kicker": "FGV e IBGE · hoje",
+   "headline": "IGP-M sai hoje e <em>corrige aluguéis</em>",
+   "stats": [
+    {
+     "text": "8h",
+     "label": "IGP-M de dezembro"
+    },
+    {
+     "text": "9h",
+     "label": "desemprego de novembro"
+    }
+   ],
+   "note": "Amanhã: Caged e último pregão do ano",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Confira o índice antes de renovar o aluguel.",
+   "whatsapp": "*IGP-M sai hoje e corrige aluguéis* 🏢\n\nHoje (29/12), às 8h, a FGV divulga o IGP-M de dezembro, índice usado em muitos contratos de aluguel. Às 9h, o IBGE traz o desemprego de novembro. Amanhã (30/12) saem o Caged e o último pregão da B3 no ano.\n\n👉 *Na prática:* confira o índice antes de renovar o aluguel de janeiro. Se vier alto, proponha a troca pelo IPCA.\n\n_Boletim Matinal 42 ADM · 29/12_"
+  },
+  {
+   "id": "04-boi-alta",
+   "tag": "CAMPO",
+   "kicker": "Safras & Mercado",
+   "headline": "Boi abre a semana <em>em alta em SP</em>",
+   "stats": [
+    {
+     "text": "405",
+     "label": "R$/@ a prazo em SP"
+    },
+    {
+     "text": "5 a 7",
+     "label": "dias úteis de escala"
+    }
+   ],
+   "note": "Cuiabá estável a R$ 378 por arroba",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Negocie o boi pronto sem pressa.",
+   "whatsapp": "*Boi abre a semana em alta em SP* 🐂\n\nO boi gordo abriu a última semana do ano em alta: em São Paulo, negócios a prazo chegaram a *R$ 405* por arroba. As escalas de abate estão curtas, de *5 a 7 dias úteis*. Em Cuiabá, a arroba seguiu estável, a *R$ 378* (28/12).\n\n👉 *Para o produtor:* com oferta curta, negocie o boi pronto sem pressa e compare propostas.\n\n_Boletim Matinal 42 ADM · 29/12_"
+  },
+  {
+   "id": "05-dica-pagamentos",
+   "tag": "DICA DO DIA",
+   "kicker": "Bancos na virada",
+   "headline": "Pague tudo <em>até amanhã</em>",
+   "stats": [
+    {
+     "text": "30/12",
+     "label": "último dia normal"
+    },
+    {
+     "text": "31/12",
+     "label": "sem compensação"
+    }
+   ],
+   "note": "Pix funciona normalmente no feriado",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Impostos e TEDs até amanhã (30/12).",
+   "whatsapp": "*Dica do dia: pague tudo até amanhã* 💡\n\nAmanhã (*30/12*) é o último dia normal nos bancos em 2026. Em 31/12 e 1º/1 não há atendimento nem compensação, como TED. O Pix funciona normalmente.\n\n👉 *Na prática:* impostos que vencem no feriado devem ser pagos antes. Separe hoje a lista e pague até amanhã.\n\n_Boletim Matinal 42 ADM · 29/12_"
+  }
+ ]
+}
