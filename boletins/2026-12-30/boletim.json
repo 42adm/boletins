@@ -1,0 +1,166 @@
+{
+ "data_extenso": "Quarta-feira, 30 de dezembro de 2026",
+ "saudacao": "Bom dia! ☀️ Hoje é o último pregão do ano e o último dia normal nos bancos. Ontem, o desemprego caiu à mínima da série, o IGP-M fechou 2026 em 6,73% e o governo propôs cobrar resultados de R$ 547 bilhões em benefícios fiscais.",
+ "resumo": [
+  "Ibovespa subiu <b>0,74%</b> ontem (29/12), aos <b>168.225</b> pontos; dólar estável, a <b>R$ 5,68</b>.",
+  "Desemprego caiu para <b>5,0%</b> no trimestre até novembro, a menor taxa desde 2012; renda média de <b>R$ 3.843</b>.",
+  "IGP-M subiu <b>0,43%</b> em dezembro e fechou 2026 em <b>6,73%</b>: é o reajuste dos aluguéis de janeiro.",
+  "Governo quer rever <b>R$ 547 bilhões</b> em benefícios fiscais, com metas e prazo máximo de <b>5 anos</b>.",
+  "Hoje (30/12) sai o Caged de novembro. Amanhã (31/12) e sexta (1º/1), bancos sem compensação."
+ ],
+ "secoes": [
+  {
+   "tag": "ECONOMIA",
+   "titulo": "Desemprego na mínima; IGP-M fecha em 6,73%",
+   "cards": [
+    {
+     "rotulo": "Ibovespa (29/12)",
+     "valor": "168.225",
+     "sub": "+0,74%",
+     "cor": "verde"
+    },
+    {
+     "rotulo": "Dólar (29/12)",
+     "valor": "R$ 5,68",
+     "sub": "-0,01%",
+     "cor": "escuro"
+    },
+    {
+     "rotulo": "Desemprego (até nov)",
+     "valor": "5,0%",
+     "sub": "menor desde 2012",
+     "cor": "verde"
+    },
+    {
+     "rotulo": "IGP-M 2026",
+     "valor": "6,73%",
+     "sub": "dezembro: 0,43%",
+     "cor": "vermelho"
+    }
+   ],
+   "texto": "O IBGE contou <b>103,8 milhões</b> de pessoas ocupadas, <b>775 mil</b> a mais em um ano. No IGP-M, os preços ao produtor subiram <b>7,23%</b> no ano e o custo da construção, <b>6,78%</b>. O governo central teve déficit de <b>R$ 9,1 bilhões</b> em novembro. No ano, o Ibovespa sobe <b>4,41%</b> e o dólar, <b>3,46%</b>.",
+   "pratica": "com desemprego baixo, contratar fica mais caro e difícil: valorize quem já está na equipe."
+  },
+  {
+   "tag": "EMPRESÁRIO",
+   "titulo": "Benefícios fiscais na mira",
+   "blocos": [
+    {
+     "titulo": "A proposta",
+     "texto": "Fazenda e Planejamento propuseram avaliar periodicamente os <b>R$ 547 bilhões</b> em benefícios fiscais. Cada um será mantido, reformulado ou extinto, com metas e prazo máximo de <b>5 anos</b>."
+    },
+    {
+     "titulo": "Limite estourado",
+     "texto": "A lei limita certos incentivos a <b>2% do PIB</b>, mas eles chegaram a <b>2,32%</b> em 2026. Acima do limite, novos benefícios ou prorrogações precisam ser compensados."
+    }
+   ],
+   "pratica": "se a empresa usa incentivo fiscal, comece a guardar dados de resultado (empregos, investimento) para a renovação."
+  },
+  {
+   "tag": "CAMPO",
+   "titulo": "Boi recua em dezembro, mas oferta segue curta",
+   "texto": "O indicador Cepea do boi em SP fechou a <b>R$ 395,20</b> (23/12), com queda de <b>0,73%</b> em dezembro. As chuvas atrasaram a engorda em confinamento, e os frigoríficos têm dificuldade para completar as escalas. Em Cuiabá, as escalas vão de <b>7 a 14 dias</b>.",
+   "tabela": {
+    "colunas": [
+     "Região · praça",
+     "",
+     "Preço (R$)",
+     "Data"
+    ],
+    "linhas": [
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Alto Araguaia · soja",
+      "valores": [
+       "142,00 /sc",
+       "21/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Cuiabá · boi (Cepea)",
+      "valores": [
+       "370 a 375 /@",
+       "dez"
+      ]
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Cuiabá · vaca (Cepea)",
+      "valores": [
+       "345 a 355 /@",
+       "dez"
+      ]
+     },
+     {
+      "regiao": "SÃO PAULO",
+      "praca": "Indicador Cepea · boi",
+      "valores": [
+       "395,20 /@",
+       "23/12"
+      ]
+     }
+    ],
+    "nota": "Saca de 60 kg; arroba de 15 kg. Fontes: Canal Rural (Cepea) e Notícias Agrícolas (Imea)."
+   },
+   "pratica_rotulo": "Para o produtor do Araguaia:",
+   "pratica": "o Cepea não vê perda de sustentação nos preços: segure o boi pronto se o pasto permitir."
+  }
+ ],
+ "prazos": [
+  {
+   "data": "Hoje",
+   "texto": "Último pregão e Caged"
+  },
+  {
+   "data": "31/12",
+   "texto": "Bancos sem compensação"
+  },
+  {
+   "data": "1º/1",
+   "texto": "Feriado"
+  },
+  {
+   "data": "5/1",
+   "texto": "Posse de Trabuco"
+  }
+ ],
+ "dica": "hoje é o último dia normal nos bancos: pague impostos, TEDs e boletos que vencem em 31/12 e 1º/1.",
+ "promo": {
+  "titulo": "Feche 2026 sem pendências",
+  "texto": "A 42 ADM organiza os pagamentos de fim de ano e projeta o caixa de 2027 da sua empresa e da sua fazenda."
+ },
+ "chamada": "Empresário, comece 2027 com o caixa organizado.",
+ "rodape": "Conteúdo informativo, não é recomendação de investimento nem parecer contábil. Mercado: 29/12/2026. Agro: 21/12 a 28/12/2026.",
+ "fontes": [
+  {
+   "titulo": "Campo Grande News: fechamento de 29/12",
+   "url": "https://www.campograndenews.com.br/economia/dolar-fecha-perto-da-estabilidade-a-r-5-68-no-penultimo-pregao-do-ano"
+  },
+  {
+   "titulo": "O Povo: desemprego",
+   "url": "https://www.opovo.com.br/noticias/economia/2026/12/29/taxa-de-desemprego-no-brasil-cai-a-50-no-trimestre-ate-novembro-mostra-ibge.html"
+  },
+  {
+   "titulo": "O Povo: IGP-M",
+   "url": "https://www.opovo.com.br/noticias/economia/2026/12/29/igp-m-sobe-043-em-dezembro-e-encerra-2026-com-alta-acumulada-de-673.html"
+  },
+  {
+   "titulo": "BRA1: benefícios fiscais",
+   "url": "https://bra1.com.br/economia/id-761492/governo_quer_avaliar_e_cobrar_resultados_de_r_547_bilhoes_em_beneficios_fiscais"
+  },
+  {
+   "titulo": "Canal Rural: boi (Cepea)",
+   "url": "https://www.canalrural.com.br/pecuaria/arroba-do-boi-gordo-acumula-queda-de-073-em-dezembro-aponta-cepea/"
+  },
+  {
+   "titulo": "Notícias Agrícolas: soja Imea",
+   "url": "https://www.noticiasagricolas.com.br/cotacoes/soja/soja-disponivel-imea"
+  },
+  {
+   "titulo": "O Povo: bancos no fim de ano",
+   "url": "https://www.opovo.com.br/noticias/brasil/2026/12/22/amp/bancos-terao-horarios-especiais-de-funcionamento-no-fim-do-ano.html"
+  }
+ ]
+}

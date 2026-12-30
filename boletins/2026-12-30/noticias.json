@@ -1,0 +1,106 @@
+{
+ "date": "30 · 12 · 2026",
+ "data_curta": "30/12",
+ "noticias": [
+  {
+   "id": "01-desemprego",
+   "tag": "ECONOMIA",
+   "kicker": "IBGE · trimestre até novembro",
+   "headline": "Desemprego cai à <em>mínima da série</em>",
+   "stats": [
+    {
+     "text": "5,0%",
+     "label": "taxa de desemprego"
+    },
+    {
+     "text": "+775 mil",
+     "label": "ocupados em um ano"
+    }
+   ],
+   "note": "Renda média real sobe 2,8%, a R$ 3.843",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Valorize quem já está na equipe.",
+   "whatsapp": "*Desemprego cai à mínima da série* 👷\n\nO desemprego caiu para *5,0%* no trimestre até novembro, a menor taxa desde 2012, segundo o IBGE. São *103,8 milhões* de pessoas ocupadas, *775 mil* a mais em um ano, e a renda média real subiu *2,8%*, a *R$ 3.843*.\n\n👉 *Na prática:* com menos gente procurando emprego, contratar fica mais caro e difícil. Valorize e retenha quem já está na equipe.\n\n_Boletim Matinal 42 ADM · 30/12_"
+  },
+  {
+   "id": "02-igpm-aluguel",
+   "tag": "EMPRESÁRIO",
+   "kicker": "FGV · IGP-M de dezembro",
+   "headline": "Aluguel pelo IGP-M <em>sobe 6,73%</em>",
+   "stats": [
+    {
+     "text": "6,73%",
+     "label": "IGP-M em 2026"
+    },
+    {
+     "text": "0,43%",
+     "label": "em dezembro"
+    }
+   ],
+   "note": "Em 2025, o índice tinha caído 1,05%",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Negocie o reajuste ou troque pelo IPCA.",
+   "whatsapp": "*Aluguel pelo IGP-M sobe 6,73%* 🏢\n\nO IGP-M subiu *0,43%* em dezembro e fechou 2026 em *6,73%*, segundo a FGV. Em 2025, o índice tinha caído *1,05%*. É esse o reajuste dos contratos de aluguel com aniversário em janeiro.\n\n👉 *Na prática:* se o aluguel do seu ponto vence em janeiro, negocie com o proprietário. Uma saída comum é trocar o índice pelo IPCA.\n\n_Boletim Matinal 42 ADM · 30/12_"
+  },
+  {
+   "id": "03-beneficios-fiscais",
+   "tag": "IMPOSTOS",
+   "kicker": "Fazenda e Planejamento",
+   "headline": "Governo quer rever <em>benefícios fiscais</em>",
+   "stats": [
+    {
+     "text": "547bi",
+     "label": "R$ em benefícios"
+    },
+    {
+     "text": "5 anos",
+     "label": "prazo máximo"
+    }
+   ],
+   "note": "Incentivos chegaram a 2,32% do PIB; limite é 2%",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Guarde dados de resultado do incentivo.",
+   "whatsapp": "*Governo quer rever benefícios fiscais* 🧾\n\nFazenda e Planejamento propuseram avaliar periodicamente os *R$ 547 bilhões* em benefícios fiscais. Cada um será mantido, reformulado ou extinto, com metas e prazo máximo de *5 anos*. Os incentivos chegaram a *2,32%* do PIB em 2026, acima do limite legal de 2%.\n\n👉 *Na prática:* se a empresa usa incentivo fiscal, comece a guardar dados de resultado, como empregos e investimentos, para a renovação.\n\n_Boletim Matinal 42 ADM · 30/12_"
+  },
+  {
+   "id": "04-boi-cepea",
+   "tag": "CAMPO",
+   "kicker": "Cepea · dezembro",
+   "headline": "Boi recua, mas <em>oferta segue curta</em>",
+   "stats": [
+    {
+     "text": "-0,73%",
+     "label": "boi em dezembro (SP)"
+    },
+    {
+     "text": "7 a 14",
+     "label": "dias de escala em Cuiabá"
+    }
+   ],
+   "note": "Chuvas atrasaram a engorda em confinamento",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Segure o boi pronto se o pasto permitir.",
+   "whatsapp": "*Boi recua em dezembro, mas oferta segue curta* 🐂\n\nO indicador Cepea do boi em São Paulo fechou a *R$ 395,20* (23/12), com queda de *0,73%* no mês. As chuvas atrasaram a engorda em confinamento, e os frigoríficos têm dificuldade para completar as escalas. Em Cuiabá, o boi está entre *R$ 370 e R$ 375* por arroba.\n\n👉 *Para o produtor:* o Cepea não vê perda de sustentação nos preços. Se o pasto permitir, segure o boi pronto.\n\n_Boletim Matinal 42 ADM · 30/12_"
+  },
+  {
+   "id": "05-dica-bancos",
+   "tag": "DICA DO DIA",
+   "kicker": "Último dia normal nos bancos",
+   "headline": "Pague <em>tudo hoje</em>",
+   "stats": [
+    {
+     "text": "30/12",
+     "label": "último dia normal"
+    },
+    {
+     "text": "31/12",
+     "label": "sem compensação"
+    }
+   ],
+   "note": "Pix funciona normalmente no feriado",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Impostos, TEDs e boletos ainda hoje.",
+   "whatsapp": "*Dica do dia: pague tudo hoje* 💡\n\nHoje (*30/12*) é o último dia normal nos bancos em 2026 e o último pregão da B3. Amanhã e sexta não há compensação, como TED. O Pix funciona normalmente.\n\n👉 *Na prática:* pague hoje os impostos, TEDs e boletos que vencem em 31/12 e 1º/1.\n\n🎆 Feliz Ano-Novo da equipe 42 ADM!\n\n_Boletim Matinal 42 ADM · 30/12_"
+  }
+ ]
+}
