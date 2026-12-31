@@ -1,0 +1,106 @@
+{
+ "date": "31 · 12 · 2026",
+ "data_curta": "31/12",
+ "noticias": [
+  {
+   "id": "01-bolsa-2026",
+   "tag": "MERCADO",
+   "kicker": "Último pregão de 2026",
+   "headline": "Bolsa fecha 2026 <em>em alta de 4,33%</em>",
+   "stats": [
+    {
+     "text": "168.097",
+     "label": "pontos no Ibovespa"
+    },
+    {
+     "text": "R$ 5,73",
+     "label": "dólar (+4,37% no ano)"
+    }
+   ],
+   "note": "Ata do Fed indica juros mais altos nos EUA",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Revise o custo de importados em janeiro.",
+   "whatsapp": "*Bolsa fecha 2026 em alta de 4,33%* 📈\n\nO Ibovespa fechou o último pregão do ano aos *168.097* pontos e subiu *4,33%* em 2026. O dólar terminou a *R$ 5,73*, alta de *4,37%* no ano. A ata do Fed indicou possíveis novas altas de juros nos EUA em 2027.\n\n👉 *Na prática:* com o dólar mais alto, revise o custo de insumos importados antes de fechar os preços de janeiro.\n\n_Boletim Matinal 42 ADM · 31/12_"
+  },
+  {
+   "id": "02-salario-minimo",
+   "tag": "EMPRESÁRIO",
+   "kicker": "Decreto nº 13.219",
+   "headline": "Mínimo vai a <em>R$ 1.743</em> amanhã",
+   "stats": [
+    {
+     "text": "+7,53%",
+     "label": "de reajuste"
+    },
+    {
+     "text": "1º/1",
+     "label": "começa a valer"
+    }
+   ],
+   "note": "Hoje o mínimo é de R$ 1.621",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Atualize a folha de janeiro.",
+   "whatsapp": "*Salário mínimo vai a R$ 1.743 amanhã* 💼\n\nO salário mínimo sobe *7,53%* e passa de *R$ 1.621* para *R$ 1.743* a partir de *1º/1/2027*, pelo Decreto nº 13.219. O valor vale para quem tem carteira assinada e corrige benefícios do INSS ligados ao mínimo.\n\n👉 *Na prática:* atualize a folha de janeiro, os pisos e os encargos com o novo valor.\n\n_Boletim Matinal 42 ADM · 31/12_"
+  },
+  {
+   "id": "03-caged",
+   "tag": "ALERTA",
+   "kicker": "Caged · novembro",
+   "headline": "Emprego formal <em>perde força</em>",
+   "stats": [
+    {
+     "text": "-12.751",
+     "label": "vagas em novembro"
+    },
+    {
+     "text": "-34%",
+     "label": "saldo no ano vs. 2025"
+    }
+   ],
+   "note": "Menor saldo de janeiro a novembro desde 2020",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Planeje 2027 com vendas mais fracas.",
+   "whatsapp": "*Emprego formal perde força* ⚠️\n\nO Brasil fechou *12.751* vagas formais em novembro, segundo o Caged. De janeiro a novembro, o saldo foi de *1,25 milhão* de vagas, *34,33%* abaixo de 2025 e o menor desde 2020. A XP espera só cerca de 200 mil vagas em 2027.\n\n👉 *Na prática:* menos emprego pode significar consumo mais fraco. Planeje 2027 com vendas conservadoras.\n\n_Boletim Matinal 42 ADM · 31/12_"
+  },
+  {
+   "id": "04-boi-fim-ano",
+   "tag": "CAMPO",
+   "kicker": "Cepea · fim de ano",
+   "headline": "Boi <em>fecha o ano firme</em>",
+   "stats": [
+    {
+     "text": "397,35",
+     "label": "R$/@ Cepea SP (29/12)"
+    },
+    {
+     "text": "375–380",
+     "label": "R$/@ em Cuiabá"
+    }
+   ],
+   "note": "Falta de boi pronto em MT",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Negocie a venda de janeiro com calma.",
+   "whatsapp": "*Boi fecha o ano firme* 🐂\n\nO indicador Cepea do boi em SP subiu para *R$ 397,35* em 29/12 e quase zerou a queda de dezembro. Em Cuiabá, a arroba está entre *R$ 375 e R$ 380*, com altas pontuais de R$ 5 por falta de boi pronto. As escalas em MT vão de 7 a 15 dias.\n\n👉 *Para o produtor:* com pouco boi pronto, negocie a venda de janeiro com calma.\n\n_Boletim Matinal 42 ADM · 31/12_"
+  },
+  {
+   "id": "05-dica-folha",
+   "tag": "DICA DO DIA",
+   "kicker": "Folha de janeiro",
+   "headline": "Recalcule o <em>custo da equipe</em>",
+   "stats": [
+    {
+     "text": "R$ 1.743",
+     "label": "novo mínimo"
+    },
+    {
+     "text": "4/1",
+     "label": "bancos reabrem"
+    }
+   ],
+   "note": "Hoje e amanhã, bancos sem compensação",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Confira quem ganha piso.",
+   "whatsapp": "*Dica do dia: recalcule o custo da equipe* 💡\n\nO novo mínimo de *R$ 1.743* vale para a folha de janeiro. Bancos não têm compensação hoje (31/12) nem amanhã (1º/1) e reabrem na segunda (*4/1*).\n\n👉 *Na prática:* confira quem ganha piso, recalcule o custo da equipe com encargos e ajuste o caixa de fevereiro.\n\n🎆 Feliz 2027 da equipe 42 ADM!\n\n_Boletim Matinal 42 ADM · 31/12_"
+  }
+ ]
+}

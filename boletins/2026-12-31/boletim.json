@@ -1,0 +1,162 @@
+{
+ "data_extenso": "Quinta-feira, 31 de dezembro de 2026",
+ "saudacao": "Bom dia e bom último dia do ano! 🎆 A Bolsa fechou 2026 com alta de 4,33% e o dólar subiu 4,37%. Amanhã começa o salário mínimo de R$ 1.743, e o Caged mostrou o emprego formal perdendo força. Hoje e amanhã, bancos sem compensação.",
+ "resumo": [
+  "Ibovespa fechou 2026 aos <b>168.097</b> pontos, alta de <b>4,33%</b> no ano; dólar a <b>R$ 5,73</b>, alta de <b>4,37%</b>.",
+  "Salário mínimo sobe <b>7,53%</b> e passa a <b>R$ 1.743</b> amanhã (1º/1).",
+  "Caged: <b>12.751</b> vagas fechadas em novembro; no ano, saldo de <b>1,25 milhão</b>, o menor desde 2020.",
+  "Ata do Fed indicou possíveis novas altas de juros nos EUA em 2027.",
+  "Boi: indicador Cepea a <b>R$ 397,35</b> (29/12); Cuiabá entre <b>R$ 375 e R$ 380</b>."
+ ],
+ "secoes": [
+  {
+   "tag": "ECONOMIA",
+   "titulo": "Bolsa e dólar sobem em 2026",
+   "cards": [
+    {
+     "rotulo": "Ibovespa (30/12)",
+     "valor": "168.097",
+     "sub": "+4,33% em 2026",
+     "cor": "verde"
+    },
+    {
+     "rotulo": "Dólar (30/12)",
+     "valor": "R$ 5,73",
+     "sub": "+4,37% em 2026",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "Caged novembro",
+     "valor": "-12.751",
+     "sub": "vagas formais",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "Juros básicos (Selic)",
+     "valor": "13,75%",
+     "sub": "ao ano",
+     "cor": "escuro"
+    }
+   ],
+   "texto": "No último pregão, o Ibovespa caiu <b>0,07%</b> e o dólar subiu <b>0,89%</b>, com Petrobras em queda e a ata do Fed indicando possíveis altas de juros nos EUA em 2027. No Caged, o saldo de janeiro a novembro foi de <b>1.248.384</b> vagas, <b>34,33%</b> abaixo de 2025.",
+   "pratica": "dólar mais alto no fim do ano: revise o custo de insumos importados antes de fechar preços de janeiro."
+  },
+  {
+   "tag": "EMPRESÁRIO",
+   "titulo": "Salário mínimo de R$ 1.743 a partir de amanhã",
+   "blocos": [
+    {
+     "titulo": "O reajuste",
+     "texto": "O Decreto nº 13.219 fixou o salário mínimo em <b>R$ 1.743</b> a partir de <b>1º/1/2027</b>. Hoje ele é de <b>R$ 1.621</b>: alta de <b>7,53%</b>."
+    },
+    {
+     "titulo": "Quem é afetado",
+     "texto": "Vale para trabalhadores com carteira assinada e corrige aposentadorias, pensões e auxílios do INSS que seguem o mínimo."
+    }
+   ],
+   "pratica": "atualize a folha de janeiro, pisos, pró-labore mínimo e encargos com o novo valor."
+  },
+  {
+   "tag": "CAMPO",
+   "titulo": "Boi fecha o ano firme",
+   "texto": "O indicador Cepea do boi em SP subiu para <b>R$ 397,35</b> em 29/12 e quase zerou a queda de dezembro (<b>-0,19%</b>). A carcaça casada chegou a <b>R$ 27,98/kg</b>. Em Cuiabá, há altas pontuais de <b>R$ 5</b> por falta de boi pronto.",
+   "tabela": {
+    "colunas": [
+     "Região · praça",
+     "",
+     "Preço (R$)",
+     "Data"
+    ],
+    "linhas": [
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Cuiabá · boi (Cepea)",
+      "valores": [
+       "375 a 380 /@",
+       "29/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Rondonópolis · boi (Cepea)",
+      "valores": [
+       "375 a 380 /@",
+       "29/12"
+      ]
+     },
+     {
+      "regiao": "SÃO PAULO",
+      "praca": "Indicador Cepea · boi",
+      "valores": [
+       "397,35 /@",
+       "29/12"
+      ]
+     },
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Alto Araguaia · soja",
+      "valores": [
+       "142,00 /sc",
+       "21/12"
+      ]
+     }
+    ],
+    "nota": "Saca de 60 kg; arroba de 15 kg. Fontes: Folha Agrícola (Cepea) e Notícias Agrícolas (Imea)."
+   },
+   "pratica_rotulo": "Para o produtor do Araguaia:",
+   "pratica": "com escalas de 7 a 15 dias em MT e pouco boi pronto, negocie a venda de janeiro com calma."
+  }
+ ],
+ "prazos": [
+  {
+   "data": "Hoje",
+   "texto": "Bancos sem compensação"
+  },
+  {
+   "data": "1º/1",
+   "texto": "Feriado e novo mínimo"
+  },
+  {
+   "data": "4/1",
+   "texto": "Bancos e B3 reabrem"
+  },
+  {
+   "data": "5/1",
+   "texto": "Posse de Trabuco"
+  }
+ ],
+ "dica": "o novo mínimo vale para a folha de janeiro, paga em fevereiro: confira hoje quem ganha piso e recalcule o custo da equipe.",
+ "promo": {
+  "titulo": "2027 começa no caixa",
+  "texto": "A 42 ADM atualiza a folha com o novo mínimo e projeta o fluxo de caixa de 2027 da sua empresa e da sua fazenda."
+ },
+ "chamada": "Feliz 2027! Comece o ano com o financeiro em dia.",
+ "rodape": "Conteúdo informativo, não é recomendação de investimento nem parecer contábil. Mercado: 30/12/2026. Agro: 21/12 a 29/12/2026.",
+ "fontes": [
+  {
+   "titulo": "O Tempo: Bolsa e dólar em 2026",
+   "url": "https://www.otempo.com.br/economia/2026/12/30/bolsa-de-valores-fecha-2026-com-alta-de-4-33-dolar-sobe-4-37-e-vai-a-r-5-727"
+  },
+  {
+   "titulo": "Senado: salário mínimo 2027",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/28/salario-minimo-sera-de-r-1-743-em-2027"
+  },
+  {
+   "titulo": "InfoMoney: Caged",
+   "url": "https://www.infomoney.com.br/economia/caged-novembro-2026-ritmo-vagas-pior-desde-2020/"
+  },
+  {
+   "titulo": "O Povo: Caged no ano",
+   "url": "https://www.opovo.com.br/noticias/economia/2026/12/30/no-caged-saldo-de-emprego-formal-e-positivo-em-1-248-384-vagas-de-janeiro-a-novembro-de-2026.html"
+  },
+  {
+   "titulo": "Folha Agrícola: boi (Cepea)",
+   "url": "https://folhaagricola.com.br/2026/12/30/arroba-do-boi-gordo-avanca-em-sp-nos-ultimos-dias-do-ano-aponta-cepea/"
+  },
+  {
+   "titulo": "Notícias Agrícolas: soja Imea",
+   "url": "https://www.noticiasagricolas.com.br/cotacoes/soja/soja-disponivel-imea"
+  }
+ ]
+}
