@@ -1,0 +1,166 @@
+{
+ "data_extenso": "Sexta-feira, 1º de janeiro de 2027",
+ "saudacao": "Feliz 2027! 🎆 Edição leve neste feriado: o que muda hoje, o que fica para março e a agenda da primeira semana do ano. Os dados de mercado são do fechamento de quarta (30/12), último pregão de 2026.",
+ "resumo": [
+  "Salário mínimo passa a <b>R$ 1.743</b> hoje (1º/1), alta de <b>7,53%</b>.",
+  "CBS, novas alíquotas do IBS e Imposto Seletivo só começam em <b>1º/3</b>; PIS, Cofins, ICMS e ISS seguem até <b>28/2</b>.",
+  "Ibovespa fechou 2026 aos <b>168.097</b> pontos (<b>+4,33%</b>); dólar a <b>R$ 5,73</b> (<b>+4,37%</b>).",
+  "Bancos e B3 reabrem na segunda (<b>4/1</b>), com Boletim Focus às 8h25. Trabuco assume a Fazenda na terça (<b>5/1</b>).",
+  "Na semana: produção industrial na quinta (7/1) e IGP-DI na sexta (8/1)."
+ ],
+ "secoes": [
+  {
+   "tag": "EMPRESÁRIO",
+   "titulo": "O que muda hoje e o que fica para março",
+   "blocos": [
+    {
+     "titulo": "Já vale",
+     "texto": "O salário mínimo sobe de <b>R$ 1.621</b> para <b>R$ 1.743</b> e corrige a folha de janeiro, aposentadorias, pensões e auxílios do INSS ligados ao mínimo."
+    },
+    {
+     "titulo": "Fica para março",
+     "texto": "Pelo acordo homologado no STF, a cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo começa em <b>1º/3</b>. Janeiro e fevereiro seguem como período de testes."
+    }
+   ],
+   "pratica": "atualize a folha com o novo mínimo e use janeiro e fevereiro para testar notas fiscais com CBS e IBS."
+  },
+  {
+   "tag": "ECONOMIA",
+   "titulo": "Como 2026 terminou",
+   "cards": [
+    {
+     "rotulo": "Ibovespa (30/12)",
+     "valor": "168.097",
+     "sub": "+4,33% em 2026",
+     "cor": "verde"
+    },
+    {
+     "rotulo": "Dólar (30/12)",
+     "valor": "R$ 5,73",
+     "sub": "+4,37% em 2026",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "Juros básicos (Selic)",
+     "valor": "13,75%",
+     "sub": "ao ano",
+     "cor": "escuro"
+    },
+    {
+     "rotulo": "Inflação 2027 (Focus)",
+     "valor": "5,38%",
+     "sub": "PIB 2027: 0,60%",
+     "cor": "vermelho"
+    }
+   ],
+   "texto": "Segunda (4/1), às 8h25, sai o primeiro Boletim Focus do ano. Na quarta (6/1), o IBGE divulga os preços ao produtor de novembro; na quinta (7/1), a produção industrial; e na sexta (8/1), a FGV traz o IGP-DI de dezembro.",
+   "pratica": "2027 começa com inflação acima de 5% e economia fraca: monte o orçamento do ano com vendas conservadoras."
+  },
+  {
+   "tag": "CAMPO",
+   "titulo": "Agenda do agro na primeira semana",
+   "texto": "Na segunda (4/1), o USDA divulga inspeções de exportação e o esmagamento de soja de dezembro. Na sexta (8/1), às 16h, o Imea traz o acompanhamento das lavouras de Mato Grosso. O boi fechou 2026 firme, com o indicador Cepea a <b>R$ 397,35</b> em 29/12.",
+   "tabela": {
+    "colunas": [
+     "Região · praça",
+     "",
+     "Preço (R$)",
+     "Data"
+    ],
+    "linhas": [
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Cuiabá · boi (Cepea)",
+      "valores": [
+       "375 a 380 /@",
+       "29/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Rondonópolis · boi (Cepea)",
+      "valores": [
+       "375 a 380 /@",
+       "29/12"
+      ]
+     },
+     {
+      "regiao": "SÃO PAULO",
+      "praca": "Indicador Cepea · boi",
+      "valores": [
+       "397,35 /@",
+       "29/12"
+      ]
+     },
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Alto Araguaia · soja",
+      "valores": [
+       "142,00 /sc",
+       "21/12"
+      ]
+     }
+    ],
+    "nota": "Saca de 60 kg; arroba de 15 kg. Últimas cotações publicadas. Fontes: Folha Agrícola (Cepea) e Notícias Agrícolas (Imea)."
+   },
+   "pratica_rotulo": "Para o produtor do Araguaia:",
+   "pratica": "acompanhe o relatório do Imea de sexta (8/1) para ver como a falta de chuva afetou as lavouras."
+  }
+ ],
+ "prazos": [
+  {
+   "data": "4/1",
+   "texto": "Bancos e B3 reabrem"
+  },
+  {
+   "data": "5/1",
+   "texto": "Posse de Trabuco"
+  },
+  {
+   "data": "8/1",
+   "texto": "IGP-DI e Imea"
+  },
+  {
+   "data": "1º/3",
+   "texto": "CBS e IBS começam"
+  }
+ ],
+ "dica": "comece o ano separando o caixa: reserve já o valor dos impostos de janeiro e a nova folha com o mínimo de <b>R$ 1.743</b>.",
+ "promo": {
+  "titulo": "2027 começa no caixa",
+  "texto": "A 42 ADM atualiza a folha, prepara a empresa para a CBS e o IBS e projeta o fluxo de caixa de 2027."
+ },
+ "chamada": "Feliz 2027! Comece o ano com o financeiro em dia.",
+ "rodape": "Conteúdo informativo, não é recomendação de investimento nem parecer contábil. Mercado: 30/12/2026. Agro: 21/12 a 29/12/2026.",
+ "fontes": [
+  {
+   "titulo": "Senado: salário mínimo 2027",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/28/salario-minimo-sera-de-r-1-743-em-2027"
+  },
+  {
+   "titulo": "InfoMoney: CBS e IBS em março",
+   "url": "https://www.infomoney.com.br/politica/toffoli-valida-acordo-e-adia-cobranca-cbs-e-ibs-da-reforma-tributaria-para-marco/"
+  },
+  {
+   "titulo": "O Tempo: Bolsa e dólar em 2026",
+   "url": "https://www.otempo.com.br/economia/2026/12/30/bolsa-de-valores-fecha-2026-com-alta-de-4-33-dolar-sobe-4-37-e-vai-a-r-5-727"
+  },
+  {
+   "titulo": "Safras: agenda de 4 a 8/1",
+   "url": "https://safras.com.br/veja-os-destaques-da-agenda-do-agronegocio-entre-4-e-8-de-janeiro"
+  },
+  {
+   "titulo": "Mercado & Consumo: Focus",
+   "url": "https://mercadoeconsumo.com.br/28/12/2026/noticias/focus-mercado-eleva-projecao-de-inflacao-e-reduz-previsao-do-pib-de-2026/"
+  },
+  {
+   "titulo": "Exame: equipe de Trabuco",
+   "url": "https://exame.com/brasil/trabuco-anuncia-equipe-da-fazenda-com-santoro-salto-laura-carvalho-e-pessoa/"
+  },
+  {
+   "titulo": "Folha Agrícola: boi (Cepea)",
+   "url": "https://folhaagricola.com.br/2026/12/30/arroba-do-boi-gordo-avanca-em-sp-nos-ultimos-dias-do-ano-aponta-cepea/"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "date": "01 · 01 · 2027",
+ "data_curta": "1º/1",
+ "noticias": [
+  {
+   "id": "01-minimo-hoje",
+   "tag": "EMPRESÁRIO",
+   "kicker": "Vale a partir de hoje",
+   "headline": "Mínimo sobe para <em>R$ 1.743</em>",
+   "stats": [
+    {
+     "text": "+7,53%",
+     "label": "de reajuste"
+    },
+    {
+     "text": "R$ 1.621",
+     "label": "valor de 2026"
+    }
+   ],
+   "note": "Corrige benefícios do INSS ligados ao mínimo",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Atualize a folha de janeiro.",
+   "whatsapp": "*Salário mínimo de R$ 1.743 já vale* 💼\n\nA partir de hoje (1º/1), o salário mínimo passa de *R$ 1.621* para *R$ 1.743*, alta de *7,53%*. O valor vale para quem tem carteira assinada e corrige aposentadorias, pensões e auxílios do INSS ligados ao mínimo.\n\n👉 *Na prática:* atualize a folha de janeiro, os pisos e os encargos com o novo valor.\n\n_Boletim Matinal 42 ADM · 1º/1_"
+  },
+  {
+   "id": "02-cbs-marco",
+   "tag": "IMPOSTOS",
+   "kicker": "Reforma tributária",
+   "headline": "CBS e IBS <em>só em março</em>",
+   "stats": [
+    {
+     "text": "1º/3",
+     "label": "início da cobrança"
+    },
+    {
+     "text": "28/2",
+     "label": "regras atuais até"
+    }
+   ],
+   "note": "Janeiro e fevereiro seguem como testes",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Teste as notas fiscais com CBS e IBS.",
+   "whatsapp": "*CBS e IBS só em março* 🧾\n\nPelo acordo homologado no STF, a cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo começa em *1º/3*. Até *28/2*, PIS, Cofins, IPI, ICMS e ISS seguem como hoje, e janeiro e fevereiro funcionam como período de testes.\n\n👉 *Na prática:* use esses dois meses para testar a emissão de notas fiscais com CBS e IBS e ajustar preços.\n\n_Boletim Matinal 42 ADM · 1º/1_"
+  },
+  {
+   "id": "03-balanco-2026",
+   "tag": "MERCADO",
+   "kicker": "Balanço de 2026",
+   "headline": "Bolsa e dólar <em>sobem em 2026</em>",
+   "stats": [
+    {
+     "text": "+4,33%",
+     "label": "Ibovespa no ano"
+    },
+    {
+     "text": "+4,37%",
+     "label": "dólar no ano"
+    }
+   ],
+   "note": "Ibovespa a 168.097 pontos; dólar a R$ 5,73",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Orçamento de 2027 com vendas conservadoras.",
+   "whatsapp": "*Bolsa e dólar sobem em 2026* 📈\n\nO Ibovespa fechou 2026 aos *168.097* pontos, alta de *4,33%* no ano. O dólar terminou a *R$ 5,73*, alta de *4,37%*. Para 2027, o Focus projeta inflação de *5,38%* e PIB de só *0,60%*.\n\n👉 *Na prática:* monte o orçamento de 2027 com vendas conservadoras e custos corrigidos pela inflação.\n\n_Boletim Matinal 42 ADM · 1º/1_"
+  },
+  {
+   "id": "04-agenda-semana",
+   "tag": "AGENDA",
+   "kicker": "Primeira semana de 2027",
+   "headline": "B3 e bancos <em>voltam na segunda</em>",
+   "stats": [
+    {
+     "text": "4/1",
+     "label": "bancos e B3 reabrem"
+    },
+    {
+     "text": "5/1",
+     "label": "posse de Trabuco"
+    }
+   ],
+   "note": "Sexta (8/1): IGP-DI e lavouras de MT (Imea)",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Programe os pagamentos para segunda.",
+   "whatsapp": "*B3 e bancos voltam na segunda* 📅\n\nBancos e B3 reabrem na segunda (*4/1*), com o primeiro Boletim Focus do ano às 8h25. Trabuco assume a Fazenda na terça (*5/1*). Na quinta (7/1) sai a produção industrial e, na sexta (8/1), o IGP-DI e o relatório do Imea sobre as lavouras de Mato Grosso.\n\n👉 *Na prática:* programe para segunda os pagamentos que ficaram para depois do feriado.\n\n_Boletim Matinal 42 ADM · 1º/1_"
+  }
+ ]
+}
