@@ -1,0 +1,189 @@
+{
+ "data_extenso": "Sábado, 2 de janeiro de 2027",
+ "saudacao": "Bom dia e bom primeiro sábado de 2027! ☀️ Resumo da última semana de 2026: desemprego na mínima, IGP-M de 6,73%, emprego formal mais fraco, salário mínimo novo e o pacote fiscal valendo. Os números de mercado são do último pregão, quarta (30/12).",
+ "resumo": [
+  "Na semana, o Ibovespa subiu <b>0,67%</b> e fechou 2026 perto de <b>168,1 mil</b> pontos (<b>+4,33%</b> no ano); o dólar subiu <b>1,46%</b>, a <b>R$ 5,73</b>.",
+  "Desemprego caiu para <b>5,0%</b>, a menor taxa desde 2012; mas o Caged fechou <b>12.751</b> vagas em novembro.",
+  "IGP-M fechou 2026 em <b>6,73%</b>, reajuste dos aluguéis de janeiro.",
+  "Salário mínimo de <b>R$ 1.743</b> vale desde 1º/1; pacote fiscal corta benefícios fiscais em <b>20%</b> no total.",
+  "Bancos e B3 reabrem na segunda (<b>4/1</b>); Trabuco assume a Fazenda na terça (<b>5/1</b>)."
+ ],
+ "secoes": [
+  {
+   "tag": "ECONOMIA",
+   "titulo": "Emprego: desemprego baixo, vagas em queda",
+   "cards": [
+    {
+     "rotulo": "Ibovespa (30/12)",
+     "valor": "168,1 mil",
+     "sub": "+0,67% na semana",
+     "cor": "verde"
+    },
+    {
+     "rotulo": "Dólar (30/12)",
+     "valor": "R$ 5,73",
+     "sub": "+1,46% na semana",
+     "cor": "vermelho"
+    },
+    {
+     "rotulo": "Desemprego (até nov)",
+     "valor": "5,0%",
+     "sub": "menor desde 2012",
+     "cor": "verde"
+    },
+    {
+     "rotulo": "IGP-M 2026",
+     "valor": "6,73%",
+     "sub": "dezembro: 0,43%",
+     "cor": "vermelho"
+    }
+   ],
+   "texto": "O desemprego caiu para <b>5,0%</b> no trimestre até novembro, com renda média de <b>R$ 3.843</b>. Mas o Caged fechou <b>12.751</b> vagas formais em novembro, e o saldo do ano (<b>1,25 milhão</b>) é o menor desde 2020. Os EUA atacaram Havana na segunda, e a ata do Fed indicou juros mais altos em 2027.",
+   "pratica": "mão de obra escassa e consumo perdendo força: retenha a equipe e planeje 2027 com vendas conservadoras."
+  },
+  {
+   "tag": "IMPOSTOS",
+   "titulo": "Pacote fiscal começa a valer",
+   "blocos": [
+    {
+     "titulo": "Desde 1º/1",
+     "texto": "Os benefícios fiscais sofrem novo corte linear de <b>10 pontos</b>, somando <b>20%</b>. Simples Nacional e Zona Franca de Manaus ficam de fora."
+    },
+    {
+     "titulo": "Novos tributos",
+     "texto": "IR de <b>5%</b> sobre LCI, LCA, CRI, CRA, FII e Fiagro. Big techs pagam Cide de <b>5%</b> e a CSLL dos bancos vai de <b>20%</b> para <b>25%</b>, ambos a partir de abril."
+    }
+   ],
+   "pratica": "se a empresa usa incentivo fiscal fora do Simples, recalcule o imposto de 2027 com o corte de 20%."
+  },
+  {
+   "tag": "EMPRESÁRIO",
+   "titulo": "Mínimo novo e reforma em março",
+   "blocos": [
+    {
+     "titulo": "Salário mínimo",
+     "texto": "Desde 1º/1, o mínimo é de <b>R$ 1.743</b>, alta de <b>7,53%</b>. Corrige a folha de janeiro e benefícios do INSS ligados ao mínimo."
+    },
+    {
+     "titulo": "CBS e IBS",
+     "texto": "A cobrança da CBS, das novas alíquotas do IBS e do Imposto Seletivo começa em <b>1º/3</b>. Até <b>28/2</b>, as regras atuais continuam."
+    }
+   ],
+   "pratica": "atualize a folha e use fevereiro para testar notas fiscais com CBS e IBS."
+  },
+  {
+   "tag": "CAMPO",
+   "titulo": "Boi fecha o ano firme",
+   "texto": "O indicador Cepea do boi em SP subiu para <b>R$ 397,35</b> em 29/12 e quase zerou a queda de dezembro. Em Cuiabá, a arroba ficou entre <b>R$ 375 e R$ 380</b>, com altas pontuais por falta de boi pronto. LCA e CRA, usados no crédito rural, vão ter IR de <b>5%</b> pelo pacote fiscal.",
+   "tabela": {
+    "colunas": [
+     "Região · praça",
+     "",
+     "Preço (R$)",
+     "Data"
+    ],
+    "linhas": [
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Cuiabá · boi (Cepea)",
+      "valores": [
+       "375 a 380 /@",
+       "29/12"
+      ],
+      "destaque": true
+     },
+     {
+      "regiao": "MATO GROSSO",
+      "praca": "Rondonópolis · boi (Cepea)",
+      "valores": [
+       "375 a 380 /@",
+       "29/12"
+      ]
+     },
+     {
+      "regiao": "SÃO PAULO",
+      "praca": "Indicador Cepea · boi",
+      "valores": [
+       "397,35 /@",
+       "29/12"
+      ]
+     },
+     {
+      "regiao": "ARAGUAIA",
+      "praca": "Alto Araguaia · soja",
+      "valores": [
+       "142,00 /sc",
+       "21/12"
+      ]
+     }
+    ],
+    "nota": "Saca de 60 kg; arroba de 15 kg. Últimas cotações publicadas. Fontes: Folha Agrícola (Cepea) e Notícias Agrícolas (Imea)."
+   },
+   "pratica_rotulo": "Para o produtor do Araguaia:",
+   "pratica": "o IR sobre LCA pode encarecer o crédito rural: compare as taxas antes de contratar o custeio."
+  }
+ ],
+ "prazos": [
+  {
+   "data": "4/1",
+   "texto": "Bancos e B3 reabrem"
+  },
+  {
+   "data": "5/1",
+   "texto": "Posse de Trabuco"
+  },
+  {
+   "data": "8/1",
+   "texto": "IGP-DI e Imea"
+  },
+  {
+   "data": "1º/3",
+   "texto": "CBS e IBS começam"
+  }
+ ],
+ "dica": "segunda (4/1) os bancos reabrem: confira se algum pagamento ficou pendente no feriado e quite logo, antes de juros e multa.",
+ "promo": {
+  "titulo": "2027 começa no caixa",
+  "texto": "A 42 ADM atualiza a folha, recalcula impostos com o pacote fiscal e projeta o fluxo de caixa de 2027."
+ },
+ "chamada": "Empresário, 2027 pede caixa planejado desde a primeira semana.",
+ "rodape": "Conteúdo informativo, não é recomendação de investimento nem parecer contábil. Mercado: 30/12/2026. Agro: 21/12 a 29/12/2026.",
+ "fontes": [
+  {
+   "titulo": "Paraná Shop: Bolsa na semana",
+   "url": "https://www.paranashop.com.br/post/bolsa-na-semana-31-12-2026"
+  },
+  {
+   "titulo": "O Tempo: Bolsa e dólar em 2026",
+   "url": "https://www.otempo.com.br/economia/2026/12/30/bolsa-de-valores-fecha-2026-com-alta-de-4-33-dolar-sobe-4-37-e-vai-a-r-5-727"
+  },
+  {
+   "titulo": "O Povo: desemprego",
+   "url": "https://www.opovo.com.br/noticias/economia/2026/12/29/taxa-de-desemprego-no-brasil-cai-a-50-no-trimestre-ate-novembro-mostra-ibge.html"
+  },
+  {
+   "titulo": "O Povo: IGP-M",
+   "url": "https://www.opovo.com.br/noticias/economia/2026/12/29/igp-m-sobe-043-em-dezembro-e-encerra-2026-com-alta-acumulada-de-673.html"
+  },
+  {
+   "titulo": "O Povo: Caged no ano",
+   "url": "https://www.opovo.com.br/noticias/economia/2026/12/30/no-caged-saldo-de-emprego-formal-e-positivo-em-1-248-384-vagas-de-janeiro-a-novembro-de-2026.html"
+  },
+  {
+   "titulo": "O Tempo: pacote fiscal",
+   "url": "https://www.otempo.com.br/economia/2027/1/1/pacote-fiscal-saiba-quais-mudancas-que-comecam-a-valer-nesta-sexta-feira-1-1"
+  },
+  {
+   "titulo": "Senado: salário mínimo 2027",
+   "url": "https://www12.senado.leg.br/noticias/materias/2026/12/28/salario-minimo-sera-de-r-1-743-em-2027"
+  },
+  {
+   "titulo": "InfoMoney: CBS e IBS em março",
+   "url": "https://www.infomoney.com.br/politica/toffoli-valida-acordo-e-adia-cobranca-cbs-e-ibs-da-reforma-tributaria-para-marco/"
+  },
+  {
+   "titulo": "Folha Agrícola: boi (Cepea)",
+   "url": "https://folhaagricola.com.br/2026/12/30/arroba-do-boi-gordo-avanca-em-sp-nos-ultimos-dias-do-ano-aponta-cepea/"
+  }
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "date": "02 · 01 · 2027",
+ "data_curta": "2/1",
+ "noticias": [
+  {
+   "id": "01-semana-mercado",
+   "tag": "MERCADO",
+   "kicker": "Última semana de 2026",
+   "headline": "Dólar sobe <em>1,46%</em> na semana",
+   "stats": [
+    {
+     "text": "R$ 5,73",
+     "label": "dólar em 30/12"
+    },
+    {
+     "text": "+0,67%",
+     "label": "Ibovespa na semana"
+    }
+   ],
+   "note": "Ibovespa fechou 2026 com alta de 4,33%",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Revise o custo de importados.",
+   "whatsapp": "*Dólar sobe 1,46% na última semana de 2026* 📈\n\nNa semana de 28 a 30/12, o dólar subiu *1,46%* e fechou a *R$ 5,73*. O Ibovespa avançou *0,67%* e terminou 2026 com alta de *4,33%*. Pesaram o ataque dos EUA a Havana e a ata do Fed, que indicou juros mais altos nos EUA em 2027.\n\n👉 *Na prática:* revise o custo de insumos importados antes de fechar os preços de janeiro.\n\n_Boletim Matinal 42 ADM · 2/1_"
+  },
+  {
+   "id": "02-emprego",
+   "tag": "ECONOMIA",
+   "kicker": "IBGE e Caged",
+   "headline": "Desemprego baixo, <em>vagas em queda</em>",
+   "stats": [
+    {
+     "text": "5,0%",
+     "label": "desemprego (até nov)"
+    },
+    {
+     "text": "-12.751",
+     "label": "vagas formais em nov"
+    }
+   ],
+   "note": "Saldo de 2026 é o menor desde 2020",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Retenha a equipe; planeje vendas com cautela.",
+   "whatsapp": "*Desemprego baixo, vagas em queda* 👷\n\nO desemprego caiu para *5,0%* no trimestre até novembro, a menor taxa desde 2012. Mas o Caged fechou *12.751* vagas formais em novembro, e o saldo de janeiro a novembro (*1,25 milhão*) é o menor desde 2020.\n\n👉 *Na prática:* mão de obra escassa e consumo perdendo força. Retenha a equipe e planeje 2027 com vendas conservadoras.\n\n_Boletim Matinal 42 ADM · 2/1_"
+  },
+  {
+   "id": "03-pacote-fiscal",
+   "tag": "IMPOSTOS",
+   "kicker": "Vale desde 1º/1",
+   "headline": "Pacote fiscal <em>corta incentivos</em>",
+   "stats": [
+    {
+     "text": "20%",
+     "label": "corte total nos benefícios"
+    },
+    {
+     "text": "5%",
+     "label": "IR sobre LCA e CRA"
+    }
+   ],
+   "note": "Simples e Zona Franca ficam de fora",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Recalcule o imposto com o corte.",
+   "whatsapp": "*Pacote fiscal corta incentivos* 🧾\n\nDesde 1º/1, os benefícios fiscais têm novo corte linear de *10 pontos*, somando *20%*. Simples Nacional e Zona Franca de Manaus ficam de fora. LCI, LCA, CRI, CRA, FII e Fiagro vão ter IR de *5%* pelo pacote. A CSLL dos bancos sobe de 20% para *25%* a partir de abril.\n\n👉 *Na prática:* se a empresa usa incentivo fiscal fora do Simples, recalcule o imposto de 2027.\n\n_Boletim Matinal 42 ADM · 2/1_"
+  },
+  {
+   "id": "04-minimo-igpm",
+   "tag": "EMPRESÁRIO",
+   "kicker": "Folha e aluguel",
+   "headline": "Mínimo de R$ 1.743 e <em>IGP-M de 6,73%</em>",
+   "stats": [
+    {
+     "text": "+7,53%",
+     "label": "salário mínimo"
+    },
+    {
+     "text": "6,73%",
+     "label": "IGP-M em 2026"
+    }
+   ],
+   "note": "CBS e IBS só começam em 1º/3",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Atualize folha e contratos de aluguel.",
+   "whatsapp": "*Mínimo de R$ 1.743 e IGP-M de 6,73%* 💼\n\nDesde 1º/1, o salário mínimo é de *R$ 1.743*, alta de *7,53%*. O IGP-M fechou 2026 em *6,73%* e corrige os aluguéis com aniversário em janeiro. A cobrança da CBS e do IBS só começa em *1º/3*.\n\n👉 *Na prática:* atualize a folha de janeiro e negocie o reajuste do aluguel do ponto comercial.\n\n_Boletim Matinal 42 ADM · 2/1_"
+  },
+  {
+   "id": "05-boi-lca",
+   "tag": "CAMPO",
+   "kicker": "Cepea e pacote fiscal",
+   "headline": "Boi firme e <em>LCA com IR</em>",
+   "stats": [
+    {
+     "text": "375–380",
+     "label": "R$/@ em Cuiabá"
+    },
+    {
+     "text": "5%",
+     "label": "IR sobre LCA"
+    }
+   ],
+   "note": "Indicador Cepea SP a R$ 397,35 (29/12)",
+   "takeLabel": "NA PRÁTICA",
+   "take": "Compare taxas antes do custeio.",
+   "whatsapp": "*Boi firme e LCA com IR* 🐂\n\nO boi fechou 2026 firme: em Cuiabá, a arroba ficou entre *R$ 375 e R$ 380*, e o indicador Cepea em SP subiu para *R$ 397,35* (29/12). Pelo pacote fiscal, a LCA, que financia o crédito rural, vai ter IR de *5%*.\n\n👉 *Para o produtor:* o IR na LCA pode encarecer o crédito rural. Compare as taxas antes de contratar o custeio.\n\n_Boletim Matinal 42 ADM · 2/1_"
+  }
+ ]
+}
